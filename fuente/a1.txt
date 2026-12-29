@@ -1,0 +1,56 @@
+solon|Solón|-640|-560|Gr|G|Elegías y leyes|-594|desacuerdo|ley,justicia,constitucion|Una ley escrita y equidistante evita que ricos y pobres destruyan la ciudad.|
+tales|Tales de Mileto|-624|-546|Gr|F|Testimonios|-585|saber|naturaleza,razon,causalidad|El mundo puede explicarse por principios propios, sin recurrir al capricho de los dioses.|
+anaximandro|Anaximandro|-610|-546|Gr|F|Fragmentos|-550|orden|naturaleza,justicia,ciclo|Las cosas se compensan entre sí en el tiempo, como en un orden de justicia.|+tales
+pitagoras|Pitágoras|-570|-495|Gr|C|Testimonios|-530|orden|armonia,naturaleza,comunidad|La proporción que rige los sonidos también ordena el cosmos y la vida en común.|+tales
+jenofanes|Jenófanes|-570|-478|Gr|F|Fragmentos|-530|saber|escepticismo,verdad,interpretacion|Nadie posee la verdad completa; buscando se encuentra algo mejor.|
+heraclito|Heráclito|-540|-480|Gr|F|Fragmentos|-500|desacuerdo|conflicto,cambio,armonia|La tensión entre contrarios no rompe el orden: lo produce.|-pitagoras
+parmenides|Parménides|-515|-450|Gr|F|Sobre la naturaleza|-475|saber|verdad,razon,conocimiento|Hay que distinguir el camino de la verdad del camino de las opiniones.|+jenofanes,-heraclito
+clistenes|Clístenes|-570|-508|Gr|G|Reformas de Atenas|-508|mando|ciudadania,territorio,diseno|Mezclar territorios en nuevas tribus rompe clientelas y crea ciudadanos.|+solon
+confucio|Confucio|-551|-479|Ch|F|Analectas|-450|mando|virtud,ritual,jerarquia|Quien gobierna con el ejemplo necesita menos castigos.|
+laozi|Laozi|-571|-471|Ch|F|Tao Te King|-400|orden|naturaleza,emergencia,armonia|El mejor gobierno interviene poco y deja que las cosas encuentren su curso.|
+buda|Siddharta Gautama (Buda)|-563|-483|In|R|Discursos|-450|vinculo|causalidad,entrelazamiento,cuidado|Nada existe por separado: todo surge en dependencia de otras condiciones.|
+mahavira|Mahavira|-599|-527|In|R|Agamas jainas|-500|saber|cuidado,interpretacion,complementariedad|Ninguna perspectiva agota la realidad, y ningún ser debe ser dañado.|
+sunzi|Sunzi|-544|-496|Ch|G|El arte de la guerra|-500|incierto|incertidumbre,conflicto,informacion|Conocer el terreno y al otro vale más que la fuerza.|
+esquilo|Esquilo|-525|-456|Gr|L|Orestíada|-458|norma|justicia,ley,instituciones|Un tribunal puede cerrar la cadena de venganzas que la familia no detiene.|+solon
+anaxagoras|Anaxágoras|-500|-428|Gr|F|Fragmentos|-450|saber|razon,naturaleza,causalidad|Una inteligencia ordena lo que estaba mezclado.|+tales
+empedocles|Empédocles|-494|-434|Gr|F|Sobre la naturaleza|-450|vinculo|amistad,conflicto,ciclo|Amistad y discordia unen y separan todas las cosas por turnos.|+parmenides,+heraclito
+sofocles|Sófocles|-496|-406|Gr|L|Antígona|-441|norma|ley,natural,resistencia|Hay deberes que ningún decreto puede borrar.|+esquilo
+herodoto|Heródoto|-484|-425|Gr|H|Historias|-430|vinculo|interpretacion,constitucion,ciclo|Cada pueblo cree mejores sus costumbres; compararlas enseña a gobernar.|
+pericles|Pericles|-495|-429|Gr|G|Discurso fúnebre, en Tucídides|-431|mando|ciudadania,deliberacion,legitimidad|La ciudad es de quienes participan en ella y no se desentienden de lo común.|+clistenes,+anaxagoras
+protagoras|Protágoras|-490|-420|Gr|F|Fragmentos|-440|saber|observador,deliberacion,ciudadania|La medida está en quien percibe, y todos pueden aprender el arte político.|-parmenides
+gorgias|Gorgias|-483|-375|Gr|L|Encomio de Helena|-415|desacuerdo|lenguaje,poder,opinion|La palabra es un poder que mueve los cuerpos y las decisiones.|
+hipodamo|Hipódamo de Mileto|-498|-408|Gr|G|Trazado del Pireo|-450|orden|ciudad,diseno,territorio|El trazado de la ciudad ya es una forma de organizar la vida política.|
+democrito|Demócrito|-460|-370|Gr|F|Fragmentos|-420|orden|naturaleza,causalidad,virtud|El azar aparente nace de la composición de partes mínimas; la medida serena la vida.|+parmenides
+socrates|Sócrates|-470|-399|Gr|F|Diálogos socráticos, por Platón|-399|saber|conocimiento,virtud,deliberacion|Reconocer que no se sabe es el principio de toda buena decisión.|-protagoras,-gorgias
+tucidides|Tucídides|-460|-400|Gr|H|Historia de la guerra del Peloponeso|-411|desacuerdo|poder,conflicto,incertidumbre|El miedo, el honor y el interés mueven a las ciudades más que sus palabras.|+herodoto
+hipocrates|Hipócrates|-460|-370|Gr|C|Tratados hipocráticos|-400|vinculo|cuidado,metodo,naturaleza|La salud depende de aires, aguas y lugares, y no solo del cuerpo.|
+mozi|Mozi|-470|-391|Ch|F|Mozi|-400|vinculo|cuidado,justicia,expertos|El cuidado imparcial beneficia a todos más que la lealtad de clan.|-confucio
+antistenes|Antístenes|-445|-365|Gr|F|Fragmentos|-390|persona|virtud,resistencia,dignidad|La virtud basta y no necesita rango ni riqueza.|+socrates
+jenofonte|Jenofonte|-430|-354|Gr|H|Económico|-362|reparto|hacienda,virtud,jerarquia|Administrar bien una casa y un ejército exige el mismo saber.|+socrates
+isocrates|Isócrates|-436|-338|Gr|L|Panegírico|-380|desacuerdo|lenguaje,opinion,ciudadania|Educar en el discurso es educar para lo común.|+gorgias
+platon|Platón|-428|-348|Gr|F|República|-375|mando|justicia,conocimiento,jerarquia|Debe gobernar quien conoce el bien, no quien persigue el poder.|+socrates,+pitagoras,+parmenides,-protagoras
+diogenes|Diógenes de Sinope|-412|-323|Gr|F|Anécdotas y testimonios|-350|persona|resistencia,naturaleza,ciudadania|Se puede ser ciudadano del mundo y no de una ciudad.|+antistenes,-platon
+aristoteles|Aristóteles|-384|-322|Gr|F|Política|-335|norma|constitucion,virtud,amistad|La ciudad existe para vivir bien, y la mezcla de regímenes la hace estable.|+platon,+solon,-protagoras
+demostenes|Demóstenes|-384|-322|Gr|L|Filípicas|-341|desacuerdo|opinion,deliberacion,ciudadania|Una democracia que no delibera a tiempo pierde su libertad.|+isocrates,+pericles
+shangyang|Shang Yang|-390|-338|Ch|G|Libro del señor de Shang|-340|mando|ley,estado,burocracia|Una ley igual para todos vale más que la virtud de los nobles.|-confucio
+mencio|Mencio|-372|-289|Ch|F|Mencio|-300|mando|legitimidad,virtud,resistencia|Primero el pueblo; el gobernante que lo abandona pierde el mandato.|+confucio,-mozi
+zhuangzi|Zhuangzi|-369|-286|Ch|F|Zhuangzi|-300|saber|observador,lenguaje,cambio|Toda distinción depende del lugar desde donde se mira.|+laozi,-confucio
+teofrasto|Teofrasto|-371|-287|Gr|F|Caracteres|-319|saber|naturaleza,metodo,virtud|Observar plantas y personas con paciencia es una forma de conocer.|+aristoteles
+kautilya|Kautilya|-350|-275|In|G|Arthashastra|-300|mando|estado,hacienda,informacion|La prosperidad del pueblo es la del gobernante, y hay que administrarla con método.|
+epicuro|Epicuro|-341|-270|Gr|F|Carta a Meneceo|-300|persona|amistad,naturaleza,virtud|La vida buena se sostiene en la amistad y en liberarse del miedo.|+democrito,-platon
+pirron|Pirrón|-360|-270|Gr|F|Testimonios|-300|saber|escepticismo,incertidumbre,verdad|Ante razones equivalentes conviene suspender el juicio.|
+zenoncitio|Zenón de Citio|-334|-262|Gr|F|República (fragmentos)|-300|vinculo|natural,razon,ciudadania|Todos los seres con razón comparten una misma ciudad.|+diogenes,+heraclito
+euclides|Euclides|-325|-265|Gr|C|Elementos|-300|saber|metodo,razon,verdad|De pocos principios claros se deduce un edificio entero.|+platon
+xunzi|Xunzi|-310|-235|Ch|F|Xunzi|-260|norma|ritual,instituciones,virtud|Las personas se forman; por eso hacen falta ritos y educación.|+confucio,-mencio
+hanfei|Han Fei|-280|-233|Ch|G|Han Feizi|-240|mando|ley,poder,burocracia|El orden depende de reglas y controles, no de la bondad de quien manda.|+shangyang,+xunzi,+laozi
+ashoka|Ashoka|-304|-232|In|G|Edictos|-257|desacuerdo|cuidado,virtud,legitimidad|El poder que renuncia a la conquista puede honrar todas las creencias.|+buda
+arquimedes|Arquímedes|-287|-212|Gr|C|Sobre el equilibrio de los planos|-250|orden|metodo,naturaleza,diseno|Con el punto de apoyo adecuado, una fuerza pequeña mueve lo enorme.|+euclides
+dongzhongshu|Dong Zhongshu|-179|-104|Ch|F|Rocío exuberante de los Anales|-130|mando|legitimidad,armonia,naturaleza|Los desastres advierten al gobernante que rompió la armonía entre cielo y tierra.|+confucio
+polibio|Polibio|-200|-118|Gr|H|Historias|-150|orden|constitucion,ciclo,poderes|Los regímenes puros degeneran; la mezcla de contrapesos resiste.|+aristoteles,+tucidides
+simaqian|Sima Qian|-145|-86|Ch|H|Memorias históricas|-91|saber|interpretacion,ciclo,mercado|La historia honesta se escribe aunque incomode al poder.|+confucio
+ciceron|Cicerón|-106|-43|Ro|P|Sobre la república|-51|norma|ley,natural,comunidad|La república es cosa del pueblo cuando lo une el acuerdo sobre el derecho.|+platon,+polibio,+zenoncitio
+lucrecio|Lucrecio|-99|-55|Ro|L|De la naturaleza de las cosas|-55|incierto|naturaleza,incertidumbre,cambio|Una mínima desviación basta para que exista novedad en el mundo.|+epicuro
+salustio|Salustio|-86|-35|Ro|H|La conjuración de Catilina|-42|mando|virtud,ciclo,conflicto|La codicia deshace desde dentro lo que ningún enemigo pudo vencer.|+tucidides
+varron|Varrón|-116|-27|Ro|L|Disciplinas|-34|saber|conocimiento,lenguaje,metodo|El saber se ordena en disciplinas que forman a la persona libre.|
+vitruvio|Vitruvio|-80|-15|Ro|G|De arquitectura|-25|orden|diseno,ciudad,armonia|Lo construido debe ser firme, útil y bello a la vez.|
+tito_livio|Tito Livio|-59|17|Ro|H|Historia de Roma desde su fundación|-20|desacuerdo|conflicto,virtud,instituciones|Las instituciones de Roma nacieron de disputas entre patricios y plebeyos.|+polibio

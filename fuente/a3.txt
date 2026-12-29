@@ -1,0 +1,66 @@
+cusa|Nicolás de Cusa|1401|1464|Eu|F|La docta ignorancia|1440|saber|complementariedad,escepticismo,legitimidad|Los opuestos coinciden en lo que nuestra medida no alcanza.|+plotino
+alberti|Leon Battista Alberti|1404|1472|Eu|G|De re aedificatoria|1452|orden|ciudad,diseno,armonia|La ciudad es una casa grande y la casa una ciudad pequeña.|+vitruvio
+valla|Lorenzo Valla|1407|1457|Eu|L|Sobre la donación de Constantino|1440|saber|lenguaje,legitimidad,verdad|El análisis de la lengua puede derribar un título de poder.|+quintiliano
+pico|Giovanni Pico della Mirandola|1463|1494|Eu|F|Discurso sobre la dignidad del hombre|1486|persona|dignidad,posibilidad,complementariedad|El ser humano no tiene lugar fijo: se hace a sí mismo.|+platon
+pacioli|Luca Pacioli|1447|1517|Eu|E|Summa de arithmetica|1494|reparto|hacienda,informacion,metodo|Cada operación deja dos huellas, y el equilibrio permite controlarla.|+fibonacci
+savonarola|Girolamo Savonarola|1452|1498|Eu|R|Tratado sobre el gobierno de Florencia|1498|mando|ciudadania,virtud,deliberacion|Un pueblo de hábitos libres solo admite un gobierno civil.|+tomas
+erasmo|Erasmo de Róterdam|1466|1536|Eu|L|Educación del príncipe cristiano|1516|mando|virtud,armonia,interpretacion|La paz más injusta suele costar menos que la guerra más justa.|+valla
+maquiavelo|Nicolás Maquiavelo|1469|1527|Eu|P|Discursos sobre la primera década de Tito Livio|1531|desacuerdo|poder,conflicto,incertidumbre|Los tumultos bien encauzados producen buenas leyes.|+tito_livio,+polibio,-ciceron
+copernico|Nicolás Copérnico|1473|1543|Eu|C|Sobre las revoluciones de las orbes celestes|1543|saber|observador,naturaleza,cambio|Cambiar de centro simplifica el cielo entero.|-ptolomeo
+wangyangming|Wang Yangming|1472|1529|Ch|F|Instrucciones para la vida práctica|1518|saber|conocimiento,virtud,entrelazamiento|Saber y actuar son una misma cosa.|+mencio,-zhuxi
+moro|Tomás Moro|1478|1535|Eu|P|Utopía|1516|reparto|propiedad,posibilidad,justicia|Imaginar otra sociedad permite juzgar la propia.|+platon,+erasmo
+vitoria|Francisco de Vitoria|1483|1546|Eu|D|Relección sobre los indios|1539|persona|natural,soberania,dignidad|Los pueblos de América eran verdaderos dueños antes de llegar los españoles.|+tomas
+guicciardini|Francesco Guicciardini|1483|1540|Eu|H|Recuerdos|1530|incierto|incertidumbre,interpretacion,poder|Los ejemplos engañan: cada caso pide discreción.|-maquiavelo
+lutero|Martín Lutero|1483|1546|Eu|R|Sobre la autoridad secular|1523|mando|poderes,resistencia,interpretacion|El poder civil no llega hasta la conciencia.|+agustin
+lascasas|Bartolomé de las Casas|1484|1566|AL|R|Brevísima relación de la destrucción de las Indias|1552|persona|dignidad,resistencia,justicia|Todas las naciones del mundo son humanas, y ningún dominio vale sin consentimiento.|+vitoria
+sepulveda|Juan Ginés de Sepúlveda|1490|1573|Eu|F|Demócrates segundo|1545|mando|jerarquia,natural,conflicto|Defendió la conquista por una supuesta jerarquía natural entre pueblos.|+aristoteles,-lascasas
+vives|Juan Luis Vives|1493|1540|Eu|F|Del socorro de los pobres|1526|reparto|cuidado,ciudad,hacienda|La pobreza es asunto de la ciudad, no solo de la limosna.|+erasmo
+sahagun|Bernardino de Sahagún|1499|1590|AL|A|Historia general de las cosas de Nueva España|1577|vinculo|interpretacion,lenguaje,conocimiento|Para conocer un mundo hay que escribirlo con sus propios sabios.|
+azpilcueta|Martín de Azpilcueta|1492|1586|Eu|E|Comentario resolutorio de cambios|1556|reparto|valor,mercado,justicia|Donde abunda el dinero, vale menos.|+tomas
+calvino|Juan Calvino|1509|1564|Eu|R|Institución de la religión cristiana|1536|mando|instituciones,resistencia,ley|Los magistrados menores pueden frenar al rey que tiraniza.|+agustin,+lutero
+abulfazl|Abul Fazl|1551|1602|In|G|Ain-i-Akbari|1590|desacuerdo|legitimidad,hacienda,armonia|La paz con todos es la base de un imperio de muchas creencias.|
+laboetie|Étienne de La Boétie|1530|1563|Eu|P|Discurso de la servidumbre voluntaria|1548|mando|resistencia,poder,legitimidad|El tirano cae cuando se deja de sostenerlo.|
+bodin|Jean Bodin|1530|1596|Eu|P|Los seis libros de la república|1576|mando|soberania,estado,ley|El Estado necesita un poder supremo, perpetuo e indivisible.|-polibio
+montaigne|Michel de Montaigne|1533|1592|Eu|L|Ensayos|1580|saber|escepticismo,interpretacion,reconocimiento|Llamamos barbarie a lo que no es nuestra costumbre.|+sextoempirico,+plutarco,+laboetie
+mariana|Juan de Mariana|1536|1624|Eu|P|Del rey y de la institución real|1599|mando|resistencia,hacienda,legitimidad|El rey que se vuelve tirano puede ser depuesto.|+tomas
+guamanpoma|Guamán Poma de Ayala|1535|1616|AL|H|Nueva corónica y buen gobierno|1615|mando|resistencia,territorio,reciprocidad|Un buen gobierno andino es posible si se detiene el abuso colonial.|+lascasas
+garcilaso|Inca Garcilaso de la Vega|1539|1616|AL|H|Comentarios reales de los incas|1609|vinculo|interpretacion,reconocimiento,territorio|Quien pertenece a dos mundos puede traducir uno al otro.|
+molina|Luis de Molina|1535|1600|Eu|D|Sobre la justicia y el derecho|1593|reparto|mercado,justicia,eleccion|El precio justo nace de la estimación común.|+tomas,+azpilcueta
+botero|Giovanni Botero|1544|1617|Eu|P|La razón de Estado|1589|mando|estado,ciudad,desarrollo|La grandeza de un Estado está en su gente e industria.|-maquiavelo
+suarez|Francisco Suárez|1548|1617|Eu|D|Tratado de las leyes|1612|mando|legitimidad,natural,soberania|El poder viene a los reyes por medio de la comunidad.|+tomas,+vitoria
+althusius|Johannes Althusius|1557|1638|Eu|P|Política|1603|orden|federalismo,comunidad,soberania|La sociedad se arma de asociaciones que se asocian.|-bodin
+bacon|Francis Bacon|1561|1626|Eu|F|Novum organum|1620|saber|metodo,conocimiento,poder|Para mandar sobre la naturaleza primero hay que obedecerla.|-aristoteles
+galileo|Galileo Galilei|1564|1642|Eu|C|Diálogo sobre los dos máximos sistemas del mundo|1632|saber|metodo,verdad,observador|La naturaleza se lee con matemáticas y experimento, no por autoridad.|+copernico,-aristoteles
+shakespeare|William Shakespeare|1564|1616|Eu|L|El rey Lear|1606|mando|poder,legitimidad,cuidado|El poder repartido por adulación acaba en ruina.|+plutarco
+campanella|Tommaso Campanella|1568|1639|Eu|F|La ciudad del sol|1623|reparto|ciudad,conocimiento,propiedad|Una ciudad puede enseñar con sus propios muros.|+platon,+moro
+kepler|Johannes Kepler|1571|1630|Eu|C|Armonía del mundo|1619|orden|armonia,naturaleza,metodo|El movimiento de los planetas guarda proporciones musicales.|+copernico,+pitagoras
+montchrestien|Antoine de Montchrestien|1575|1621|Eu|E|Tratado de economía política|1615|reparto|trabajo,estado,hacienda|La economía también es asunto del Estado, no solo de la casa.|
+grocio|Hugo Grocio|1583|1645|Eu|D|Del derecho de la guerra y de la paz|1625|norma|natural,conflicto,soberania|Incluso en la guerra hay derecho.|+suarez,+vitoria
+hobbes|Thomas Hobbes|1588|1679|Eu|P|Leviatán|1651|mando|soberania,estado,conflicto|Sin un poder común, el miedo hace imposible la vida en sociedad.|+tucidides,+bodin,-aristoteles
+gournay|Marie de Gournay|1565|1645|Eu|L|Igualdad de los hombres y las mujeres|1622|persona|dignidad,reconocimiento,razon|La diferencia de saber viene de la educación, no de la naturaleza.|+montaigne
+descartes|René Descartes|1596|1650|Eu|F|Discurso del método|1637|saber|razon,metodo,escepticismo|Conviene dudar de todo una vez y dividir los problemas.|-montaigne
+huangzongxi|Huang Zongxi|1610|1695|Ch|P|Esperando el alba|1662|mando|ley,legitimidad,poderes|El pueblo es el anfitrión y el príncipe, el huésped.|+mencio
+milton|John Milton|1608|1674|Eu|L|Areopagítica|1644|desacuerdo|opinion,verdad,resistencia|La verdad se fortalece en el encuentro abierto con el error.|
+harrington|James Harrington|1611|1677|Eu|P|Oceana|1656|orden|propiedad,constitucion,poderes|Quien tiene la tierra acaba teniendo el poder.|+maquiavelo
+lilburne|John Lilburne|1614|1657|Eu|P|Acuerdo del pueblo|1649|mando|ciudadania,constitucion,resistencia|Nadie está obligado por un gobierno que no consintió.|
+winstanley|Gerrard Winstanley|1609|1676|Eu|P|La ley de la libertad|1652|comunes|propiedad,trabajo,comunidad|La tierra es un tesoro común para todos.|-harrington
+cavendish|Margaret Cavendish|1623|1673|Eu|F|El mundo resplandeciente|1666|vinculo|naturaleza,posibilidad,conocimiento|La materia toda percibe y se organiza.|-hobbes,-descartes
+pascal|Blaise Pascal|1623|1662|Eu|C|Pensamientos|1670|incierto|probabilidad,incertidumbre,eleccion|Hay que apostar: no elegir también es una elección.|+montaigne,-descartes
+petty|William Petty|1623|1687|Eu|E|Aritmética política|1690|saber|informacion,trabajo,estado|El gobierno debe hablar en número, peso y medida.|+bacon,+hobbes
+fermat|Pierre de Fermat|1607|1665|Eu|C|Correspondencia con Pascal|1654|incierto|probabilidad,metodo,justicia|Una apuesta interrumpida puede repartirse según los futuros posibles.|+diofanto
+huygens|Christiaan Huygens|1629|1695|Eu|C|Del cálculo en los juegos de azar|1657|incierto|probabilidad,valor,metodo|El azar tiene un valor esperado que puede calcularse.|+pascal,+fermat
+spinoza|Baruch Spinoza|1632|1677|Eu|F|Tratado teológico-político|1670|persona|razon,opinion,entrelazamiento|El fin del Estado es la libertad.|+descartes,+maquiavelo,-hobbes
+pufendorf|Samuel Pufendorf|1632|1694|Eu|D|Del derecho natural y de gentes|1672|norma|natural,comunidad,dignidad|La vida en sociedad es una ley que nace de nuestra fragilidad.|+grocio,+hobbes
+locke|John Locke|1632|1704|Eu|P|Segundo tratado sobre el gobierno civil|1689|mando|propiedad,legitimidad,resistencia|El gobierno es un encargo que el pueblo puede retirar.|+grocio,-hobbes
+bossuet|Jacques-Bénigne Bossuet|1627|1704|Eu|R|Política sacada de las Sagradas Escrituras|1709|mando|soberania,legitimidad,jerarquia|El rey responde solo ante Dios.|+bodin
+newton|Isaac Newton|1643|1727|Eu|C|Principios matemáticos de la filosofía natural|1687|orden|causalidad,naturaleza,metodo|Unas pocas leyes explican la caída y el cielo.|+galileo,+kepler
+leibniz|Gottfried Wilhelm Leibniz|1646|1716|Eu|F|Monadología|1714|vinculo|informacion,armonia,posibilidad|Cada ser refleja el universo desde su punto de vista.|+llull,-newton,-locke
+sorjuana|Sor Juana Inés de la Cruz|1648|1695|AL|L|Respuesta a sor Filotea|1691|persona|conocimiento,reconocimiento,resistencia|Estudiar no es un permiso que otro conceda.|+hipatia
+bayle|Pierre Bayle|1647|1706|Eu|F|Diccionario histórico y crítico|1697|desacuerdo|escepticismo,virtud,opinion|Una sociedad de ateos podría ser decente.|+montaigne
+bernoulli_j|Jakob Bernoulli|1655|1705|Eu|C|El arte de conjeturar|1713|incierto|probabilidad,informacion,verdad|Con muchas observaciones, la frecuencia se acerca a la probabilidad.|+huygens
+astell|Mary Astell|1666|1731|Eu|F|Reflexiones sobre el matrimonio|1700|persona|dignidad,razon,jerarquia|Si nadie nace esclavo, ¿por qué las mujeres sí?|-locke
+mandeville|Bernard Mandeville|1670|1733|Eu|E|La fábula de las abejas|1714|orden|emergencia,mercado,virtud|Los vicios privados pueden producir beneficios públicos.|+bayle
+vico|Giambattista Vico|1668|1744|Eu|H|Ciencia nueva|1725|saber|ciclo,interpretacion,conocimiento|Conocemos de verdad aquello que hemos hecho.|-descartes
+cantillon|Richard Cantillon|1680|1734|Eu|E|Ensayo sobre la naturaleza del comercio|1755|incierto|mercado,incertidumbre,valor|El empresario compra a precio cierto y vende a precio incierto.|+petty
+montesquieu|Montesquieu|1689|1755|Eu|P|El espíritu de las leyes|1748|orden|poderes,ley,territorio|Hace falta que el poder frene al poder.|+polibio,+locke
+voltaire|Voltaire|1694|1778|Eu|L|Tratado sobre la tolerancia|1763|desacuerdo|opinion,razon,justicia|El fanatismo se cura con discusión y leyes.|+locke,+bayle

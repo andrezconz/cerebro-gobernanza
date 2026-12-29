@@ -1,0 +1,153 @@
+barad|Karen Barad|1956||NA|C|Encontrar al universo a medio camino|2007|vinculo|entrelazamiento,observador,cuidado|Las cosas no preceden a sus relaciones: surgen con ellas.|+bohr,+foucault
+wendt|Alexander Wendt|1958||NA|P|Quantum Mind and Social Science|2015|vinculo|entrelazamiento,observador,estado|Propone que las personas somos funciones de onda que caminan; es una tesis muy discutida.|+bohm,+vonneumann,-waltz
+khrennikov|Andrei Khrennikov|1958||Eu|C|Quantum Social Science|2013|incierto|probabilidad,eleccion,informacion|El formalismo cuántico puede modelar decisiones sin afirmar que el cerebro sea cuántico.|+tversky,+vonneumann
+busemeyer|Jerome Busemeyer|1950||NA|Y|Quantum Models of Cognition and Decision|2012|incierto|probabilidad,eleccion,observador|El orden de las preguntas cambia las respuestas, y hay matemática para eso.|+tversky,+vonneumann
+derderian|James Der Derian|1955||NA|P|Quantizing International Relations|2020|incierto|entrelazamiento,informacion,conflicto|La tecnología y las ideas cuánticas ya alteran la política mundial.|+wendt
+rovelli|Carlo Rovelli|1956||Eu|C|Helgoland|2020|vinculo|entrelazamiento,observador,naturaleza|Las propiedades existen solo en relación con algo más.|+heisenberg,+nagarjuna,+everett
+aspect|Alain Aspect|1947||Eu|C|Test experimental de las desigualdades de Bell|1982|vinculo|entrelazamiento,metodo,verdad|El experimento mostró correlaciones que ninguna explicación local cubre.|+bell_j
+zeilinger|Anton Zeilinger|1945||Eu|C|Teleportación cuántica experimental|1997|saber|informacion,entrelazamiento,observador|Realidad e información no pueden separarse en la práctica.|+bell_j,+wheeler
+deutsch_d|David Deutsch|1953||Eu|C|El comienzo del infinito|2011|saber|conocimiento,informacion,posibilidad|Los problemas son inevitables y también solubles.|+everett,+popper,+turing
+zurek|Wojciech Zurek|1951||NA|C|Decoherencia y la transición de lo cuántico a lo clásico|1991|saber|informacion,observador,emergencia|Lo clásico emerge cuando el entorno registra lo que ocurre.|+wheeler
+stengers|Isabelle Stengers|1949||Eu|F|Cosmopolíticas|1997|desacuerdo|deliberacion,expertos,naturaleza|Conviene ir más despacio y dejar entrar a quien no fue invitado.|+whitehead,+prigogine
+latour|Bruno Latour|1947|2022|Eu|S|Políticas de la naturaleza|1999|comunes|red,naturaleza,expertos|Las cosas también participan en lo político.|+stengers,+dewey
+haraway|Donna Haraway|1944||NA|F|Conocimientos situados|1988|saber|observador,conocimiento,entrelazamiento|Todo saber mira desde algún lugar y debe responder por ello.|+whitehead
+harding|Sandra Harding|1935|2025|NA|F|Ciencia y feminismo|1986|saber|conocimiento,observador,expertos|Empezar por las vidas marginadas vuelve más objetiva la ciencia.|+kuhn
+jasanoff|Sheila Jasanoff|1944||NA|S|States of Knowledge|2004|saber|expertos,legitimidad,conocimiento|El orden social y el conocimiento se producen a la vez.|+latour
+ravetz|Jerome Ravetz|1929||Eu|F|Ciencia para la edad posnormal|1993|incierto|incertidumbre,expertos,deliberacion|Con hechos inciertos y decisiones urgentes, hay que ampliar la comunidad de pares.|+kuhn
+taylor_c|Charles Taylor|1931||NA|F|La política del reconocimiento|1992|persona|reconocimiento,comunidad,dignidad|El falso reconocimiento es una forma de opresión.|+hegel,+herder
+macintyre|Alasdair MacIntyre|1929|2025|NA|F|Tras la virtud|1981|norma|virtud,comunidad,interpretacion|Discutimos con restos de tradiciones que ya no compartimos.|+aristoteles,+tomas
+walzer|Michael Walzer|1935||NA|P|Las esferas de la justicia|1983|reparto|justicia,comunidad,complementariedad|Cada bien tiene su propio criterio de reparto.|-rawls
+sandel|Michael Sandel|1953||NA|F|Lo que el dinero no puede comprar|2012|reparto|mercado,virtud,deliberacion|Poner precio a algo puede cambiar lo que significa.|+aristoteles,-rawls
+sen|Amartya Sen|1933||In|E|Desarrollo y libertad|1999|persona|desarrollo,justicia,deliberacion|Desarrollar es ampliar lo que la gente puede ser y hacer.|+smith,+arrow,-rawls
+nussbaum|Martha Nussbaum|1947||NA|F|Crear capacidades|2011|persona|dignidad,justicia,cuidado|Una vida digna exige un umbral de capacidades.|+aristoteles,+sen
+cohen_g|G. A. Cohen|1941|2009|Eu|F|¿Por qué no el socialismo?|2009|reparto|comunidad,desigualdad,reciprocidad|En un campamento todos preferimos compartir.|+marx,-nozick
+young|Iris Marion Young|1949|2006|NA|P|La justicia y la política de la diferencia|1990|persona|justicia,reconocimiento,deliberacion|Repartir bien no basta si persiste la opresión.|-rawls
+fraser|Nancy Fraser|1947||NA|F|Escalas de justicia|2008|persona|justicia,reconocimiento,ciudadania|Justicia es redistribuir, reconocer y representar.|+habermas,-taylor_c
+honneth|Axel Honneth|1949||Eu|F|La lucha por el reconocimiento|1992|vinculo|reconocimiento,conflicto,dignidad|Los conflictos sociales nacen del desprecio.|+hegel,+habermas
+butler|Judith Butler|1956||NA|F|El género en disputa|1990|persona|ritual,poder,reconocimiento|La identidad se sostiene repitiéndola.|+austin,+foucault,+beauvoir
+pateman|Carole Pateman|1940||Eu|P|El contrato sexual|1988|mando|legitimidad,jerarquia,ciudadania|El contrato social ocultó otro contrato de subordinación.|-locke,+rousseau
+crenshaw|Kimberlé Crenshaw|1959||NA|D|Desmarginalizar la intersección|1989|persona|ley,desigualdad,entrelazamiento|Las opresiones se cruzan y la ley las mira por separado.|+truth
+hooks|bell hooks|1952|2021|NA|F|Enseñar a transgredir|1994|persona|conocimiento,cuidado,resistencia|El aula puede ser un lugar de libertad.|+freire
+adavis|Angela Davis|1944||NA|F|Mujeres, raza y clase|1981|persona|desigualdad,resistencia,trabajo|No hay emancipación que deje intacta la cárcel de otros.|+marcuse,+douglass
+gilligan|Carol Gilligan|1936||NA|Y|In a Different Voice|1982|vinculo|cuidado,virtud,reconocimiento|Hay una voz moral que piensa desde las relaciones.|
+tronto|Joan Tronto|1952||NA|P|Moral Boundaries|1993|vinculo|cuidado,ciudadania,deliberacion|Cuidar es mantener y reparar el mundo, y es asunto público.|+gilligan
+federici|Silvia Federici|1942||Eu|H|Calibán y la bruja|2004|comunes|trabajo,cuidado,propiedad|El capitalismo se apoyó en cercar tierras y cuerpos.|+marx,-foucault
+segato|Rita Segato|1951||AL|A|La guerra contra las mujeres|2016|persona|poder,comunidad,resistencia|La violencia contra las mujeres comunica un mandato de poder.|+quijano
+lugones|María Lugones|1944|2020|AL|F|Colonialidad y género|2008|persona|jerarquia,reconocimiento,poder|La colonia también impuso un orden de género.|+quijano
+anzaldua|Gloria Anzaldúa|1942|2004|NA|L|Borderlands / La Frontera|1987|persona|territorio,lenguaje,complementariedad|Quien vive en la frontera aprende a sostener contradicciones.|
+said|Edward Said|1935|2003|NA|L|Orientalismo|1978|saber|interpretacion,poder,conocimiento|Describir a otros puede ser una manera de dominarlos.|+foucault,+vico
+spivak|Gayatri Spivak|1942||In|L|¿Puede hablar el subalterno?|1988|persona|lenguaje,reconocimiento,poder|El problema no es solo hablar, sino ser escuchado.|+derrida,+gramsci
+guha|Ranajit Guha|1923|2023|In|H|Elementary Aspects of Peasant Insurgency|1983|saber|resistencia,interpretacion,poder|Los campesinos tienen política, aunque el archivo la niegue.|+gramsci
+chatterjee|Partha Chatterjee|1947||In|P|La política de los gobernados|2004|mando|ciudadania,territorio,estado|La mayoría negocia con el Estado como población, no como ciudadanía.|+foucault,+guha
+hall|Stuart Hall|1932|2014|AL|S|Codificar y decodificar|1973|desacuerdo|opinion,interpretacion,hegemonia|Quien recibe un mensaje también lo negocia.|+gramsci
+mbembe|Achille Mbembe|1957||Af|F|Necropolítica|2003|mando|soberania,poder,dignidad|Soberano es quien define qué vidas importan.|+foucault,+fanon
+oyewumi|Oyèrónkẹ́ Oyěwùmí|1957||Af|S|La invención de las mujeres|1997|saber|interpretacion,jerarquia,reconocimiento|Las categorías occidentales no describen todas las sociedades.|
+ramose|Mogobe Ramose|1945||Af|F|African Philosophy through Ubuntu|1999|vinculo|comunidad,reciprocidad,entrelazamiento|Ser humano es afirmar la humanidad de los demás.|
+mudimbe|V. Y. Mudimbe|1941|2025|Af|F|La invención de África|1988|saber|conocimiento,interpretacion,poder|África fue también una idea fabricada por bibliotecas ajenas.|+foucault
+mamdani|Mahmood Mamdani|1946||Af|P|Ciudadano y súbdito|1996|mando|estado,ciudadania,territorio|La colonia gobernó dos mundos con dos leyes.|
+eanderson|Elizabeth Anderson|1959||NA|F|Private Government|2017|mando|trabajo,poder,ciudadania|La empresa gobierna a sus trabajadores casi sin rendir cuentas.|+dewey
+pettit|Philip Pettit|1945||Eu|F|Republicanismo|1997|persona|poder,ley,ciudadania|Ser libre es no vivir a merced de otro.|+ciceron,+harrington
+skinner_q|Quentin Skinner|1940||Eu|H|Los fundamentos del pensamiento político moderno|1978|saber|interpretacion,lenguaje,estado|Para entender una idea hay que saber qué hacía su autor al escribirla.|+maquiavelo,+austin,+collingwood
+koselleck|Reinhart Koselleck|1923|2006|Eu|H|Futuro pasado|1979|saber|lenguaje,cambio,interpretacion|Los conceptos guardan experiencias y expectativas.|+gadamer
+rosanvallon|Pierre Rosanvallon|1948||Eu|H|La contrademocracia|2006|mando|legitimidad,ciudadania,opinion|La desconfianza organizada también es democracia.|+lefort
+manin|Bernard Manin|1951|2024|Eu|P|Los principios del gobierno representativo|1997|mando|ciudadania,deliberacion,probabilidad|Los antiguos sorteaban; elegir es también una forma aristocrática.|+aristoteles
+landemore|Hélène Landemore|1976||NA|P|Open Democracy|2020|saber|deliberacion,diseno,conocimiento|Muchas miradas diversas pueden decidir mejor que pocos expertos.|+condorcet,+manin
+fung|Archon Fung|1968||NA|P|Empowered Participation|2004|mando|deliberacion,diseno,ciudad|Participar sirve cuando hay poder real sobre un problema concreto.|+dewey
+wright|Erik Olin Wright|1947|2019|NA|S|Construyendo utopías reales|2010|comunes|posibilidad,instituciones,diseno|Las alternativas viables se construyen en las grietas de lo existente.|+marx
+mouffe|Chantal Mouffe|1943||Eu|P|La paradoja democrática|2000|desacuerdo|conflicto,hegemonia,opinion|Hay que convertir enemigos en adversarios.|+gramsci,+schmitt,-habermas,-rawls
+laclau|Ernesto Laclau|1935|2014|AL|P|La razón populista|2005|desacuerdo|hegemonia,lenguaje,conflicto|El pueblo no existe antes: se construye.|+gramsci,+lacan
+ranciere|Jacques Rancière|1940||Eu|F|El desacuerdo|1995|desacuerdo|conflicto,reconocimiento,ciudadania|Hay política cuando los que no cuentan se hacen contar.|+platon,-bourdieu
+agamben|Giorgio Agamben|1942||Eu|F|Homo sacer|1995|mando|soberania,ley,poder|La excepción amenaza con volverse regla.|+schmitt,+foucault,+arendt,+benjamin
+balibar|Étienne Balibar|1942||Eu|F|La igualibertad|2010|persona|ciudadania,desigualdad,reconocimiento|Igualdad y libertad caen juntas.|+spinoza,+marx
+badiou|Alain Badiou|1937||Eu|F|El ser y el acontecimiento|1988|incierto|cambio,verdad,posibilidad|Lo nuevo irrumpe y pide fidelidad.|+cantor,+platon
+nancy|Jean-Luc Nancy|1940|2021|Eu|F|La comunidad desobrada|1986|vinculo|comunidad,entrelazamiento,reconocimiento|La comunidad no es una obra: es estar expuestos juntos.|+heidegger
+esposito|Roberto Esposito|1950||Eu|F|Communitas|1998|vinculo|comunidad,reciprocidad,cuidado|Lo común es una deuda, no una posesión.|+foucault,+hobbes
+byungchul|Byung-Chul Han|1959||Eu|F|La sociedad del cansancio|2010|persona|poder,trabajo,ritual|Nos explotamos solos creyendo que nos realizamos.|+foucault,+heidegger
+sloterdijk|Peter Sloterdijk|1947||Eu|F|Esferas|1998|vinculo|comunidad,diseno,territorio|Habitamos espacios que nos inmunizan.|+heidegger
+zizek|Slavoj Žižek|1949||Eu|F|El sublime objeto de la ideología|1989|saber|hegemonia,interpretacion,poder|La ideología no está en lo que creemos, sino en lo que hacemos.|+lacan,+hegel
+simondon|Gilbert Simondon|1924|1989|Eu|F|Del modo de existencia de los objetos técnicos|1958|vinculo|emergencia,informacion,diseno|El individuo es resultado de una relación en curso.|
+giddens|Anthony Giddens|1938||Eu|S|La constitución de la sociedad|1984|orden|instituciones,cambio,conocimiento|La estructura limita y también habilita.|+goffman,+durkheim
+beck|Ulrich Beck|1944|2015|Eu|S|La sociedad del riesgo|1986|incierto|incertidumbre,expertos,naturaleza|La modernidad reparte también los riesgos que produce.|
+bauman|Zygmunt Bauman|1925|2017|Eu|S|Modernidad líquida|2000|vinculo|cambio,comunidad,incertidumbre|Las formas sociales ya no duran lo que dura una vida.|+simmel
+castells|Manuel Castells|1942||Eu|S|La era de la información|1996|orden|red,informacion,poder|El poder circula por redes y quien las programa manda.|
+granovetter|Mark Granovetter|1943||NA|S|La fuerza de los vínculos débiles|1973|vinculo|red,informacion,mercado|Las novedades llegan por conocidos, no por íntimos.|+simmel
+barabasi|Albert-László Barabási|1967||NA|C|Linked|2002|orden|red,emergencia,complejidad|En muchas redes pocos nodos concentran las conexiones.|
+putnam_r|Robert Putnam|1941||NA|P|Para que la democracia funcione|1993|vinculo|comunidad,cooperacion,instituciones|Donde hay asociaciones y confianza, el gobierno rinde más.|+tocqueville
+sassen|Saskia Sassen|1947||NA|S|Territorio, autoridad y derechos|2006|mando|territorio,ciudad,poder|Lo global se ensambla dentro de lo nacional.|
+harvey|David Harvey|1935||Eu|S|Ciudades rebeldes|2012|comunes|ciudad,territorio,mercado|El derecho a la ciudad es poder cambiarla.|+marx,+lefebvre
+wallerstein|Immanuel Wallerstein|1930|2019|NA|S|El moderno sistema mundial|1974|reparto|jerarquia,mercado,ciclo|La unidad de análisis es el sistema-mundo, no el país.|+braudel,+marx
+tilly|Charles Tilly|1929|2008|NA|S|Coerción, capital y los Estados europeos|1990|mando|estado,conflicto,hacienda|La guerra hizo al Estado y el Estado hizo la guerra.|+weber
+skocpol|Theda Skocpol|1947||NA|S|Los Estados y las revoluciones sociales|1979|mando|revolucion,estado,burocracia|Las revoluciones estallan cuando el Estado se quiebra.|+bmoore
+scott|James C. Scott|1936|2024|NA|P|Seeing Like a State|1998|saber|estado,conocimiento,resistencia|El plan que ignora el saber práctico fracasa.|+kropotkin,+jjacobs
+mann|Michael Mann|1942||Eu|S|Las fuentes del poder social|1986|mando|poder,estado,red|El poder viene de redes ideológicas, económicas, militares y políticas.|+weber
+fukuyama|Francis Fukuyama|1952||NA|P|Los orígenes del orden político|2011|orden|estado,ley,instituciones|Hacen falta a la vez Estado, ley y rendición de cuentas.|+huntington,+kojeve
+levi|Margaret Levi|1947||NA|P|Of Rule and Revenue|1988|mando|hacienda,legitimidad,cooperacion|La gente cumple cuando cree que el trato es justo.|
+acemoglu|Daron Acemoglu|1967||NA|E|Por qué fracasan los países|2012|reparto|instituciones,desarrollo,poder|Las instituciones inclusivas sostienen la prosperidad.|+north
+stiglitz|Joseph Stiglitz|1943||NA|E|El precio de la desigualdad|2012|reparto|informacion,desigualdad,mercado|Con información desigual, el mercado no se corrige solo.|+keynes
+akerlof|George Akerlof|1940||NA|E|El mercado de los limones|1970|saber|informacion,mercado,incertidumbre|Cuando uno sabe más que el otro, el trato puede desaparecer.|
+kahneman|Daniel Kahneman|1934|2024|NA|Y|Pensar rápido, pensar despacio|2011|incierto|eleccion,observador,probabilidad|Pensamos con atajos que fallan de forma predecible.|+tversky,+simon
+thaler|Richard Thaler|1945||NA|E|Un pequeño empujón|2008|orden|diseno,eleccion,poder|Diseñar las opciones ya es influir en la decisión.|+kahneman
+piketty|Thomas Piketty|1971||Eu|E|El capital en el siglo XXI|2013|reparto|desigualdad,hacienda,propiedad|Si el capital rinde más que la economía, la desigualdad crece.|+ricardo,+marx
+banerjee|Abhijit Banerjee|1961||NA|E|Repensar la pobreza|2011|saber|metodo,desarrollo,causalidad|Preguntas pequeñas y bien probadas cambian políticas.|
+duflo|Esther Duflo|1972||NA|E|Buena economía para tiempos difíciles|2019|saber|metodo,desarrollo,dignidad|Los detalles del diseño deciden si una política funciona.|+banerjee
+rodrik|Dani Rodrik|1957||NA|E|La paradoja de la globalización|2011|mando|soberania,mercado,instituciones|No caben a la vez hiperglobalización, soberanía y democracia plenas.|+polanyi_k,+hirschman
+mazzucato|Mariana Mazzucato|1968||Eu|E|El Estado emprendedor|2013|orden|estado,posibilidad,desarrollo|El Estado también crea mercados y asume riesgos.|+schumpeter,+keynes
+raworth|Kate Raworth|1970||Eu|E|Economía rosquilla|2017|comunes|naturaleza,justicia,diseno|La economía cabe entre un piso social y un techo ecológico.|+meadows
+chang|Ha-Joon Chang|1963||Eu|E|Retirar la escalera|2002|reparto|desarrollo,estado,mercado|Los países ricos no hicieron lo que hoy recetan.|+list
+escobar|Arturo Escobar|1951||AL|A|La invención del Tercer Mundo|1995|vinculo|desarrollo,territorio,diseno|El desarrollo es un discurso, y otros mundos son posibles.|+foucault,+falsborda
+maxneef|Manfred Max-Neef|1932|2019|AL|E|Desarrollo a escala humana|1986|persona|desarrollo,dignidad,naturaleza|Las necesidades son pocas; lo que cambia es cómo se satisfacen.|+schumacher
+sousasantos|Boaventura de Sousa Santos|1940||Eu|S|Epistemologías del Sur|2009|saber|conocimiento,ley,reconocimiento|No hay justicia social sin justicia entre saberes.|+freire
+rcusicanqui|Silvia Rivera Cusicanqui|1949||AL|S|Ch'ixinakax utxiwa|2010|vinculo|complementariedad,interpretacion,resistencia|Lo ch'ixi une contrarios sin fundirlos.|
+krenak|Ailton Krenak|1953||AL|R|Ideas para postergar el fin del mundo|2019|comunes|naturaleza,comunidad,resistencia|La idea de una humanidad separada de la tierra es un engaño.|
+kimmerer|Robin Wall Kimmerer|1953||NA|C|Una trenza de hierba sagrada|2013|comunes|reciprocidad,naturaleza,cuidado|La tierra es un regalo y pide correspondencia.|
+kopenawa|Davi Kopenawa|1956||AL|R|La caída del cielo|2010|comunes|naturaleza,ritual,resistencia|Si mueren los chamanes y la selva, cae el cielo.|
+viveiros|Eduardo Viveiros de Castro|1951||AL|A|Metafísicas caníbales|2009|saber|observador,naturaleza,complementariedad|Muchos seres comparten cultura y habitan naturalezas distintas.|+levistrauss,+deleuze
+descola|Philippe Descola|1949||Eu|A|Más allá de la naturaleza y la cultura|2005|comunes|naturaleza,interpretacion,conocimiento|Separar naturaleza y cultura es solo una opción entre varias.|+levistrauss
+shiva|Vandana Shiva|1952||In|C|Democracia de la Tierra|2005|comunes|naturaleza,propiedad,resistencia|Las semillas son un bien común.|+gandhi
+odonnell|Guillermo O'Donnell|1936|2011|AL|P|Democracia delegativa|1994|mando|poderes,ciudadania,legitimidad|Votar no basta si quien gana no rinde cuentas.|+dahl
+lechner|Norbert Lechner|1939|2004|AL|P|Los patios interiores de la democracia|1988|vinculo|comunidad,incertidumbre,interpretacion|La política también tiene una dimensión afectiva.|
+garciacanclini|Néstor García Canclini|1939||AL|A|Culturas híbridas|1990|vinculo|interpretacion,mercado,cambio|En América Latina lo moderno y lo tradicional conviven mezclados.|+bourdieu,+gramsci
+martinbarbero|Jesús Martín-Barbero|1937|2021|AL|L|De los medios a las mediaciones|1987|vinculo|opinion,interpretacion,comunidad|Importa menos el medio que lo que la gente hace con él.|+benjamin,+gramsci
+svampa|Maristella Svampa|1961||AL|S|Las fronteras del neoextractivismo|2019|comunes|territorio,naturaleza,desarrollo|El extractivismo cambia de signo político, pero no de lógica.|
+mockus|Antanas Mockus|1952||AL|G|Anfibios culturales y divorcio entre ley, moral y cultura|1994|norma|ley,virtud,ciudadania|La convivencia mejora cuando ley, moral y cultura se acercan.|+habermas
+mgarciav|Mauricio García Villegas|1959||AL|D|El orden de la libertad|2017|norma|ley,instituciones,ciudadania|Sin orden justo la libertad es privilegio.|+bobbio,+weber
+uprimny|Rodrigo Uprimny|1959||AL|D|¿Justicia para todos?|2006|norma|constitucion,justicia,dignidad|Los derechos sociales también pueden exigirse ante un juez.|+dworkin
+fgonzalez|Fernán E. González|1939||AL|H|Poder y violencia en Colombia|2014|mando|estado,territorio,conflicto|El Estado llegó a las regiones de manera desigual.|+tilly,+elias
+dpecaut|Daniel Pécaut|1935||AL|S|Orden y violencia|1987|desacuerdo|conflicto,estado,legitimidad|En Colombia orden y violencia han convivido.|+lefort
+mturibe|María Teresa Uribe|1940|2019|AL|S|Nación, ciudadano y soberano|2001|mando|soberania,ciudadania,conflicto|En Colombia la soberanía ha estado en vilo.|+hobbes
+estzuleta|Estanislao Zuleta|1935|1990|AL|F|Elogio de la dificultad|1980|desacuerdo|conflicto,deliberacion,razon|Un pueblo maduro sabe vivir en el conflicto.|+freud,+marx,+nietzsche
+amolano|Alfredo Molano|1944|2019|AL|S|Selva adentro|1987|saber|territorio,interpretacion,resistencia|El país se conoce oyendo a quien lo camina.|
+robledo|Ángela María Robledo|||AL|G|Escritos sobre economía del cuidado|2010|vinculo|cuidado,trabajo,ley|El cuidado es trabajo y debe contarse.|
+nbostrom|Nick Bostrom|1973||Eu|F|Superinteligencia|2014|incierto|incertidumbre,expertos,informacion|El control debe pensarse antes de construir la inteligencia.|
+srussell|Stuart Russell|1962||NA|I|Human Compatible|2019|incierto|incertidumbre,diseno,valor|Una máquina útil debe dudar de cuáles son nuestras metas.|+turing,+simon
+pearl|Judea Pearl|1936||NA|I|El libro del porqué|2018|saber|causalidad,probabilidad,red|Los datos no hablan de causas sin un modelo.|+bayes,-hume
+floridi|Luciano Floridi|1964||Eu|F|The Ethics of Information|2013|norma|informacion,virtud,diseno|Vivimos en un entorno de información que también se cuida.|+shannon
+zuboff|Shoshana Zuboff|1951||NA|S|La era del capitalismo de la vigilancia|2019|persona|informacion,poder,mercado|La conducta humana se volvió materia prima.|+polanyi_k
+lessig|Lawrence Lessig|1961||NA|D|El código y otras leyes del ciberespacio|1999|norma|ley,diseno,informacion|En lo digital, el código regula como una ley.|
+benkler|Yochai Benkler|1964||NA|D|La riqueza de las redes|2006|comunes|red,cooperacion,informacion|Muchas personas pueden producir juntas sin empresa ni Estado.|+ostrom,+coase
+oneil|Cathy O'Neil|1972||NA|I|Armas de destrucción matemática|2016|persona|desigualdad,informacion,expertos|Un modelo es una opinión escrita en matemáticas.|
+crawford|Kate Crawford|1974||NA|S|Atlas de inteligencia artificial|2021|comunes|poder,trabajo,naturaleza|La IA está hecha de minerales, trabajo y datos.|+foucault
+noble|Safiya Umoja Noble|1970||NA|I|Algorithms of Oppression|2018|persona|informacion,jerarquia,reconocimiento|Los buscadores pueden repetir viejas jerarquías.|+crenshaw
+medina|Eden Medina|1976||NA|H|Revolucionarios cibernéticos|2011|orden|informacion,diseno,estado|Chile intentó gobernar su economía como una red cibernética.|+beer
+tang|Audrey Tang|1981||As|G|Plurality|2024|desacuerdo|deliberacion,informacion,cooperacion|La tecnología puede buscar acuerdos improbables entre quienes discrepan.|+weyl
+weyl|E. Glen Weyl|1985||NA|E|Mercados radicales|2018|desacuerdo|diseno,eleccion,mercado|Votar puede expresar también intensidad, no solo preferencia.|+george
+taleb|Nassim Nicholas Taleb|1960||NA|C|Antifrágil|2012|incierto|incertidumbre,probabilidad,complejidad|Algunas cosas mejoran con el desorden.|+mandelbrot,-gauss
+holling|C. S. Holling|1930|2019|NA|C|Resiliencia y estabilidad de los sistemas ecológicos|1973|incierto|complejidad,ciclo,naturaleza|Persistir no es lo mismo que mantenerse igual.|
+kauffman|Stuart Kauffman|1939||NA|C|En casa en el universo|1995|orden|emergencia,posibilidad,complejidad|Lo posible se amplía con cada paso que se da.|+darwin
+ochs|Elinor Ochs|1944||NA|A|Lenguaje y socialización|1988|vinculo|lenguaje,comunidad,ritual|Aprender a hablar es aprender a ser parte.|
+jbennett|Jane Bennett|1957||NA|P|Materia vibrante|2010|vinculo|naturaleza,entrelazamiento,red|Las cosas también tienen capacidad de afectar.|+spinoza,+latour
+braidotti|Rosi Braidotti|1954||Eu|F|Lo posthumano|2013|vinculo|entrelazamiento,naturaleza,cambio|Somos sujetos nómadas y conectados con lo no humano.|+deleuze,+spinoza
+yukhui|Yuk Hui|1985||As|F|La pregunta por la técnica en China|2016|saber|complementariedad,naturaleza,interpretacion|No hay una sola técnica universal, sino cosmotécnicas.|+heidegger,+simondon
+zhaotingyang|Zhao Tingyang|1961||Ch|F|Tianxia|2016|orden|armonia,territorio,instituciones|El mundo debería pensarse como un solo cuerpo político.|+confucio
+rhodes|Rob Rhodes|1944||Eu|P|Understanding Governance|1997|orden|red,estado,instituciones|Gobernar pasa por redes que se organizan solas.|
+kooiman|Jan Kooiman|||Eu|P|Governing as Governance|2003|orden|complejidad,red,cooperacion|Nadie solo tiene el saber para resolver problemas complejos.|
+stoker|Gerry Stoker|1955||Eu|P|Governance as Theory: Five Propositions|1998|orden|red,legitimidad,estado|La gobernanza desdibuja la frontera entre lo público y lo privado.|+rhodes
+hood|Christopher Hood|1947||Eu|P|The Tools of Government|1983|orden|diseno,informacion,burocracia|Todo gobierno opera con información, autoridad, dinero y organización.|
+mhmoore|Mark H. Moore|1947||NA|G|Gestión estratégica y creación de valor en el sector público|1995|orden|valor,burocracia,legitimidad|El directivo público crea valor si tiene apoyo y capacidad.|
+aguilarv|Luis F. Aguilar Villanueva|1938||AL|P|Gobernanza y gestión pública|2006|orden|red,estado,burocracia|El gobierno es necesario, pero ya no basta para dirigir la sociedad.|+weber
+hooghe|Liesbet Hooghe|1962||Eu|P|Multi-level Governance and European Integration|2001|orden|federalismo,territorio,red|La autoridad se reparte entre muchos niveles.|+vostrom
+sabel|Charles Sabel|1947||NA|D|Learning from Difference|2008|incierto|incertidumbre,deliberacion,conocimiento|Se pueden fijar metas provisionales y corregirlas comparando.|+dewey
+mitchell_m|Melanie Mitchell|1969||NA|I|Complexity: A Guided Tour|2009|orden|complejidad,emergencia,informacion|Todavía no hay una sola ciencia de la complejidad.|+holland
+wolfram|Stephen Wolfram|1959||NA|I|Un nuevo tipo de ciencia|2002|incierto|complejidad,emergencia,informacion|Reglas simples pueden dar conductas que solo se conocen corriéndolas.|+turing
+evaking|R. Eva King|||NA|P|Quantum Governance: Designing Decision Systems for the Age of Uncertainty|2025|incierto|entrelazamiento,posibilidad,diseno|Propone pasar de predecir y controlar a relacionarse con la complejidad.|
+perrier|Elija Perrier|||Oc|D|The Quantum Governance Stack|2022|norma|instituciones,diseno,informacion|Usa el término para otra cosa: cómo regular las tecnologías cuánticas entre Estados, empresas y sociedad.|

@@ -1,0 +1,119 @@
+jelinek|Georg Jellinek|1851|1911|Eu|D|Teoría general del Estado|1900|norma|estado,soberania,territorio|El Estado es territorio, pueblo y poder, y se limita por su propio derecho.|
+lebon|Gustave Le Bon|1841|1931|Eu|S|Psicología de las masas|1895|desacuerdo|opinion,emergencia,poder|La multitud piensa distinto de quienes la forman.|
+marti|José Martí|1853|1895|AL|L|Nuestra América|1891|vinculo|territorio,legitimidad,reconocimiento|El buen gobernante es quien conoce los elementos de su país.|+bolivar
+poincare|Henri Poincaré|1854|1912|Eu|C|La ciencia y la hipótesis|1902|incierto|complejidad,metodo,incertidumbre|Diferencias mínimas al inicio pueden dar resultados enormes.|-laplace
+tonnies|Ferdinand Tönnies|1855|1936|Eu|S|Comunidad y sociedad|1887|vinculo|comunidad,mercado,cambio|Lo que nos une por arraigo no es lo mismo que lo que nos une por contrato.|+hobbes,+marx
+wilson|Woodrow Wilson|1856|1924|NA|P|El estudio de la administración|1887|orden|burocracia,instituciones,expertos|La administración debe estudiarse aparte de la contienda política.|
+taylor_f|Frederick W. Taylor|1856|1915|NA|G|Principios de la administración científica|1911|orden|trabajo,metodo,expertos|Habría una única mejor manera de hacer cada tarea.|+babbage
+freud|Sigmund Freud|1856|1939|Eu|Y|El malestar en la cultura|1930|norma|conflicto,ley,interpretacion|La vida en común se paga con renuncias que dejan malestar.|+lebon
+saussure|Ferdinand de Saussure|1857|1913|Eu|L|Curso de lingüística general|1916|vinculo|lenguaje,red,interpretacion|El sentido de un signo depende de sus diferencias con los demás.|
+veblen|Thorstein Veblen|1857|1929|NA|E|Teoría de la clase ociosa|1899|reparto|instituciones,desigualdad,jerarquia|El consumo sirve para mostrar rango.|+spencer,-marshall
+durkheim|Émile Durkheim|1858|1917|Eu|S|La división del trabajo social|1893|vinculo|comunidad,trabajo,ritual|La diferencia entre personas también puede unirlas.|+comte,-spencer
+simmel|Georg Simmel|1858|1918|Eu|S|Sociología|1908|vinculo|red,conflicto,ciudad|La sociedad no es una cosa: es interacción.|+kant
+webb|Beatrice Webb|1858|1943|Eu|S|La democracia industrial|1897|reparto|cooperacion,trabajo,instituciones|Un mínimo nacional protege a todos del deterioro.|
+planck|Max Planck|1858|1947|Eu|C|Sobre la ley de distribución de energía|1900|saber|naturaleza,cambio,probabilidad|La energía se intercambia en porciones discretas.|
+mosca|Gaetano Mosca|1858|1941|Eu|P|Elementos de ciencia política|1896|mando|poder,jerarquia,legitimidad|Una minoría organizada gobierna siempre a una mayoría dispersa.|+maquiavelo
+boas|Franz Boas|1858|1942|NA|A|La mentalidad del hombre primitivo|1911|vinculo|interpretacion,reconocimiento,metodo|Cada cultura se entiende por su propia historia.|+herder,-spencer
+dewey|John Dewey|1859|1952|NA|F|La opinión pública y sus problemas|1927|desacuerdo|deliberacion,comunidad,conocimiento|Quien usa el zapato sabe dónde aprieta.|+peirce,+wjames,-lippmann
+bergson|Henri Bergson|1859|1941|Eu|F|La evolución creadora|1907|incierto|cambio,posibilidad,conocimiento|El tiempo vivido crea lo que ningún cálculo anticipa.|-spencer
+husserl|Edmund Husserl|1859|1938|Eu|F|La crisis de las ciencias europeas|1936|saber|observador,conocimiento,interpretacion|La ciencia olvida el mundo vivido del que nació.|+descartes
+addams|Jane Addams|1860|1935|NA|S|Democracia y ética social|1902|vinculo|cuidado,comunidad,ciudad|La democracia se aprende conviviendo con quien es distinto.|+dewey
+tagore|Rabindranath Tagore|1861|1941|In|L|Nacionalismo|1917|vinculo|comunidad,armonia,estado|La nación como máquina sacrifica lo humano.|
+whitehead|Alfred North Whitehead|1861|1947|Eu|F|Proceso y realidad|1929|vinculo|entrelazamiento,cambio,naturaleza|La realidad está hecha de sucesos, no de cosas.|+leibniz,+heraclito
+hilbert|David Hilbert|1862|1943|Eu|C|Fundamentos de la geometría|1899|saber|metodo,verdad,razon|Las matemáticas pueden fundarse en axiomas consistentes.|+euclides,+cantor
+follett|Mary Parker Follett|1868|1933|NA|G|La experiencia creadora|1924|desacuerdo|poder,cooperacion,conflicto|El poder con otros rinde más que el poder sobre otros.|+wjames
+weber|Max Weber|1864|1920|Eu|S|Economía y sociedad|1922|mando|legitimidad,burocracia,estado|El Estado reclama con éxito el monopolio de la violencia legítima.|+jelinek,+nietzsche,-marx
+liangqichao|Liang Qichao|1873|1929|Ch|P|El nuevo pueblo|1902|mando|ciudadania,estado,cambio|Sin ciudadanos nuevos no hay Estado nuevo.|+huangzongxi,+fukuzawa
+sunyatsen|Sun Yat-sen|1866|1925|Ch|G|Los tres principios del pueblo|1924|mando|estado,poderes,desarrollo|Nación, democracia y sustento van juntos.|+montesquieu,+george
+dubois|W. E. B. Du Bois|1868|1963|NA|S|Las almas del pueblo negro|1903|persona|reconocimiento,desigualdad,observador|Mirarse con los ojos de quien desprecia parte la conciencia en dos.|+douglass,+wjames
+gandhi|Mohandas Gandhi|1869|1948|In|G|Hind Swaraj|1909|mando|resistencia,virtud,comunidad|Los medios son la semilla del fin.|+thoreau,+mahavira
+lenin|Vladímir Lenin|1870|1924|Eu|P|El Estado y la revolución|1917|mando|revolucion,estado,hegemonia|El Estado burgués no se hereda: se rompe.|+marx,+engels
+luxemburgo|Rosa Luxemburgo|1871|1919|Eu|E|La acumulación del capital|1913|desacuerdo|revolucion,mercado,opinion|La libertad es siempre la de quien piensa distinto.|+marx,-lenin
+russell|Bertrand Russell|1872|1970|Eu|F|El poder|1938|mando|poder,razon,lenguaje|El poder es a lo social lo que la energía a la física.|+frege
+mauss|Marcel Mauss|1872|1950|Eu|A|Ensayo sobre el don|1925|vinculo|reciprocidad,ritual,valor|Todo regalo obliga a dar, recibir y devolver.|+durkheim
+aurobindo|Sri Aurobindo|1872|1950|In|R|El ideal de la unidad humana|1918|vinculo|comunidad,cambio,federalismo|La unidad humana será libre y diversa o no será.|+shankara
+michels|Robert Michels|1876|1936|Eu|S|Los partidos políticos|1911|mando|jerarquia,burocracia,poder|Quien dice organización dice oligarquía.|+mosca,+weber
+iqbal|Muhammad Iqbal|1877|1938|In|F|La reconstrucción del pensamiento religioso en el islam|1930|norma|interpretacion,cambio,ley|El principio de movimiento del islam es la reinterpretación.|+rumi,+bergson
+pigou|Arthur Cecil Pigou|1877|1959|Eu|E|La economía del bienestar|1920|comunes|hacienda,mercado,naturaleza|Quien causa un daño a otros debe ver ese costo en el precio.|+marshall
+buber|Martin Buber|1878|1965|Eu|F|Yo y tú|1923|vinculo|reconocimiento,amistad,comunidad|La persona se hace en el encuentro.|
+einstein|Albert Einstein|1879|1955|Eu|C|Sobre la electrodinámica de los cuerpos en movimiento|1905|saber|observador,naturaleza,causalidad|No hay reloj universal: medir depende del marco.|+maxwell,+poincare,-newton
+noether|Emmy Noether|1882|1935|Eu|C|Problemas variacionales invariantes|1918|orden|naturaleza,armonia,razon|Detrás de cada simetría hay algo que se conserva.|+hilbert,+einstein
+kelsen|Hans Kelsen|1881|1973|Eu|D|Teoría pura del derecho|1934|norma|ley,jerarquia,constitucion|Cada norma vale por otra superior que la autoriza.|+kant,+jelinek
+neurath|Otto Neurath|1882|1945|Eu|S|Proposiciones protocolares|1932|saber|conocimiento,informacion,cooperacion|Reparamos el barco del saber en alta mar, sin dique seco.|
+jaspers|Karl Jaspers|1883|1969|Eu|F|Origen y meta de la historia|1949|vinculo|cambio,interpretacion,comunidad|Entre el 800 y el 200 a. C. varias civilizaciones despertaron a la vez.|+kant,+weber
+ortega|José Ortega y Gasset|1883|1955|Eu|F|La rebelión de las masas|1930|mando|opinion,observador,expertos|El especialista puede ser un ignorante instruido.|+husserl
+keynes|John Maynard Keynes|1883|1946|Eu|E|Teoría general de la ocupación, el interés y el dinero|1936|incierto|incertidumbre,estado,trabajo|Sobre el futuro lejano simplemente no sabemos, y aun así hay que decidir.|+malthus,-ricardo
+schumpeter|Joseph Schumpeter|1883|1950|Eu|E|Capitalismo, socialismo y democracia|1942|incierto|cambio,mercado,ciclo|El capitalismo avanza destruyendo lo que creó.|+marx,+walras
+bohr|Niels Bohr|1885|1962|Eu|C|El postulado cuántico y el desarrollo reciente de la teoría atómica|1928|saber|complementariedad,observador,lenguaje|Descripciones incompatibles pueden ser ambas necesarias.|+planck,-einstein
+knight|Frank Knight|1885|1972|NA|E|Riesgo, incertidumbre y beneficio|1921|incierto|incertidumbre,probabilidad,mercado|El riesgo se calcula; la incertidumbre no.|+cantillon
+polanyi_k|Karl Polanyi|1886|1964|Eu|E|La gran transformación|1944|comunes|mercado,comunidad,reciprocidad|La economía estaba dentro de la sociedad hasta que se quiso al revés.|+mauss,-smith
+schrodinger|Erwin Schrödinger|1887|1961|Eu|C|La situación actual en la mecánica cuántica|1935|vinculo|entrelazamiento,posibilidad,observador|Dos sistemas que interactuaron ya no pueden describirse por separado.|+einstein,-bohr
+born|Max Born|1882|1970|Eu|C|Sobre la mecánica cuántica de las colisiones|1926|incierto|probabilidad,naturaleza,incertidumbre|La teoría no da el resultado, sino su probabilidad.|+planck
+benedict|Ruth Benedict|1887|1948|NA|A|El hombre y la cultura|1934|vinculo|interpretacion,ritual,comunidad|Cada cultura elige un arco de posibilidades humanas.|+boas
+schmitt|Carl Schmitt|1888|1985|Eu|D|Teología política|1922|mando|soberania,conflicto,poder|Afirmó que manda quien decide sobre la excepción; puso su teoría al servicio del nazismo.|+hobbes,-kelsen
+lippmann|Walter Lippmann|1889|1974|NA|P|La opinión pública|1922|saber|opinion,expertos,informacion|Actuamos sobre imágenes del mundo, no sobre el mundo.|
+wittgenstein|Ludwig Wittgenstein|1889|1951|Eu|F|Investigaciones filosóficas|1953|norma|lenguaje,interpretacion,comunidad|Seguir una regla es una práctica, no una fórmula.|+frege,+russell
+heidegger|Martin Heidegger|1889|1976|Eu|F|La pregunta por la técnica|1954|vinculo|naturaleza,interpretacion,verdad|La técnica moderna hace ver todo como reserva disponible.|+husserl,+heraclito
+collingwood|R. G. Collingwood|1889|1943|Eu|H|Idea de la historia|1946|saber|interpretacion,conocimiento,metodo|Conocer el pasado es volver a pensar sus pensamientos.|+vico
+ambedkar|B. R. Ambedkar|1891|1956|In|D|La aniquilación de la casta|1936|persona|dignidad,constitucion,desigualdad|Sin democracia social, la política descansa sobre un volcán.|+dewey,+buda,-gandhi
+gramsci|Antonio Gramsci|1891|1937|Eu|P|Cuadernos de la cárcel|1935|mando|hegemonia,opinion,conflicto|Se domina con consentimiento, no solo con fuerza.|+marx,+maquiavelo,+lenin
+hushi|Hu Shih|1891|1962|Ch|F|Esbozo de historia de la filosofía china|1919|saber|metodo,escepticismo,cambio|Hipótesis audaces, comprobación minuciosa.|+dewey
+benjamin|Walter Benjamin|1892|1940|Eu|F|Sobre el concepto de historia|1940|saber|interpretacion,justicia,posibilidad|La historia debe leerse a contrapelo, del lado de los vencidos.|+marx
+mao|Mao Zedong|1893|1976|Ch|G|Sobre la contradicción|1937|desacuerdo|conflicto,revolucion,poder|Sostuvo que en cada situación hay una contradicción principal que ordena las demás.|+lenin,+sunzi
+mariategui|José Carlos Mariátegui|1894|1930|AL|P|Siete ensayos de interpretación de la realidad peruana|1928|comunes|territorio,propiedad,comunidad|El problema del indio es el problema de la tierra.|+marx,+gramsci
+wiener|Norbert Wiener|1894|1964|NA|I|Cibernética|1948|orden|informacion,red,diseno|Gobernar es corregir el rumbo con retroalimentación.|+leibniz,+maxwell
+mannheim|Karl Mannheim|1893|1947|Eu|S|Ideología y utopía|1929|saber|observador,conocimiento,posibilidad|Todo pensamiento se sitúa en una posición social.|+marx,+weber
+bajtin|Mijaíl Bajtín|1895|1975|Eu|L|Problemas de la poética de Dostoievski|1929|desacuerdo|lenguaje,complementariedad,opinion|La verdad nace entre voces, no dentro de una sola.|+buber
+vygotski|Lev Vygotski|1896|1934|Eu|Y|Pensamiento y lenguaje|1934|vinculo|lenguaje,cooperacion,conocimiento|Pensamos con herramientas que primero fueron compartidas.|
+elias|Norbert Elias|1897|1990|Eu|S|El proceso de la civilización|1939|orden|red,estado,cambio|El Estado y el autocontrol crecieron juntos.|+weber,+freud
+myrdal|Gunnar Myrdal|1898|1987|Eu|E|Teoría económica y regiones subdesarrolladas|1957|reparto|desarrollo,desigualdad,ciclo|La pobreza se alimenta a sí misma si nadie interviene.|
+cassirer|Ernst Cassirer|1874|1945|Eu|F|El mito del Estado|1946|mando|ritual,estado,lenguaje|El mito político se fabrica con técnica.|+kant
+hayek|Friedrich Hayek|1899|1992|Eu|E|El uso del conocimiento en la sociedad|1945|orden|informacion,emergencia,mercado|El saber necesario está disperso y ningún centro lo reúne.|+menger,+hume,+ferguson,-keynes
+strauss_l|Leo Strauss|1899|1973|NA|P|Derecho natural e historia|1953|norma|natural,interpretacion,virtud|Olvidar a los antiguos deja sin medida a los modernos.|+platon,+maimonides,-weber
+mises|Ludwig von Mises|1881|1973|Eu|E|La acción humana|1949|orden|eleccion,mercado,valor|Sin precios no hay cálculo económico racional.|+menger
+pauli|Wolfgang Pauli|1900|1958|Eu|C|La influencia de las ideas arquetípicas en Kepler|1952|saber|complementariedad,armonia,naturaleza|La física y la psique podrían ser aspectos de lo mismo.|+bohr,+kepler,+jung
+jung|Carl Gustav Jung|1875|1961|Eu|Y|Arquetipos e inconsciente colectivo|1934|vinculo|interpretacion,entrelazamiento,armonia|Los pueblos sueñan con imágenes compartidas.|-freud
+gadamer|Hans-Georg Gadamer|1900|2002|Eu|F|Verdad y método|1960|desacuerdo|interpretacion,lenguaje,verdad|Comprender es dejar que dos horizontes se encuentren.|+heidegger,+aristoteles
+heisenberg|Werner Heisenberg|1901|1976|Eu|C|Física y filosofía|1958|incierto|incertidumbre,observador,posibilidad|No vemos la naturaleza en sí, sino expuesta a nuestra pregunta.|+bohr,+born,+platon
+lacan|Jacques Lacan|1901|1981|Eu|Y|Escritos|1966|persona|lenguaje,ley,reconocimiento|El deseo pasa siempre por el lenguaje de otro.|+freud,+saussure,+hegel
+dirac|Paul Dirac|1902|1984|Eu|C|Principios de la mecánica cuántica|1930|saber|naturaleza,razon,posibilidad|Los estados pueden sumarse y formar otro estado.|+heisenberg,+schrodinger
+popper|Karl Popper|1902|1994|Eu|F|La sociedad abierta y sus enemigos|1945|incierto|escepticismo,cambio,instituciones|Lo importante es poder cambiar de gobierno sin sangre y corregir el error.|+hume,-platon,-hegel,-marx
+braudel|Fernand Braudel|1902|1985|Eu|H|El Mediterráneo|1949|orden|territorio,ciclo,mercado|Bajo los sucesos corre una historia lenta.|
+polanyi_m|Michael Polanyi|1891|1976|Eu|F|Conocimiento personal|1958|saber|conocimiento,expertos,emergencia|Sabemos más de lo que podemos decir.|
+nishida|Nishida Kitarō|1870|1945|As|F|Indagación del bien|1911|vinculo|observador,entrelazamiento,complementariedad|La experiencia es anterior a la división entre sujeto y objeto.|+wjames,+dogen
+morgenthau|Hans Morgenthau|1904|1980|NA|P|Política entre las naciones|1948|desacuerdo|poder,conflicto,estado|El interés definido como poder guía a los Estados.|+tucidides,+weber
+vonneumann|John von Neumann|1903|1957|NA|C|Teoría de juegos y comportamiento económico|1944|desacuerdo|eleccion,cooperacion,probabilidad|Los conflictos de intereses tienen estructura matemática.|+hilbert,+edgeworth
+morgenstern|Oskar Morgenstern|1902|1977|NA|E|Sobre la exactitud de la observación económica|1950|saber|informacion,escepticismo,eleccion|Todo dato económico trae error y conviene decirlo.|+vonneumann
+ramsey|Frank Ramsey|1903|1930|Eu|F|Verdad y probabilidad|1926|incierto|probabilidad,eleccion,verdad|La creencia se mide por la apuesta que aceptarías.|+keynes,+wittgenstein
+kalecki|Michał Kalecki|1899|1970|Eu|E|Aspectos políticos del pleno empleo|1943|reparto|trabajo,poder,ciclo|El pleno empleo se frena por razones políticas, no técnicas.|+marx,+luxemburgo
+kojeve|Alexandre Kojève|1902|1968|Eu|F|Introducción a la lectura de Hegel|1947|vinculo|reconocimiento,conflicto,estado|La historia es una lucha por ser reconocido.|+hegel
+bachelard|Gaston Bachelard|1884|1962|Eu|F|La formación del espíritu científico|1938|saber|conocimiento,cambio,metodo|Se conoce contra un conocimiento anterior.|
+fleck|Ludwik Fleck|1896|1961|Eu|S|La génesis y el desarrollo de un hecho científico|1935|saber|conocimiento,comunidad,observador|Los hechos se forman dentro de un estilo de pensamiento.|
+bateson|Gregory Bateson|1904|1980|NA|A|Pasos hacia una ecología de la mente|1972|vinculo|informacion,entrelazamiento,naturaleza|La mente no está en la cabeza, sino en el circuito.|+wiener
+horkheimer|Max Horkheimer|1895|1973|Eu|F|Teoría tradicional y teoría crítica|1937|saber|razon,conocimiento,cambio|Una teoría que ignora a quién sirve ya sirve a alguien.|+marx,+weber
+adorno|Theodor W. Adorno|1903|1969|Eu|F|Dialéctica negativa|1966|persona|razon,reconocimiento,resistencia|Lo que no encaja en el concepto merece ser escuchado.|+horkheimer,+hegel,+benjamin
+marcuse|Herbert Marcuse|1898|1979|NA|F|El hombre unidimensional|1964|persona|hegemonia,posibilidad,opinion|La comodidad puede ser una forma de control.|+marx,+freud
+sartre|Jean-Paul Sartre|1905|1980|Eu|F|El ser y la nada|1943|persona|posibilidad,eleccion,reconocimiento|Estamos condenados a elegir.|+husserl,+heidegger
+aron|Raymond Aron|1905|1983|Eu|S|Paz y guerra entre las naciones|1962|incierto|conflicto,incertidumbre,poder|Se decide entre lo preferible y lo detestable, no entre bien y mal.|+tocqueville,+weber
+arendt|Hannah Arendt|1906|1975|NA|P|La condición humana|1958|mando|poder,ciudadania,posibilidad|El poder surge cuando la gente actúa junta y se deshace cuando se dispersa.|+aristoteles,+heidegger,+jaspers
+godel|Kurt Gödel|1906|1978|Eu|C|Sobre proposiciones formalmente indecidibles|1931|saber|razon,verdad,incertidumbre|Todo sistema suficientemente rico tiene verdades que no puede probar.|-hilbert
+senghor|Léopold Sédar Senghor|1906|2001|Af|G|Libertad I: Negritud y humanismo|1964|vinculo|reconocimiento,armonia,comunidad|Lo universal es un encuentro del dar y el recibir.|
+levinas|Emmanuel Levinas|1906|1995|Eu|F|Totalidad e infinito|1961|vinculo|cuidado,justicia,reconocimiento|El rostro del otro obliga antes de cualquier contrato.|+husserl,-heidegger
+beauvoir|Simone de Beauvoir|1908|1986|Eu|F|El segundo sexo|1949|persona|reconocimiento,desigualdad,posibilidad|No se nace mujer: se llega a serlo.|+hegel,+sartre
+levistrauss|Claude Lévi-Strauss|1908|2009|Eu|A|Antropología estructural|1958|vinculo|lenguaje,red,reciprocidad|Mitos y parentescos tienen gramática.|+saussure,+mauss
+merleau|Maurice Merleau-Ponty|1908|1961|Eu|F|Fenomenología de la percepción|1945|saber|observador,conocimiento,entrelazamiento|Conocemos con el cuerpo, desde un lugar.|+husserl
+galbraith|John Kenneth Galbraith|1908|2006|NA|E|La sociedad opulenta|1958|reparto|poder,desigualdad,estado|Puede haber opulencia privada y miseria pública a la vez.|+keynes,+veblen
+weil|Simone Weil|1909|1943|Eu|F|Echar raíces|1949|persona|cuidado,dignidad,comunidad|El arraigo es una necesidad del alma.|+platon,+marx
+berlin|Isaiah Berlin|1909|1997|Eu|F|Dos conceptos de libertad|1958|desacuerdo|complementariedad,dignidad,conflicto|Los fines valiosos chocan y no hay fórmula que los reconcilie.|+herder,+vico
+bobbio|Norberto Bobbio|1909|2004|Eu|D|El futuro de la democracia|1984|norma|constitucion,deliberacion,ley|La democracia es un conjunto de reglas para decidir juntos.|+kelsen,+hobbes
+drucker|Peter Drucker|1909|2005|NA|G|La práctica de la administración|1954|orden|conocimiento,trabajo,instituciones|La institución existe para resultados que están fuera de ella.|
+merton|Robert K. Merton|1910|2003|NA|S|Teoría y estructura sociales|1949|orden|causalidad,burocracia,informacion|Una definición falsa puede volverse verdadera por sus consecuencias.|+durkheim
+coase|Ronald Coase|1910|2013|Eu|E|El problema del costo social|1960|comunes|instituciones,mercado,propiedad|Lo que cuesta ponerse de acuerdo explica por qué hay empresas y normas.|-pigou
+austin|J. L. Austin|1911|1960|Eu|F|Cómo hacer cosas con palabras|1962|norma|lenguaje,ritual,instituciones|Decir es también hacer.|
+turing|Alan Turing|1912|1954|Eu|I|Sobre los números computables|1936|saber|informacion,razon,metodo|Hay preguntas bien planteadas que ningún procedimiento decide.|+godel,+hilbert
+camus|Albert Camus|1913|1960|Af|L|El hombre rebelde|1951|persona|resistencia,dignidad,justicia|Rebelarse también es fijar un límite.|+nietzsche,-sartre
+cesaire|Aimé Césaire|1913|2008|AL|L|Discurso sobre el colonialismo|1950|persona|resistencia,reconocimiento,poder|La colonización también embrutece al colonizador.|+senghor
+paz|Octavio Paz|1914|1998|AL|L|El ogro filantrópico|1979|mando|estado,burocracia,interpretacion|El Estado mexicano fue patrimonial antes que moderno.|
+prebisch|Raúl Prebisch|1901|1986|AL|E|El desarrollo económico de América Latina|1949|reparto|desarrollo,desigualdad,mercado|El comercio entre centro y periferia no reparte por igual.|+keynes,-ricardo
+freyre|Gilberto Freyre|1900|1987|AL|S|Casa-grande y senzala|1933|vinculo|comunidad,jerarquia,interpretacion|Leyó a Brasil desde la mezcla y la casa patriarcal.|+boas
+cjames|C. L. R. James|1901|1989|AL|H|Los jacobinos negros|1938|persona|revolucion,resistencia,ciudadania|En Haití los esclavizados tomaron en serio la libertad universal.|+marx

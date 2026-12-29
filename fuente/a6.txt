@@ -1,0 +1,115 @@
+hirschman|Albert O. Hirschman|1915|2012|NA|E|Salida, voz y lealtad|1970|incierto|posibilidad,desarrollo,resistencia|Quien está inconforme puede irse o hablar; la lealtad hace que hable.|+maquiavelo,+montaigne,-hayek
+simon|Herbert A. Simon|1916|2001|NA|I|El comportamiento administrativo|1947|incierto|eleccion,burocracia,informacion|No optimizamos: buscamos algo suficientemente bueno.|-taylor_f
+shannon|Claude Shannon|1916|2001|NA|I|Una teoría matemática de la comunicación|1948|saber|informacion,probabilidad,incertidumbre|La información mide la sorpresa que se resuelve.|+boole,+wiener
+mills|C. Wright Mills|1916|1962|NA|S|La imaginación sociológica|1959|mando|poder,opinion,interpretacion|Los problemas privados suelen ser asuntos públicos.|+weber,+dewey
+goffman|Erving Goffman|1922|1982|NA|S|La presentación de la persona en la vida cotidiana|1956|vinculo|ritual,observador,dignidad|La vida social se actúa ante otros.|+durkheim,+simmel
+jjacobs|Jane Jacobs|1916|2006|NA|S|Muerte y vida de las grandes ciudades|1961|orden|ciudad,emergencia,complejidad|La calle viva se ordena con miles de ojos, no con un plan.|
+bertalanffy|Ludwig von Bertalanffy|1901|1972|Eu|I|Teoría general de los sistemas|1968|orden|complejidad,naturaleza,red|Sistemas muy distintos comparten principios de organización.|
+ashby|W. Ross Ashby|1903|1972|Eu|I|Introducción a la cibernética|1956|orden|complejidad,informacion,diseno|Solo la variedad puede absorber la variedad.|+wiener,+shannon
+beer|Stafford Beer|1926|2002|Eu|I|Cerebro de la empresa|1972|orden|diseno,informacion,red|El propósito de un sistema es lo que hace.|+ashby,+wiener
+vonfoerster|Heinz von Foerster|1911|2002|NA|I|Las semillas de la cibernética|1981|saber|observador,complejidad,posibilidad|Actúa siempre de modo que aumenten las opciones.|+wiener,+wittgenstein
+fanon|Frantz Fanon|1925|1961|AL|P|Los condenados de la tierra|1961|persona|resistencia,reconocimiento,revolucion|Cada generación descubre su misión y la cumple o la traiciona.|+cesaire,+hegel,+sartre
+bell_j|John Stewart Bell|1928|1990|Eu|C|Sobre la paradoja de Einstein, Podolsky y Rosen|1964|vinculo|entrelazamiento,causalidad,probabilidad|Ninguna teoría local de variables ocultas reproduce las predicciones cuánticas.|+bohm,-einstein
+bohm|David Bohm|1917|1992|Eu|C|La totalidad y el orden implicado|1980|vinculo|entrelazamiento,armonia,deliberacion|Lo separado es la superficie de un orden que se pliega.|+einstein,-bohr
+feynman|Richard Feynman|1918|1988|NA|C|El carácter de la ley física|1965|incierto|probabilidad,posibilidad,escepticismo|Se puede vivir con la duda y no saber.|+dirac
+everett|Hugh Everett III|1930|1982|NA|C|Formulación de estado relativo de la mecánica cuántica|1957|saber|observador,posibilidad,entrelazamiento|El resultado solo existe relativo al estado del observador.|-bohr
+wheeler|John Archibald Wheeler|1911|2008|NA|C|Información, física, cuántica|1989|saber|informacion,observador,posibilidad|Lo físico nace de preguntas que se responden sí o no.|+bohr
+wigner|Eugene Wigner|1902|1995|NA|C|Observaciones sobre la cuestión mente-cuerpo|1961|saber|observador,conocimiento,naturaleza|Dos observadores pueden describir distinto el mismo hecho.|+vonneumann
+prigogine|Ilya Prigogine|1917|2003|Eu|C|La nueva alianza|1979|orden|complejidad,emergencia,cambio|Lejos del equilibrio, la fluctuación crea orden.|+bergson,-laplace
+lorenz|Edward Lorenz|1917|2008|NA|C|Flujo determinista no periódico|1963|incierto|complejidad,incertidumbre,causalidad|Un sistema puede ser determinista e impredecible.|+poincare
+mandelbrot|Benoît Mandelbrot|1924|2010|NA|C|La geometría fractal de la naturaleza|1982|incierto|complejidad,naturaleza,probabilidad|Lo irregular tiene forma y los extremos importan.|
+arrow|Kenneth Arrow|1921|2017|NA|E|Elección social y valores individuales|1951|desacuerdo|eleccion,deliberacion,valor|Ningún sistema de votación por orden cumple a la vez condiciones razonables.|+condorcet,+vonneumann
+samuelson|Paul Samuelson|1915|2009|NA|E|La teoría pura del gasto público|1954|comunes|hacienda,valor,cooperacion|Hay bienes que todos disfrutan y nadie quiere pagar.|+keynes
+friedman|Milton Friedman|1912|2006|NA|E|Capitalismo y libertad|1962|mando|mercado,eleccion,estado|El mercado permite unanimidad sin uniformidad.|+smith,+hayek,-keynes
+nash|John Nash|1928|2015|NA|C|Juegos no cooperativos|1951|desacuerdo|eleccion,conflicto,cooperacion|Hay equilibrio cuando nadie gana cambiando solo.|+vonneumann
+schelling_t|Thomas Schelling|1921|2016|NA|E|Micromotivos y macroconducta|1978|orden|emergencia,conflicto,ciudad|Preferencias leves pueden producir una segregación que nadie quiso.|+nash
+buchanan|James M. Buchanan|1919|2013|NA|E|El cálculo del consenso|1962|norma|constitucion,eleccion,hacienda|Importa más elegir bien las reglas que la jugada.|+hobbes
+downs|Anthony Downs|1930|2021|NA|P|Teoría económica de la democracia|1957|desacuerdo|eleccion,opinion,informacion|Informarse para votar cuesta, y por eso muchos no lo hacen.|+schumpeter
+olson|Mancur Olson|1932|1998|NA|E|La lógica de la acción colectiva|1965|comunes|cooperacion,eleccion,poder|Los grupos grandes no actúan por su interés sin incentivos.|+samuelson
+hardin|Garrett Hardin|1915|2003|NA|C|La tragedia de los comunes|1968|comunes|naturaleza,propiedad,conflicto|Sostuvo que un recurso abierto a todos termina destruido.|+malthus
+ostrom|Elinor Ostrom|1933|2012|NA|P|El gobierno de los bienes comunes|1990|comunes|instituciones,cooperacion,comunidad|Las comunidades pueden cuidar un bien común con reglas propias.|-hardin,-olson,+vostrom
+vostrom|Vincent Ostrom|1919|2012|NA|P|La crisis intelectual de la administración pública|1973|orden|federalismo,instituciones,red|Muchos centros de decisión pueden gobernar mejor que uno.|+tocqueville,-wilson
+north|Douglass North|1920|2015|NA|E|Instituciones, cambio institucional y desempeño económico|1990|norma|instituciones,cambio,desarrollo|Las instituciones son las reglas del juego.|+coase
+williamson|Oliver Williamson|1932|2020|NA|E|Las instituciones económicas del capitalismo|1985|orden|instituciones,jerarquia,mercado|Mercado y jerarquía son formas alternativas de gobernar tratos.|+coase,+simon
+dahl|Robert Dahl|1915|2014|NA|P|La poliarquía|1971|mando|ciudadania,poder,deliberacion|La democracia real es competencia y participación en grados.|+madison
+lindblom|Charles Lindblom|1917|2018|NA|P|La ciencia de salir del paso|1959|incierto|incertidumbre,cambio,burocracia|Las políticas avanzan por ajustes, no por grandes diseños.|+simon
+easton|David Easton|1917|2014|NA|P|El sistema político|1953|orden|estado,informacion,legitimidad|La política asigna valores con autoridad para una sociedad.|+bertalanffy
+deutsch_k|Karl Deutsch|1912|1992|NA|P|Los nervios del gobierno|1963|orden|informacion,poder,red|Gobernar es un asunto de comunicación más que de fuerza.|+wiener
+lasswell|Harold Lasswell|1902|1978|NA|P|La orientación hacia las políticas|1951|saber|expertos,opinion,poder|Las ciencias deben ponerse al servicio de la decisión democrática.|+dewey
+wildavsky|Aaron Wildavsky|1930|1993|NA|P|Implementación|1973|orden|burocracia,cooperacion,incertidumbre|Muchas decisiones razonables juntas pueden frenar una política.|+lindblom
+almond|Gabriel Almond|1911|2002|NA|P|La cultura cívica|1963|vinculo|ciudadania,comunidad,legitimidad|La democracia necesita hábitos, no solo reglas.|+tocqueville
+bmoore|Barrington Moore|1913|2005|NA|S|Los orígenes sociales de la dictadura y la democracia|1966|mando|revolucion,propiedad,territorio|El trato entre campo y ciudad marcó los regímenes modernos.|+marx
+rostow|Walt Rostow|1916|2003|NA|E|Las etapas del crecimiento económico|1960|reparto|desarrollo,cambio,mercado|Propuso que todos los países recorren etapas parecidas.|
+lewis_a|W. Arthur Lewis|1915|1991|AL|E|Desarrollo económico con oferta ilimitada de trabajo|1954|reparto|desarrollo,trabajo,desigualdad|El crecimiento parte de una economía dual.|+ricardo
+rawls|John Rawls|1921|2002|NA|F|Teoría de la justicia|1971|reparto|justicia,desigualdad,instituciones|Reglas justas son las que elegiríamos sin saber qué lugar nos toca.|+kant,+rousseau,-bentham
+nozick|Robert Nozick|1938|2002|NA|F|Anarquía, Estado y utopía|1974|reparto|propiedad,estado,justicia|Una distribución es justa si sus pasos lo fueron.|+locke,-rawls
+hart|H. L. A. Hart|1907|1992|Eu|D|El concepto de derecho|1961|norma|ley,lenguaje,instituciones|Hay reglas para actuar y reglas para reconocer las reglas.|+austin,-kelsen
+fuller|Lon Fuller|1902|1978|NA|D|La moral del derecho|1964|norma|ley,virtud,diseno|Un sistema de reglas secretas o imposibles no es derecho.|-hart
+dworkin|Ronald Dworkin|1931|2013|NA|D|Los derechos en serio|1977|norma|ley,interpretacion,dignidad|Los derechos son triunfos frente a la mayoría.|-hart,+rawls
+kuhn|Thomas Kuhn|1922|1996|NA|F|La estructura de las revoluciones científicas|1962|saber|conocimiento,revolucion,comunidad|La ciencia cambia por revoluciones, no solo por acumulación.|+fleck,-popper
+feyerabend|Paul Feyerabend|1924|1994|Eu|F|Contra el método|1975|saber|metodo,complementariedad,expertos|Ningún método único agota la ciencia.|-popper,+kuhn
+lakatos|Imre Lakatos|1922|1974|Eu|F|La metodología de los programas de investigación|1978|saber|metodo,cambio,conocimiento|Se juzgan programas completos, no hipótesis sueltas.|+popper,+kuhn
+morin|Edgar Morin|1921|2026|Eu|S|El método|1977|vinculo|complejidad,entrelazamiento,conocimiento|Hay que distinguir sin separar y unir sin confundir.|+vonfoerster,+bateson,-descartes
+foucault|Michel Foucault|1926|1984|Eu|F|Seguridad, territorio, población|1978|mando|poder,conocimiento,estado|Gobernar es conducir conductas; poder y saber se producen juntos.|+nietzsche,-hobbes
+deleuze|Gilles Deleuze|1925|1995|Eu|F|Mil mesetas|1980|orden|red,cambio,posibilidad|Un rizoma conecta cualquier punto con otro sin centro.|+spinoza,+bergson,+nietzsche
+guattari|Félix Guattari|1930|1992|Eu|Y|Las tres ecologías|1989|vinculo|naturaleza,entrelazamiento,posibilidad|Ambiente, sociedad y mente se cuidan juntos.|+deleuze,+lacan,+bateson
+lyotard|Jean-François Lyotard|1924|1998|Eu|F|La condición posmoderna|1979|saber|lenguaje,informacion,legitimidad|Los grandes relatos ya no legitiman por sí solos.|+wittgenstein
+derrida|Jacques Derrida|1930|2004|Af|F|De la gramatología|1967|saber|lenguaje,interpretacion,justicia|Ningún texto se cierra sobre sí mismo.|+heidegger,+saussure,+levinas
+castoriadis|Cornelius Castoriadis|1922|1997|Eu|F|La institución imaginaria de la sociedad|1975|norma|instituciones,posibilidad,deliberacion|Una sociedad autónoma sabe que se da sus propias leyes.|+aristoteles,-marx
+lefort|Claude Lefort|1924|2010|Eu|P|La invención democrática|1981|mando|poder,incertidumbre,legitimidad|En democracia el lugar del poder está vacío.|+tocqueville,+merleau
+habermas|Jürgen Habermas|1929|2026|Eu|F|Teoría de la acción comunicativa|1981|desacuerdo|deliberacion,lenguaje,legitimidad|Solo valen las normas que los afectados aceptarían en un diálogo sin coacción.|+kant,+weber,+peirce,-foucault
+luhmann|Niklas Luhmann|1927|1998|Eu|S|Sistemas sociales|1984|orden|complejidad,observador,informacion|La sociedad se compone de comunicaciones, no de personas.|+maturana,+vonfoerster,-habermas
+maturana|Humberto Maturana|1928|2021|AL|C|El árbol del conocimiento|1984|saber|observador,entrelazamiento,cuidado|Todo lo dicho es dicho por un observador.|+vonfoerster
+varela|Francisco Varela|1946|2001|AL|C|De cuerpo presente|1991|saber|observador,emergencia,conocimiento|El mundo se conoce haciéndolo aparecer con el cuerpo.|+maturana,+merleau,+nagarjuna
+bourdieu|Pierre Bourdieu|1930|2002|Eu|S|La distinción|1979|reparto|desigualdad,poder,reconocimiento|El gusto también reparte lugares sociales.|+weber,+marx,+durkheim
+certeau|Michel de Certeau|1925|1986|Eu|H|La invención de lo cotidiano|1980|persona|resistencia,ciudad,lenguaje|Quien camina reescribe el mapa del que planea.|-foucault
+lefebvre|Henri Lefebvre|1901|1991|Eu|S|El derecho a la ciudad|1968|comunes|ciudad,territorio,resistencia|El espacio es un producto social.|+marx
+crozier|Michel Crozier|1922|2013|Eu|S|El fenómeno burocrático|1963|orden|burocracia,poder,incertidumbre|Tiene poder quien controla una zona de incertidumbre.|+weber
+jonas|Hans Jonas|1903|1993|NA|F|El principio de responsabilidad|1979|incierto|cuidado,naturaleza,incertidumbre|Actúa de modo que la vida futura siga siendo posible.|+heidegger,+kant
+ellul|Jacques Ellul|1912|1994|Eu|S|La edad de la técnica|1954|persona|expertos,emergencia,poder|La técnica se vuelve un medio que impone sus fines.|+marx
+illich|Iván Illich|1926|2002|AL|F|La convivencialidad|1973|persona|diseno,comunidad,expertos|Pasado cierto umbral, las instituciones producen lo contrario de su fin.|
+freire|Paulo Freire|1921|1997|AL|F|Pedagogía del oprimido|1968|persona|conocimiento,deliberacion,dignidad|Nadie educa a nadie: nos educamos entre todos.|+fanon,+gramsci
+falsborda|Orlando Fals Borda|1925|2008|AL|S|Historia doble de la Costa|1979|saber|conocimiento,territorio,comunidad|Investigar con la gente produce saber sentipensante.|+freire,+gramsci
+camilotorres|Camilo Torres Restrepo|1929|1966|AL|S|La violencia y los cambios socioculturales|1963|reparto|revolucion,cuidado,conflicto|El amor eficaz pide cambiar las estructuras.|+falsborda
+gomezdavila|Nicolás Gómez Dávila|1913|1994|AL|F|Escolios a un texto implícito|1977|mando|escepticismo,jerarquia,interpretacion|Desconfió de la modernidad y de sus promesas democráticas.|+burke,+nietzsche
+ggutierrez|Gustavo Gutiérrez|1928|2024|AL|R|Teología de la liberación|1971|persona|justicia,cuidado,revolucion|La pobreza no es destino, sino injusticia.|+lascasas,+mariategui
+dussel|Enrique Dussel|1934|2023|AL|F|Filosofía de la liberación|1977|persona|dignidad,resistencia,reconocimiento|La política se juzga desde sus víctimas.|+levinas,+marx,-habermas
+quijano|Aníbal Quijano|1930|2018|AL|S|Colonialidad del poder|2000|mando|poder,jerarquia,trabajo|La colonia terminó, pero su clasificación del mundo sigue.|+mariategui
+celsofurtado|Celso Furtado|1920|2004|AL|E|Desarrollo y subdesarrollo|1961|reparto|desarrollo,desigualdad,estado|El subdesarrollo es una forma, no una etapa.|+prebisch,-rostow
+cardoso|Fernando Henrique Cardoso|1931||AL|S|Dependencia y desarrollo en América Latina|1969|reparto|desarrollo,poder,conflicto|La dependencia también se teje con alianzas internas.|+prebisch,+weber
+antgarcia|Antonio García Nossa|1912|1982|AL|E|Gaitán y el problema de la revolución colombiana|1955|reparto|propiedad,revolucion,territorio|Sin reforma agraria la democracia colombiana queda incompleta.|+marx
+gaitan|Jorge Eliécer Gaitán|1903|1948|AL|G|Las ideas socialistas en Colombia|1924|mando|desigualdad,ciudadania,opinion|Distinguió el país político del país nacional.|+marx
+jaramillouribe|Jaime Jaramillo Uribe|1917|2015|AL|H|El pensamiento colombiano en el siglo XIX|1964|vinculo|interpretacion,estado,opinion|Las ideas de una república también tienen historia.|
+zapataolivella|Manuel Zapata Olivella|1920|2004|AL|L|Changó, el gran putas|1983|vinculo|reconocimiento,resistencia,comunidad|Vivos y ancestros comparten una misma lucha por la libertad.|+cesaire
+nkrumah|Kwame Nkrumah|1909|1972|Af|G|Neocolonialismo|1965|mando|soberania,poder,federalismo|Una independencia sin economía propia es aparente.|+lenin
+nyerere|Julius Nyerere|1922|1999|Af|G|Ujamaa|1968|comunes|comunidad,cooperacion,desarrollo|El desarrollo es de personas, no de cosas.|
+cabral|Amílcar Cabral|1924|1973|Af|G|Liberación nacional y cultura|1970|persona|resistencia,interpretacion,naturaleza|La cultura es la semilla de la liberación.|+fanon
+cheikhanta|Cheikh Anta Diop|1923|1986|Af|H|Naciones negras y cultura|1954|vinculo|reconocimiento,interpretacion,conocimiento|África debe leer su historia desde sí misma.|
+maathai|Wangari Maathai|1940|2011|Af|G|Con la cabeza bien alta|2006|comunes|naturaleza,comunidad,resistencia|Plantar árboles puede ser construir democracia.|
+mandela|Nelson Mandela|1918|2013|Af|G|El largo camino hacia la libertad|1994|desacuerdo|dignidad,reconocimiento,conflicto|También el opresor debe ser liberado.|+gandhi
+tutu|Desmond Tutu|1931|2021|Af|R|Sin perdón no hay futuro|1999|desacuerdo|justicia,comunidad,reconocimiento|Una persona es persona a través de otras.|
+wiredu|Kwasi Wiredu|1931|2022|Af|F|Universales y particulares culturales|1996|desacuerdo|deliberacion,comunidad,interpretacion|La democracia por consenso tiene raíces africanas.|
+mbiti|John Mbiti|1931|2019|Af|R|Religiones y filosofía africanas|1969|vinculo|comunidad,ritual,entrelazamiento|Soy porque somos.|
+mlk|Martin Luther King Jr.|1929|1968|NA|R|Carta desde la cárcel de Birmingham|1963|norma|resistencia,justicia,entrelazamiento|La injusticia en un lugar amenaza la justicia en todos.|+gandhi,+tomas,+thoreau
+carson|Rachel Carson|1907|1964|NA|C|Primavera silenciosa|1962|comunes|naturaleza,entrelazamiento,expertos|En la naturaleza nada existe solo.|
+leopold|Aldo Leopold|1887|1948|NA|C|Un año en Sand County|1949|comunes|naturaleza,comunidad,cuidado|La tierra es una comunidad a la que pertenecemos.|
+georgescu|Nicholas Georgescu-Roegen|1906|1994|NA|E|La ley de la entropía y el proceso económico|1971|comunes|naturaleza,valor,cambio|La economía no puede escapar a la termodinámica.|+schumpeter
+schumacher|E. F. Schumacher|1911|1977|Eu|E|Lo pequeño es hermoso|1973|comunes|desarrollo,naturaleza,diseno|La escala adecuada devuelve dignidad al trabajo.|+gandhi,+buda
+meadows|Donella Meadows|1941|2001|NA|I|Pensar en sistemas|2008|orden|complejidad,diseno,naturaleza|El punto de mayor palanca es cambiar el paradigma.|+bertalanffy
+lovelock|James Lovelock|1919|2022|Eu|C|Gaia|1979|comunes|naturaleza,armonia,emergencia|La vida regula el planeta que la sostiene.|
+margulis|Lynn Margulis|1938|2011|NA|C|Planeta simbiótico|1998|vinculo|cooperacion,emergencia,naturaleza|La vida avanzó más por alianza que por combate.|+darwin,+lovelock
+axelrod|Robert Axelrod|1943||NA|P|La evolución de la cooperación|1984|orden|cooperacion,reciprocidad,emergencia|La reciprocidad puede surgir entre egoístas que se reencuentran.|+nash
+holland|John Holland|1929|2015|NA|I|El orden oculto|1995|orden|complejidad,emergencia,cambio|Muchos agentes que se adaptan crean orden sin director.|+darwin
+huntington|Samuel Huntington|1927|2008|NA|P|El orden político en las sociedades en cambio|1968|orden|instituciones,cambio,conflicto|Si la participación crece más que las instituciones, llega la inestabilidad.|
+waltz|Kenneth Waltz|1924|2013|NA|P|Teoría de la política internacional|1979|desacuerdo|poder,conflicto,estado|La estructura sin autoridad central condiciona a los Estados.|+hobbes,+durkheim
+bull|Hedley Bull|1932|1985|Eu|P|La sociedad anárquica|1977|orden|instituciones,conflicto,ley|Sin gobierno mundial aún hay sociedad entre Estados.|+grocio
+bookchin|Murray Bookchin|1921|2006|NA|P|La ecología de la libertad|1982|comunes|naturaleza,jerarquia,ciudad|Dominar la naturaleza viene de dominarnos entre nosotros.|+kropotkin
+minsky|Hyman Minsky|1919|1996|NA|E|Estabilizando una economía inestable|1986|incierto|ciclo,incertidumbre,mercado|La calma prolongada siembra la crisis.|+keynes
+savage|Leonard Savage|1917|1971|NA|C|Fundamentos de la estadística|1954|incierto|probabilidad,eleccion,incertidumbre|Decidir con coherencia equivale a usar probabilidades propias.|+ramsey,+vonneumann
+finetti|Bruno de Finetti|1906|1985|Eu|C|Teoría de la probabilidad|1970|incierto|probabilidad,observador,incertidumbre|La probabilidad no existe fuera de quien apuesta.|+bayes
+shackle|G. L. S. Shackle|1903|1992|Eu|E|Epistémica y economía|1972|incierto|incertidumbre,posibilidad,eleccion|Elegimos entre futuros imaginados.|+keynes,+knight
+tversky|Amos Tversky|1937|1996|NA|Y|Juicio bajo incertidumbre|1974|incierto|eleccion,probabilidad,observador|El modo de presentar una opción cambia la elección.|+simon,-savage
+geertz|Clifford Geertz|1926|2006|NA|A|La interpretación de las culturas|1973|vinculo|interpretacion,ritual,lenguaje|La cultura es una trama de sentidos que hay que leer.|+weber
+douglas|Mary Douglas|1921|2007|Eu|A|Cómo piensan las instituciones|1986|norma|instituciones,ritual,comunidad|Las instituciones deciden qué recordamos y qué riesgo tememos.|+durkheim,+fleck
+clastres|Pierre Clastres|1934|1977|Eu|A|La sociedad contra el Estado|1974|mando|estado,resistencia,comunidad|Hubo sociedades que se organizaron para impedir el Estado.|+levistrauss
+alfonsin|Raúl Alfonsín|1927|2009|AL|G|Memoria política|2004|desacuerdo|constitucion,deliberacion,ciudadania|Con la democracia hay que resolver también el sustento.|

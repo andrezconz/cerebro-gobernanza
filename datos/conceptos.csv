@@ -1,0 +1,64 @@
+﻿id,nombre,definicion,arte
+ley,Ley,La norma que obliga a todos por igual,Gramática
+natural,Derecho natural,Lo justo antes de que alguien lo decrete,Gramática
+soberania,Soberanía,El poder que no reconoce otro por encima,Gramática
+estado,Estado,La organización que gobierna un territorio,Gramática
+ciudadania,Ciudadanía,Pertenecer y tomar parte,Gramática
+lenguaje,Lenguaje,Las palabras que hacen posible el acuerdo,Gramática
+interpretacion,Interpretación,"Leer un texto, una costumbre o un mundo ajeno",Gramática
+propiedad,Propiedad,"Lo mío, lo tuyo y lo nuestro",Gramática
+constitucion,Constitución,Las reglas sobre cómo se hacen las reglas,Gramática
+razon,Razón,Pensar con argumentos que otro pueda seguir,Lógica
+conocimiento,Conocimiento,Qué sabemos y cómo llegamos a saberlo,Lógica
+metodo,Método,El camino que permite revisar un resultado,Lógica
+causalidad,Causalidad,Qué produce qué,Lógica
+escepticismo,Escepticismo,Dudar antes de afirmar,Lógica
+verdad,Verdad,Lo que sostiene una afirmación,Lógica
+informacion,Información,La diferencia que permite decidir,Lógica
+expertos,Saber experto,Cuándo confiar en quien sabe,Lógica
+complementariedad,Complementariedad,Descripciones opuestas que se necesitan,Lógica
+deliberacion,Deliberación,Decidir hablando,Retórica
+poder,Poder,Lograr que algo ocurra con otros o sobre otros,Retórica
+legitimidad,Legitimidad,Por qué se acepta a quien manda,Retórica
+conflicto,Conflicto,El desacuerdo como parte de la vida común,Retórica
+hegemonia,Hegemonía,Dirigir por consentimiento,Retórica
+revolucion,Revolución,Cuando cambia el orden entero,Retórica
+opinion,Opinión pública,Lo que se dice y se cree en común,Retórica
+reconocimiento,Reconocimiento,Ser visto como alguien que cuenta,Retórica
+resistencia,Resistencia,Negarse a obedecer con razones,Retórica
+justicia,Justicia,Dar a cada quien lo que le corresponde,Aritmética
+valor,Valor,Cuánto vale algo y para quién,Aritmética
+mercado,Mercado,Coordinarse por medio del intercambio,Aritmética
+trabajo,Trabajo,La actividad que sostiene lo demás,Aritmética
+desigualdad,Desigualdad,Diferencias que pesan sobre la vida,Aritmética
+desarrollo,Desarrollo,Hacia dónde se quiere avanzar,Aritmética
+eleccion,Elección,Escoger entre opciones,Aritmética
+probabilidad,Probabilidad,Medir lo que no es seguro,Aritmética
+hacienda,Hacienda pública,De dónde sale y a dónde va el dinero común,Aritmética
+instituciones,Instituciones,Reglas y costumbres que duran,Geometría
+burocracia,Burocracia,La oficina que ejecuta,Geometría
+jerarquia,Jerarquía,Quién está arriba de quién,Geometría
+red,Red,Relaciones que forman un todo,Geometría
+poderes,División de poderes,Un poder que frena a otro,Geometría
+federalismo,Federalismo,Unirse sin fundirse,Geometría
+territorio,Territorio,El lugar que también decide,Geometría
+ciudad,Ciudad,Vivir juntos entre extraños,Geometría
+diseno,Diseño,Dar forma a las reglas y a las cosas,Geometría
+armonia,Armonía,Diferencias que suenan bien juntas,Música
+virtud,Virtud,El carácter que hace buena una decisión,Música
+amistad,Amistad,El afecto que sostiene la vida común,Música
+comunidad,Comunidad,El nosotros,Música
+cuidado,Cuidado,Sostener la vida de otros,Música
+cooperacion,Cooperación,Hacer juntos lo que nadie puede solo,Música
+reciprocidad,Reciprocidad,"Dar, recibir y devolver",Música
+ritual,Ritual,Gestos repetidos que unen,Música
+dignidad,Dignidad,Lo que ninguna decisión puede quitar,Música
+cambio,Cambio,Nada permanece igual,Astronomía
+ciclo,Ciclo,Lo que vuelve de otra manera,Astronomía
+incertidumbre,Incertidumbre,Decidir sin saber qué pasará,Astronomía
+complejidad,Complejidad,Muchas partes que se afectan,Astronomía
+emergencia,Emergencia,Orden que nadie planeó,Astronomía
+observador,Observador,Quien mira también cuenta,Astronomía
+entrelazamiento,Entrelazamiento,Lo que no puede describirse por separado,Astronomía
+posibilidad,Posibilidad,Lo que todavía puede ser,Astronomía
+naturaleza,Naturaleza,El mundo del que somos parte,Astronomía

@@ -1,0 +1,87 @@
+quesnay|François Quesnay|1694|1774|Eu|E|Tableau économique|1758|orden|red,valor,naturaleza|La economía es un circuito que puede dibujarse.|+cantillon
+franklin|Benjamin Franklin|1706|1790|NA|G|Plan de Albany|1754|orden|federalismo,cooperacion,conocimiento|Las colonias unidas pueden lo que separadas no.|
+bayes|Thomas Bayes|1701|1761|Eu|C|Ensayo sobre la doctrina de las probabilidades|1763|incierto|probabilidad,conocimiento,incertidumbre|Cada evidencia nueva obliga a revisar lo que creíamos.|+bernoulli_j
+hume|David Hume|1711|1776|Eu|F|Tratado de la naturaleza humana|1739|norma|escepticismo,causalidad,reciprocidad|Las convenciones de justicia surgen poco a poco del interés repetido.|+locke,-descartes
+rousseau|Jean-Jacques Rousseau|1712|1778|Eu|P|El contrato social|1762|mando|soberania,ciudadania,desigualdad|La ley obliga porque el pueblo se la da a sí mismo.|+platon,-hobbes,-voltaire
+diderot|Denis Diderot|1713|1784|Eu|F|Enciclopedia|1751|saber|conocimiento,opinion,trabajo|Reunir y abrir el saber cambia la forma de pensar.|+bacon
+smith|Adam Smith|1723|1790|Eu|E|La riqueza de las naciones|1776|orden|mercado,trabajo,emergencia|El intercambio coordina a personas que no se conocen.|+hume,+quesnay,+mandeville
+ferguson|Adam Ferguson|1723|1816|Eu|S|Ensayo sobre la historia de la sociedad civil|1767|orden|emergencia,comunidad,conflicto|Hay instituciones que resultan de la acción, no de un plan.|+montesquieu
+turgot|Anne Robert Jacques Turgot|1727|1781|Eu|E|Reflexiones sobre la formación de las riquezas|1766|reparto|mercado,desarrollo,hacienda|Liberar el trabajo y el comercio desata el progreso.|+quesnay
+kant|Immanuel Kant|1724|1804|Eu|F|La paz perpetua|1795|norma|dignidad,razon,federalismo|Toda acción política debe poder hacerse pública.|+rousseau,+hume
+burke|Edmund Burke|1729|1797|Eu|P|Reflexiones sobre la Revolución en Francia|1790|norma|instituciones,cambio,comunidad|La sociedad es una asociación entre vivos, muertos y quienes nacerán.|-rousseau
+beccaria|Cesare Beccaria|1738|1794|Eu|D|De los delitos y las penas|1764|norma|ley,dignidad,justicia|La pena cierta y moderada disuade más que la cruel.|+montesquieu,+rousseau
+paine|Thomas Paine|1737|1809|NA|P|Los derechos del hombre|1791|mando|constitucion,revolucion,desigualdad|Cada generación tiene derecho a gobernarse.|+rousseau,-burke
+condorcet|Condorcet|1743|1794|Eu|C|Ensayo sobre las decisiones por mayoría|1785|saber|probabilidad,deliberacion,eleccion|Muchas personas algo informadas aciertan más que una, pero pueden caer en ciclos.|+turgot,+rousseau
+herder|Johann Gottfried Herder|1744|1803|Eu|F|Ideas para la filosofía de la historia de la humanidad|1784|vinculo|lenguaje,comunidad,interpretacion|Cada pueblo piensa desde su lengua.|-voltaire
+jefferson|Thomas Jefferson|1743|1826|NA|G|Declaración de Independencia|1776|mando|legitimidad,revolucion,ciudadania|Los gobiernos obtienen sus poderes del consentimiento.|+locke
+olympe|Olympe de Gouges|1748|1793|Eu|P|Declaración de los derechos de la mujer y de la ciudadana|1791|persona|ciudadania,dignidad,reconocimiento|Si la mujer puede subir al cadalso, puede subir a la tribuna.|+rousseau
+bentham|Jeremy Bentham|1748|1832|Eu|D|Introducción a los principios de la moral y la legislación|1789|reparto|eleccion,ley,diseno|Una medida se juzga por la felicidad que produce.|+beccaria,+hume
+sieyes|Emmanuel Sieyès|1748|1836|Eu|P|¿Qué es el tercer estado?|1789|mando|constitucion,soberania,poderes|La nación es anterior a la constitución y la crea.|+rousseau
+laplace|Pierre-Simon Laplace|1749|1827|Eu|C|Ensayo filosófico sobre las probabilidades|1814|incierto|causalidad,probabilidad,naturaleza|La probabilidad mide nuestra ignorancia en un mundo determinado.|+newton,+bayes
+miranda|Francisco de Miranda|1750|1816|AL|G|Acta de París|1797|mando|constitucion,revolucion,federalismo|América puede gobernarse como un solo cuerpo independiente.|+montesquieu
+madison|James Madison|1751|1836|NA|P|El federalista|1788|desacuerdo|poderes,federalismo,conflicto|Las facciones no se suprimen: se hace que se controlen.|+montesquieu,+hume
+hamilton|Alexander Hamilton|1755|1804|NA|G|Informe sobre las manufacturas|1791|orden|estado,desarrollo,hacienda|Una nación joven necesita gobierno enérgico e industria.|-smith,+hume
+godwin|William Godwin|1756|1836|Eu|P|Investigación sobre la justicia política|1793|mando|razon,resistencia,justicia|El juicio propio hace innecesario al gobierno.|+paine
+wollstonecraft|Mary Wollstonecraft|1759|1797|Eu|F|Vindicación de los derechos de la mujer|1792|persona|dignidad,razon,ciudadania|Sin educación igual no hay virtud pública.|-rousseau,-burke
+saintsimon|Henri de Saint-Simon|1760|1825|Eu|S|El sistema industrial|1821|mando|expertos,desarrollo,trabajo|Conviene administrar cosas más que gobernar personas.|+condorcet
+narino|Antonio Nariño|1765|1823|AL|G|La Bagatela|1811|mando|estado,opinion,federalismo|Una república dividida no resiste: primero, un gobierno común.|+franklin
+torres|Camilo Torres Tenorio|1766|1816|AL|D|Memorial de agravios|1809|mando|legitimidad,ciudadania,federalismo|América pide igualdad de representación, no favores.|-narino
+malthus|Thomas Malthus|1766|1834|Eu|E|Ensayo sobre el principio de la población|1798|comunes|naturaleza,ciclo,desigualdad|La población presiona siempre sobre los recursos.|-godwin,-condorcet
+constant|Benjamin Constant|1767|1830|Eu|P|La libertad de los antiguos y la de los modernos|1819|persona|ciudadania,poderes,opinion|Los modernos quieren vida privada, pero no deben renunciar a vigilar.|-rousseau,+montesquieu
+say|Jean-Baptiste Say|1767|1832|Eu|E|Tratado de economía política|1803|reparto|mercado,valor,trabajo|La producción abre camino a los productos.|+smith
+caldas|Francisco José de Caldas|1768|1816|AL|C|Semanario del Nuevo Reino de Granada|1808|saber|territorio,naturaleza,conocimiento|El conocimiento del territorio es base de su prosperidad.|
+humboldt|Alexander von Humboldt|1769|1859|Eu|C|Cosmos|1845|comunes|naturaleza,entrelazamiento,territorio|La naturaleza es un todo donde cada fuerza actúa sobre las demás.|+kant,+caldas
+srodriguez|Simón Rodríguez|1769|1854|AL|F|Sociedades americanas|1828|vinculo|posibilidad,ciudadania,conocimiento|América no debe imitar servilmente: o inventa o se equivoca.|+rousseau
+hegel|G. W. F. Hegel|1770|1831|Eu|F|Principios de la filosofía del derecho|1820|vinculo|reconocimiento,estado,cambio|La libertad se realiza en instituciones que nos reconocen.|+kant,+heraclito,+aristoteles
+owen|Robert Owen|1771|1858|Eu|E|Una nueva visión de la sociedad|1813|comunes|cooperacion,trabajo,comunidad|El entorno forma el carácter; cambiarlo es posible.|
+ricardo|David Ricardo|1772|1823|Eu|E|Principios de economía política y tributación|1817|reparto|valor,mercado,hacienda|El problema central es cómo se reparte el producto entre clases.|+smith,-malthus
+fourier|Charles Fourier|1772|1837|Eu|S|Teoría de los cuatro movimientos|1808|comunes|cooperacion,diseno,trabajo|El trabajo puede organizarse según las pasiones.|
+rammohunroy|Ram Mohan Roy|1772|1833|In|R|Sobre la quema de viudas|1818|persona|dignidad,interpretacion,cambio|La tradición releída puede corregir la crueldad hecha costumbre.|+shankara
+gauss|Carl Friedrich Gauss|1777|1855|Eu|C|Teoría del movimiento de los cuerpos celestes|1809|incierto|probabilidad,metodo,incertidumbre|Los errores siguen una ley y con ella se corrigen.|+laplace
+clausewitz|Carl von Clausewitz|1780|1831|Eu|G|De la guerra|1832|incierto|conflicto,incertidumbre,estado|La guerra continúa la política en medio de la niebla.|+maquiavelo
+bello|Andrés Bello|1781|1865|AL|D|Código Civil de Chile|1855|norma|ley,lenguaje,instituciones|Las repúblicas nuevas necesitan una gramática y un código propios.|+bentham
+bolivar|Simón Bolívar|1783|1830|AL|G|Carta de Jamaica|1815|mando|constitucion,estado,territorio|Las leyes deben ajustarse a cada pueblo y no copiarse.|+montesquieu,+srodriguez,+miranda
+list|Friedrich List|1789|1846|Eu|E|Sistema nacional de economía política|1841|reparto|desarrollo,estado,mercado|Quien subió por la escalera suele patearla.|-smith,+hamilton
+santander|Francisco de Paula Santander|1792|1840|AL|G|Escritos políticos|1825|norma|ley,instituciones,poderes|Las armas dan independencia; solo las leyes dan libertad.|+bentham,-bolivar
+babbage|Charles Babbage|1791|1871|Eu|I|Economía de la maquinaria y las manufacturas|1832|orden|informacion,trabajo,diseno|El trabajo mental también se puede dividir y mecanizar.|+smith,+leibniz
+quetelet|Adolphe Quetelet|1796|1874|Eu|S|Física social|1835|saber|probabilidad,informacion,metodo|La sociedad muestra regularidades aunque cada persona sea imprevisible.|+laplace
+comte|Auguste Comte|1798|1857|Eu|S|Curso de filosofía positiva|1842|saber|conocimiento,expertos,metodo|Saber para prever, prever para actuar.|+saintsimon,+condorcet
+bastiat|Frédéric Bastiat|1801|1850|Eu|E|Lo que se ve y lo que no se ve|1850|reparto|mercado,causalidad,ley|Una buena decisión mira también los efectos que no se ven.|+say
+tristan|Flora Tristán|1803|1844|Eu|P|Unión obrera|1843|persona|trabajo,cooperacion,reconocimiento|La emancipación obrera no existe sin la de las mujeres.|+fourier
+tocqueville|Alexis de Tocqueville|1805|1859|Eu|P|La democracia en América|1835|vinculo|comunidad,opinion,instituciones|El arte de asociarse protege la libertad en las democracias.|+montesquieu
+mill|John Stuart Mill|1806|1873|Eu|F|Sobre la libertad|1859|persona|opinion,deliberacion,dignidad|Silenciar una opinión roba a todos, sea cierta o falsa.|+bentham,+tocqueville,+tmillh
+tmillh|Harriet Taylor Mill|1807|1858|Eu|F|La emancipación de la mujer|1851|persona|reconocimiento,trabajo,ciudadania|Nadie debe decidir por otra parte de la humanidad cuál es su esfera.|+wollstonecraft
+demorgan|Augustus De Morgan|1806|1871|Eu|C|Lógica formal|1847|saber|razon,metodo,lenguaje|La lógica puede tratar relaciones, no solo cosas.|+aristoteles
+proudhon|Pierre-Joseph Proudhon|1809|1865|Eu|E|¿Qué es la propiedad?|1840|comunes|propiedad,federalismo,reciprocidad|El orden puede venir de pactos mutuos sin un amo.|+rousseau,-hegel
+darwin|Charles Darwin|1809|1882|Eu|C|El origen de las especies|1859|orden|emergencia,cambio,naturaleza|El diseño aparente surge de variación y selección.|+malthus,+humboldt
+alberdi|Juan Bautista Alberdi|1810|1884|AL|D|Bases para la organización política|1852|norma|constitucion,desarrollo,territorio|Gobernar es poblar un territorio con instituciones.|+tocqueville
+sarmiento|Domingo Faustino Sarmiento|1811|1888|AL|L|Facundo|1845|vinculo|territorio,conflicto,desarrollo|La oposición entre ciudad y campo marcó su idea de nación.|-alberdi
+bakunin|Mijaíl Bakunin|1814|1876|Eu|P|Estatismo y anarquía|1873|mando|resistencia,federalismo,estado|Ningún gobierno de sabios evita la dominación.|+proudhon,-marx
+boole|George Boole|1815|1864|Eu|C|Las leyes del pensamiento|1854|saber|razon,informacion,probabilidad|El razonamiento puede calcularse con unos y ceros.|+leibniz
+lovelace|Ada Lovelace|1815|1852|Eu|I|Notas sobre la máquina analítica|1843|saber|informacion,posibilidad,diseno|Una máquina podría operar con símbolos, no solo con números.|+babbage
+marx|Karl Marx|1818|1883|Eu|E|El capital|1867|reparto|trabajo,conflicto,valor|El capital es una relación social, no una cosa.|+hegel,+ricardo,-proudhon
+engels|Friedrich Engels|1820|1895|Eu|S|El origen de la familia, la propiedad privada y el Estado|1884|reparto|propiedad,estado,desigualdad|El Estado aparece cuando la sociedad se parte en clases.|+marx,+morgan
+morgan|Lewis Henry Morgan|1818|1881|NA|A|La sociedad antigua|1877|vinculo|comunidad,propiedad,instituciones|El parentesco fue una forma de gobierno anterior al Estado.|
+douglass|Frederick Douglass|1818|1895|NA|P|Discurso del 4 de julio|1852|persona|resistencia,dignidad,ciudadania|El poder no concede nada sin una demanda.|+jefferson
+thoreau|Henry David Thoreau|1817|1862|NA|L|Desobediencia civil|1849|persona|resistencia,naturaleza,legitimidad|Ante una ley injusta, el lugar de la persona justa puede ser la cárcel.|
+truth|Sojourner Truth|1797|1883|NA|P|¿Acaso no soy una mujer?|1851|persona|reconocimiento,dignidad,resistencia|La igualdad que olvida a unas no es igualdad.|
+spencer|Herbert Spencer|1820|1903|Eu|S|Principios de sociología|1876|orden|emergencia,complejidad,cambio|La sociedad crece como un organismo que se diferencia.|+darwin
+bagehot|Walter Bagehot|1826|1877|Eu|P|La constitución inglesa|1867|mando|constitucion,ritual,legitimidad|Un régimen tiene una parte que inspira y otra que funciona.|
+sambper|José María Samper|1828|1888|AL|P|Ensayo sobre las revoluciones políticas|1861|vinculo|revolucion,territorio,comunidad|El mestizaje es la condición democrática de Colombia.|
+maxwell|James Clerk Maxwell|1831|1879|Eu|C|Tratado de electricidad y magnetismo|1873|vinculo|naturaleza,entrelazamiento,informacion|Las fuerzas viven en campos, no solo en cuerpos.|+newton
+fukuzawa|Fukuzawa Yukichi|1835|1901|As|P|Esbozo de una teoría de la civilización|1875|persona|conocimiento,ciudadania,desarrollo|Un país independiente necesita personas independientes.|+mill
+walras|Léon Walras|1834|1910|Eu|E|Elementos de economía política pura|1874|orden|mercado,valor,red|Todos los mercados dependen unos de otros a la vez.|+say
+jevons|William Stanley Jevons|1835|1882|Eu|E|La cuestión del carbón|1865|comunes|valor,naturaleza,eleccion|Usar un recurso con más eficiencia puede aumentar su consumo.|+bentham,+boole
+peirce|Charles Sanders Peirce|1839|1914|NA|F|Cómo esclarecer nuestras ideas|1878|saber|verdad,lenguaje,probabilidad|El sentido de una idea está en sus consecuencias prácticas.|+kant,+boole
+menger|Carl Menger|1840|1921|Eu|E|Principios de economía política|1871|orden|valor,emergencia,mercado|El dinero surgió sin que nadie lo decretara.|+aristoteles
+george|Henry George|1839|1897|NA|E|Progreso y miseria|1879|comunes|propiedad,hacienda,desigualdad|El valor de la tierra lo crea la comunidad y debe volver a ella.|+ricardo
+kropotkin|Piotr Kropotkin|1842|1921|Eu|P|El apoyo mutuo|1902|comunes|cooperacion,naturaleza,reciprocidad|La cooperación también es un factor de evolución.|+darwin,+bakunin,-spencer
+marshall|Alfred Marshall|1842|1924|Eu|E|Principios de economía|1890|reparto|mercado,valor,territorio|Los oficios agrupados crean ventajas que flotan en el aire.|+ricardo,+jevons
+wjames|William James|1842|1910|NA|F|Pragmatismo|1907|saber|verdad,posibilidad,complementariedad|La verdad de una idea es un proceso: le ocurre.|+peirce
+nietzsche|Friedrich Nietzsche|1844|1900|Eu|F|La genealogía de la moral|1887|norma|poder,interpretacion,valor|Los valores tienen una historia de fuerzas.|+heraclito,-platon,-kant
+edgeworth|Francis Ysidro Edgeworth|1845|1926|Eu|E|Psicología matemática|1881|reparto|eleccion,cooperacion,probabilidad|Los acuerdos posibles forman una zona, no un punto.|+bentham
+cantor|Georg Cantor|1845|1918|Eu|C|Fundamentos de una teoría general de conjuntos|1883|saber|razon,posibilidad,lenguaje|Hay infinitos mayores que otros.|
+frege|Gottlob Frege|1848|1925|Eu|F|Conceptografía|1879|saber|lenguaje,razon,verdad|El pensamiento necesita una escritura más exacta que el habla.|+leibniz
+pareto|Vilfredo Pareto|1848|1923|Eu|E|Manual de economía política|1906|reparto|desigualdad,eleccion,jerarquia|Las élites circulan, y no todo óptimo es justo.|+walras
+nunez|Rafael Núñez|1825|1894|AL|G|La reforma política en Colombia|1885|orden|estado,constitucion,instituciones|Sostuvo que la república debía elegir entre regeneración o catástrofe.|+spencer
+rizal|José Rizal|1861|1896|As|L|Noli me tangere|1887|persona|resistencia,reconocimiento,dignidad|Un pueblo despierta cuando se ve retratado.|

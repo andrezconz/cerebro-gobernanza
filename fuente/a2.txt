@@ -1,0 +1,76 @@
+filon|Filón de Alejandría|-20|45|Is|R|Sobre la creación del mundo|30|norma|natural,interpretacion,razon|La ley revelada y la razón del cosmos dicen lo mismo de maneras distintas.|+platon
+seneca|Séneca|-4|65|Ro|F|Sobre la clemencia|55|mando|virtud,poder,dignidad|Quien todo lo puede necesita, sobre todo, gobernarse a sí mismo.|+zenoncitio,+ciceron
+quintiliano|Quintiliano|35|96|Ro|L|Instituciones oratorias|95|desacuerdo|lenguaje,virtud,opinion|Solo una buena persona llega a ser verdadero orador.|+ciceron
+plutarco|Plutarco|46|120|Gr|H|Vidas paralelas|110|mando|virtud,interpretacion,poder|El carácter de quien dirige se ve mejor comparando vidas.|+platon
+epicteto|Epicteto|50|135|Gr|F|Disertaciones|108|persona|dignidad,virtud,incertidumbre|Distingue lo que depende de ti de lo que no, y actúa allí.|+zenoncitio
+tacito|Tácito|56|120|Ro|H|Anales|116|mando|poder,opinion,legitimidad|Bajo un poder sin límites hasta el lenguaje aprende a mentir.|+salustio
+nagarjuna|Nagarjuna|150|250|In|F|Versos fundamentales del camino medio|200|vinculo|entrelazamiento,complementariedad,escepticismo|Las cosas carecen de esencia propia: son relaciones.|+buda
+wangchong|Wang Chong|27|97|Ch|F|Lunheng|80|saber|escepticismo,causalidad,metodo|Las creencias heredadas deben probarse con hechos.|-dongzhongshu
+gayo|Gayo|120|180|Ro|D|Instituciones|161|norma|ley,propiedad,ciudadania|El derecho se ordena en personas, cosas y acciones.|
+marcoaurelio|Marco Aurelio|121|180|Ro|G|Meditaciones|175|vinculo|comunidad,virtud,cambio|Lo que no sirve al enjambre no sirve a la abeja.|+epicteto
+galeno|Galeno|129|216|Gr|C|Sobre el uso de las partes|175|saber|metodo,cuidado,armonia|Curar exige unir razón y experiencia.|+hipocrates
+ptolomeo|Claudio Ptolomeo|100|170|Gr|C|Almagesto|150|saber|naturaleza,metodo,observador|Un buen modelo salva las apariencias y permite anticipar.|
+sextoempirico|Sexto Empírico|160|210|Gr|F|Esbozos pirrónicos|200|saber|escepticismo,verdad,metodo|A cada argumento se le puede oponer otro de igual peso.|+pirron
+ulpiano|Ulpiano|170|223|Ro|D|Digesto (fragmentos)|215|norma|justicia,ley,dignidad|Justicia es la voluntad constante de dar a cada uno lo suyo.|+gayo
+tertuliano|Tertuliano|155|220|Af|R|Apologético|197|persona|resistencia,opinion,dignidad|Creer no puede ser asunto de coacción.|
+plotino|Plotino|205|270|Gr|F|Enéadas|270|vinculo|armonia,jerarquia,naturaleza|Todo procede de una unidad y tiende a volver a ella.|+platon
+diofanto|Diofanto|200|284|Gr|C|Aritmética|250|saber|metodo,razon,verdad|Lo desconocido puede nombrarse y operarse.|+euclides
+hipatia|Hipatia|355|415|Af|C|Comentarios matemáticos|400|saber|conocimiento,metodo,resistencia|Enseñar en público es ya una forma de autoridad civil.|+diofanto,+ptolomeo
+agustin|Agustín de Hipona|354|430|Af|R|La ciudad de Dios|426|mando|justicia,legitimidad,comunidad|Sin justicia, los reinos no se distinguen de bandas de ladrones.|+ciceron,+platon,+plotino
+capella|Marciano Capella|360|428|Af|L|Las bodas de Filología y Mercurio|420|saber|conocimiento,lenguaje,armonia|Siete artes acompañan a la mente que busca saber.|+varron
+vasubandhu|Vasubandhu|320|400|In|F|Veinte versos|380|saber|observador,conocimiento,causalidad|Lo que percibimos ya viene dado por la mente que percibe.|+nagarjuna
+boecio|Boecio|480|524|Ro|F|La consolación de la filosofía|524|incierto|incertidumbre,armonia,razon|La fortuna gira; gobernarse es no depender de su rueda.|+platon,+aristoteles,+capella
+justiniano|Justiniano|482|565|Ro|D|Corpus Iuris Civilis|534|norma|ley,estado,interpretacion|Reunir la ley dispersa es una forma de gobernar.|+ulpiano,+gayo
+benito|Benito de Nursia|480|547|Eu|R|Regla|530|comunes|comunidad,ritual,trabajo|Una regla breve, trabajo y consejo sostienen la vida común.|
+isidoro|Isidoro de Sevilla|560|636|Eu|L|Etimologías|625|saber|lenguaje,conocimiento,ley|El origen de las palabras abre el sentido de las cosas.|+boecio,+varron
+brahmagupta|Brahmagupta|598|668|In|C|Brahmasphutasiddhanta|628|saber|metodo,naturaleza,verdad|El cero y las deudas también son números con reglas.|
+xuanzang|Xuanzang|602|664|Ch|R|Registro de las regiones occidentales|646|vinculo|interpretacion,conocimiento,red|Traducir es tender un puente entre mundos.|+vasubandhu
+fazang|Fazang|643|712|Ch|F|Tratado del león dorado|700|vinculo|entrelazamiento,complejidad,armonia|Cada parte refleja a todas las demás, como en una red de joyas.|+nagarjuna
+shotoku|Príncipe Shōtoku|574|622|As|G|Constitución de los diecisiete artículos|604|desacuerdo|armonia,deliberacion,burocracia|Los asuntos importantes no se deciden a solas.|+confucio,+buda
+beda|Beda el Venerable|673|735|Eu|H|Historia eclesiástica del pueblo inglés|731|vinculo|interpretacion,comunidad,ciclo|Una historia compartida puede crear un pueblo.|+agustin
+shafii|Al-Shafi'i|767|820|Is|D|Risala|815|norma|ley,interpretacion,metodo|La interpretación de la ley necesita un método explícito.|
+abuyusuf|Abu Yusuf|731|798|Is|E|Kitab al-Kharaj|790|reparto|hacienda,justicia,estado|El tributo justo es proporcional a lo que la tierra produce.|
+juarismi|Al-Juarismi|780|850|Is|C|Compendio de cálculo por restauración y equilibrio|820|saber|metodo,razon,informacion|Un procedimiento claro resuelve familias enteras de problemas.|+brahmagupta,+diofanto
+shankara|Shankara|788|820|In|F|Comentario a los Brahma Sutras|810|vinculo|entrelazamiento,conocimiento,observador|La separación entre sujeto y mundo es provisional.|-nagarjuna
+alkindi|Al-Kindi|801|873|Is|F|Sobre la filosofía primera|850|saber|verdad,razon,probabilidad|La verdad se acoge venga del pueblo que venga.|+aristoteles
+alfarabi|Al-Farabi|872|950|Is|F|La ciudad virtuosa|942|mando|virtud,cooperacion,jerarquia|La ciudad perfecta coopera para la felicidad como un cuerpo sano.|+platon,+aristoteles
+alrazi|Al-Razi|865|925|Is|C|Dudas sobre Galeno|900|saber|escepticismo,metodo,cuidado|Honrar a un maestro incluye corregirlo.|-galeno
+almasudi|Al-Masudi|896|956|Is|H|Las praderas de oro|947|vinculo|interpretacion,territorio,ciudad|Quien no viaja repite; quien compara entiende.|+herodoto
+ferdousi|Ferdousí|940|1020|Is|L|Shahnameh|1010|mando|legitimidad,ciclo,justicia|La gloria del rey se retira cuando deja de ser justo.|
+alhazen|Alhacén|965|1040|Is|C|Libro de óptica|1021|saber|metodo,observador,escepticismo|Quien busca la verdad debe desconfiar de sus autores y experimentar.|+ptolomeo,+euclides
+avicena|Avicena|980|1037|Is|F|Libro de la curación|1027|saber|razon,causalidad,cuidado|Lo posible necesita una causa para llegar a existir.|+alfarabi,+aristoteles,+galeno
+biruni|Al-Biruni|973|1048|Is|H|Historia de la India|1030|vinculo|interpretacion,metodo,reconocimiento|Para entender a otro pueblo hay que leerlo en su lengua.|
+mawardi|Al-Mawardi|972|1058|Is|P|Las ordenanzas del gobierno|1050|mando|legitimidad,estado,instituciones|El gobierno es un contrato con deberes de ambas partes.|+shafii
+nizam|Nizam al-Mulk|1018|1092|Is|G|Siyasatnama|1091|mando|burocracia,justicia,informacion|Un reino soporta la incredulidad, pero no la injusticia.|
+murasaki|Murasaki Shikibu|973|1014|As|L|La historia de Genji|1008|persona|jerarquia,cambio,reconocimiento|El poder de corte se juega en gestos, afectos y rangos.|
+wanganshi|Wang Anshi|1021|1086|Ch|G|Nuevas políticas|1069|reparto|estado,hacienda,desarrollo|El Estado debe prestar al campesino para librarlo del usurero.|+mencio
+simaguang|Sima Guang|1019|1086|Ch|H|Espejo para la ayuda del gobierno|1084|mando|ciclo,jerarquia,instituciones|La historia es el espejo donde el gobierno se corrige.|-wanganshi,+simaqian
+shenkuo|Shen Kuo|1031|1095|Ch|C|Ensayos del estanque de los sueños|1088|saber|naturaleza,metodo,cambio|El paisaje cambia tan lento que solo la observación paciente lo revela.|
+anselmo|Anselmo de Canterbury|1033|1109|Eu|R|Proslogion|1078|saber|razon,verdad,lenguaje|Creer también pide entender.|+agustin
+algazel|Al-Ghazali|1058|1111|Is|R|La incoherencia de los filósofos|1095|saber|causalidad,escepticismo,conocimiento|La costumbre de ver dos cosas juntas no prueba que una cause la otra.|-avicena
+abelardo|Pedro Abelardo|1079|1142|Eu|F|Sic et Non|1121|desacuerdo|razon,complementariedad,interpretacion|Poner autoridades en contradicción obliga a pensar.|+boecio
+hildegarda|Hildegarda de Bingen|1098|1179|Eu|R|Scivias|1151|vinculo|naturaleza,armonia,cuidado|Una misma fuerza verde recorre el cuerpo, el canto y el mundo.|
+graciano|Graciano|1100|1158|Eu|D|Decreto|1140|norma|ley,natural,interpretacion|Las normas contradictorias pueden concordarse con método.|+abelardo,+justiniano
+juansalisbury|Juan de Salisbury|1120|1180|Eu|P|Policraticus|1159|mando|comunidad,resistencia,ley|El reino es un cuerpo, y el tirano no es su cabeza.|+ciceron
+ibntufail|Ibn Tufail|1105|1185|Is|F|El filósofo autodidacta|1175|saber|razon,naturaleza,conocimiento|Una mente sola frente a la naturaleza puede llegar lejos.|+avicena
+averroes|Averroes|1126|1198|Is|F|Tratado decisivo|1179|saber|razon,interpretacion,ley|La verdad no contradice a la verdad.|+aristoteles,-algazel
+maimonides|Maimónides|1138|1204|Is|F|Guía de perplejos|1190|norma|ley,razon,interpretacion|La ley busca el bienestar del cuerpo y del alma de la comunidad.|+aristoteles,+alfarabi
+zhuxi|Zhu Xi|1130|1200|Ch|F|Comentario a los Cuatro Libros|1190|saber|razon,naturaleza,virtud|Investigar las cosas es también cultivarse.|+confucio,+mencio
+ibnarabi|Ibn Arabi|1165|1240|Is|R|Los engarces de la sabiduría|1229|vinculo|entrelazamiento,interpretacion,reconocimiento|El corazón puede acoger todas las formas.|+plotino
+fibonacci|Fibonacci|1170|1240|Eu|C|Liber abaci|1202|reparto|mercado,metodo,valor|Las cifras indias vuelven transparente el comercio.|+juarismi
+dogen|Dōgen|1200|1253|As|R|Shobogenzo|1240|vinculo|ritual,cambio,entrelazamiento|Práctica y despertar son una sola cosa.|+buda
+rumi|Yalal ad-Din Rumi|1207|1273|Is|L|Masnavi|1270|vinculo|amistad,interpretacion,cambio|Cada quien palpa una parte y la llama el todo.|+ibnarabi
+bacon_r|Roger Bacon|1220|1292|Eu|F|Opus maius|1267|saber|metodo,lenguaje,expertos|Sin experiencia ni lenguas, el argumento no convence.|+alhazen
+tomas|Tomás de Aquino|1225|1274|Eu|R|Suma teológica|1270|norma|natural,ley,justicia|Una ley injusta es más violencia que ley.|+aristoteles,+agustin,+averroes
+alfonsox|Alfonso X el Sabio|1221|1284|Eu|D|Las siete partidas|1265|norma|ley,estado,lenguaje|La ley debe estar en la lengua que la gente habla.|+justiniano
+llull|Ramon Llull|1232|1316|Eu|F|Ars magna|1305|saber|razon,metodo,informacion|Combinar conceptos básicos puede generar todas las preguntas.|
+dante|Dante Alighieri|1265|1321|Eu|L|Monarquía|1313|mando|soberania,legitimidad,justicia|La paz universal requiere un poder civil distinto del religioso.|+aristoteles,+tomas
+marsilio|Marsilio de Padua|1275|1342|Eu|P|El defensor de la paz|1324|mando|ciudadania,legitimidad,ley|El legislador es el conjunto de los ciudadanos.|+aristoteles
+ockham|Guillermo de Ockham|1287|1347|Eu|F|Suma de lógica|1323|saber|lenguaje,razon,poderes|No multipliques entidades ni poderes sin necesidad.|-tomas
+buridan|Jean Buridan|1301|1358|Eu|F|Cuestiones sobre la Ética|1350|incierto|eleccion,razon,causalidad|Ante opciones iguales, la voluntad puede aplazar para examinar mejor.|+ockham
+oresme|Nicole Oresme|1320|1382|Eu|E|Tratado sobre la moneda|1355|reparto|valor,hacienda,legitimidad|La moneda es de la comunidad, no del príncipe.|+aristoteles,+buridan
+bartolo|Bartolo de Sassoferrato|1313|1357|Eu|D|Sobre la tiranía|1355|mando|soberania,ciudad,ley|Una ciudad que no reconoce superior es príncipe de sí misma.|+justiniano
+wycliffe|John Wycliffe|1328|1384|Eu|R|Sobre el dominio civil|1376|mando|propiedad,legitimidad,interpretacion|El dominio sin rectitud no es legítimo.|
+ibnjaldun|Ibn Jaldún|1332|1406|Af|H|Muqaddima|1377|orden|comunidad,ciclo,trabajo|La cohesión del grupo funda los Estados y su pérdida los disuelve.|+averroes
+pizan|Christine de Pizan|1364|1430|Eu|L|La ciudad de las damas|1405|persona|dignidad,reconocimiento,ciudad|Las mujeres pueden edificar su propia ciudad con razones y ejemplos.|
+nezahualcoyotl|Nezahualcóyotl|1402|1472|AL|G|Cantares y ordenanzas (tradición)|1450|mando|ley,cambio,ciudad|Todo en la tierra es pasajero; por eso gobernar pide medida.|

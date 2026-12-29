@@ -1,0 +1,12 @@
+voz_origen|Ley de Origen|Pueblos de la Sierra Nevada de Santa Marta|AL|R|comunes|ley,naturaleza,armonia|El territorio tiene su propia ley, y cuidarla mantiene el equilibrio.|Tradición oral viva
+voz_bochica|Relato de Bochica|Pueblo muisca|AL|R|norma|ley,territorio,cooperacion|Las normas de convivencia llegan junto con el arte de manejar el agua.|Recogido por cronistas en los siglos XVI y XVII
+voz_popolvuh|Popol Vuh|Pueblo k'iche'|AL|R|vinculo|lenguaje,naturaleza,ciclo|El mundo se crea en consejo, con varios intentos fallidos.|Escrito en el siglo XVI
+voz_granley|Gran Ley de la Paz|Confederación haudenosaunee|NA|G|desacuerdo|federalismo,deliberacion,comunidad|Naciones distintas pueden unirse por consejo sin dejar de ser distintas.|Tradición oral, fecha discutida
+voz_ubuntu|Ubuntu|Pueblos de lengua bantú|Af|F|vinculo|comunidad,reciprocidad,dignidad|Una persona llega a serlo por medio de las demás.|Tradición oral viva
+voz_kurukan|Carta de Kurukan Fuga|Imperio de Malí|Af|D|persona|constitucion,dignidad,comunidad|Un pacto entre clanes fija deberes y protege la vida.|Atribuida al siglo XIII, puesta por escrito en el XX
+voz_sumak|Sumak kawsay (buen vivir)|Pueblos kichwa|AL|F|comunes|armonia,comunidad,naturaleza|Vivir bien no es vivir mejor que otros.|Noción andina, formulada como tal a fines del siglo XX
+voz_magna|Carta Magna|Barones y corona de Inglaterra|Eu|D|norma|ley,poderes,constitucion|También el rey queda bajo la ley.|1215
+voz_medina|Carta de Medina|Comunidades de Medina|Is|D|desacuerdo|constitucion,comunidad,federalismo|Grupos de credos distintos pueden formar una sola comunidad política.|c. 622
+voz_ciro|Cilindro de Ciro|Persia aqueménida|Is|G|mando|legitimidad,ritual,reconocimiento|El conquistador se legitima restaurando los cultos de cada pueblo.|539 a. C.
+voz_whanganui|Te Awa Tupua (río Whanganui)|Pueblo maorí|Oc|D|comunes|naturaleza,ley,dignidad|El río es un antepasado, y desde 2017 también una persona jurídica.|2017
+voz_ddhh|Declaración Universal de Derechos Humanos|Naciones Unidas|Eu|D|persona|dignidad,ley,justicia|La dignidad es igual para cada persona, sin importar su Estado.|1948
