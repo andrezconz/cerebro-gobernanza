@@ -44,10 +44,23 @@ while len(neg)<len(pos)*5:
   if b!=a and Y[b]<=Y[a] and (a,b) not in ps: neg.append((a,b))
 auc=roc_auc_score([1]*len(pos)+[0]*len(neg),[sim(*p) for p in pos+neg])
 voces=[l.rstrip('\n').split('|') for l in open('voces.txt')]
-D=dict(a=[[r[0],r[1],int(r[2]) if r[2] else None,int(r[3]) if r[3] else None,r[4],r[5],r[6],int(r[7]),r[8],r[9].split(','),r[10]] for r in A],e=E,artes=artes,con=con,x=top,v=voces,auc=round(auc,2),nc=len(cand))
+# grupos: K-means sobre conceptos y vecinos en la red
+import grupos as K
+from sklearn.manifold import TSNE
+F=K.feat(1);km=K.KMeans(10,n_init=300,random_state=7).fit(F);lab=km.labels_;dist=km.transform(F)
+GR=[l.strip().split('|') for l in open('grupos.txt')];pos_={lab[I[g[0]]]:k for k,g in enumerate(GR)}
+assert len(pos_)==10,'dos anclas cayeron en el mismo grupo: revisar grupos.txt'
+ordd=np.argsort(dist,1);g1=[pos_[l] for l in lab];g2=[pos_[o[1]] if dist[i,o[0]]/dist[i,o[1]]>.85 else -1 for i,o in enumerate(ordd)]
+SS=.6*(K.X@K.X.T)+.4*(F@F.T);nn=[]
+for i in range(n):
+  c=[j for j in np.argsort(-SS[i]) if j!=i and not G.has_edge(i,j)][:4];nn.append([int(j) for j in c])
+P2=TSNE(2,perplexity=28,random_state=4,metric='cosine',init='pca').fit_transform(F);P2=(P2-P2.min(0))/(P2.max(0)-P2.min(0))
+ar=[r[5] for r in A];m2=2*len(E);dg=collections.Counter()
+for a,b,_ in E: dg[ar[a]]+=1;dg[ar[b]]+=1
+D=dict(a=[[r[0],r[1],int(r[2]) if r[2] else None,int(r[3]) if r[3] else None,r[4],r[5],r[6],int(r[7]),r[8],r[9].split(','),r[10],g1[i],g2[i],nn[i],round(float(P2[i][0]),3),round(float(P2[i][1]),3)] for i,r in enumerate(A)],g=[g[1:] for g in GR],dg=dg,e=E,artes=artes,con=con,x=top,v=voces,auc=round(auc,2),nc=len(cand))
 os.makedirs('../datos',exist_ok=True)
 json.dump(D,open('red.min.json','w'),ensure_ascii=False,separators=(',',':'))
-pub=dict(estado='Fichas redactadas de memoria por un modelo de lenguaje; pendientes de cotejo con las fuentes',autores=[dict(id=r[0],nombre=r[1],nacimiento=r[2],muerte=r[3],region=r[4],disciplina=r[5],obra=r[6],anio=r[7],pregunta=r[8],conceptos=r[9],postura=r[10],cotejado=False) for r in D['a']],relaciones=[dict(desde=A[a][0],hacia=A[b][0],tipo='retoma' if t else 'discute',cotejado=False) for a,b,t in E],conceptos=[dict(id=c[0],nombre=c[1],definicion=c[2],arte=artes[c[3]][0]) for c in con],cruces=[dict(a=A[i][0],b=A[j][0],comparten=c,estado='por leer') for i,j,c in top],voces=[dict(zip('id nombre pueblo region disciplina pregunta conceptos postura registro'.split(),v)) for v in voces])
+pub=dict(estado='Fichas redactadas de memoria por un modelo de lenguaje; pendientes de cotejo con las fuentes',autores=[dict(id=r[0],nombre=r[1],nacimiento=r[2],muerte=r[3],region=r[4],disciplina=r[5],obra=r[6],anio=r[7],pregunta=r[8],conceptos=r[9],postura=r[10],grupo=GR[r[11]][1],grupo_vecino=GR[r[12]][1] if r[12]>=0 else '',cotejado=False) for r in D['a']],relaciones=[dict(desde=A[a][0],hacia=A[b][0],tipo='retoma' if t else 'discute',cotejado=False) for a,b,t in E],conceptos=[dict(id=c[0],nombre=c[1],definicion=c[2],arte=artes[c[3]][0]) for c in con],cruces=[dict(a=A[i][0],b=A[j][0],comparten=c,estado='por leer') for i,j,c in top],voces=[dict(zip('id nombre pueblo region disciplina pregunta conceptos postura registro'.split(),v)) for v in voces])
 json.dump(pub,open('../datos/red.json','w'),ensure_ascii=False,indent=1)
 def w(f,k):
   o=csv.DictWriter(open('../datos/'+f,'w',newline='',encoding='utf-8-sig'),pub[k][0].keys());o.writeheader()
@@ -56,3 +69,10 @@ w('autores.csv','autores');w('relaciones.csv','relaciones');w('conceptos.csv','c
 ds=sum(A[a][8]!=A[b][8] for a,b,_ in E)
 print(n,len(E),len(cand),len(top),'auc',auc,'comp',len(max(nx.connected_components(G),key=len)))
 for i,j,c in top[:14]+top[-6:]: print(A[i][1],Y[i],'|',A[j][1],Y[j],c)
+
+print(collections.Counter(g1),sum(x>=0 for x in g2))
+ks=sorted(set(ar));pr={k:K.X[[i for i in range(n) if ar[i]==k]].mean(0) for k in ks};ob=collections.Counter(tuple(sorted((ar[a],ar[b]))) for a,b,_ in E)
+q=[]
+for a,b in itertools.combinations(ks,2):
+  q.append((round(float(pr[a]@pr[b]/np.linalg.norm(pr[a])/np.linalg.norm(pr[b])),2),ob[(a,b)],round(dg[a]*dg[b]/m2,1),a,b))
+q.sort(reverse=True);print([x for x in q if x[2]>=3 and x[1]<.6*x[2]][:10])

@@ -17,6 +17,8 @@
     "constitucion"
    ],
    "postura": "Una ley escrita y equidistante evita que ricos y pobres destruyan la ciudad.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -35,6 +37,8 @@
     "causalidad"
    ],
    "postura": "El mundo puede explicarse por principios propios, sin recurrir al capricho de los dioses.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -53,6 +57,8 @@
     "ciclo"
    ],
    "postura": "Las cosas se compensan entre sí en el tiempo, como en un orden de justicia.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -71,6 +77,8 @@
     "comunidad"
    ],
    "postura": "La proporción que rige los sonidos también ordena el cosmos y la vida en común.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -89,6 +97,8 @@
     "interpretacion"
    ],
    "postura": "Nadie posee la verdad completa; buscando se encuentra algo mejor.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -107,6 +117,8 @@
     "armonia"
    ],
    "postura": "La tensión entre contrarios no rompe el orden: lo produce.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -125,6 +137,8 @@
     "conocimiento"
    ],
    "postura": "Hay que distinguir el camino de la verdad del camino de las opiniones.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -143,6 +157,8 @@
     "diseno"
    ],
    "postura": "Mezclar territorios en nuevas tribus rompe clientelas y crea ciudadanos.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -161,6 +177,8 @@
     "jerarquia"
    ],
    "postura": "Quien gobierna con el ejemplo necesita menos castigos.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -179,6 +197,8 @@
     "armonia"
    ],
    "postura": "El mejor gobierno interviene poco y deja que las cosas encuentren su curso.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -197,6 +217,8 @@
     "cuidado"
    ],
    "postura": "Nada existe por separado: todo surge en dependencia de otras condiciones.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -215,6 +237,8 @@
     "complementariedad"
    ],
    "postura": "Ninguna perspectiva agota la realidad, y ningún ser debe ser dañado.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -233,6 +257,8 @@
     "informacion"
    ],
    "postura": "Conocer el terreno y al otro vale más que la fuerza.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -251,6 +277,8 @@
     "instituciones"
    ],
    "postura": "Un tribunal puede cerrar la cadena de venganzas que la familia no detiene.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -269,6 +297,8 @@
     "causalidad"
    ],
    "postura": "Una inteligencia ordena lo que estaba mezclado.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -287,6 +317,8 @@
     "ciclo"
    ],
    "postura": "Amistad y discordia unen y separan todas las cosas por turnos.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -305,6 +337,8 @@
     "resistencia"
    ],
    "postura": "Hay deberes que ningún decreto puede borrar.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -323,6 +357,8 @@
     "ciclo"
    ],
    "postura": "Cada pueblo cree mejores sus costumbres; compararlas enseña a gobernar.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -341,6 +377,8 @@
     "legitimidad"
    ],
    "postura": "La ciudad es de quienes participan en ella y no se desentienden de lo común.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -359,6 +397,8 @@
     "ciudadania"
    ],
    "postura": "La medida está en quien percibe, y todos pueden aprender el arte político.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -377,6 +417,8 @@
     "opinion"
    ],
    "postura": "La palabra es un poder que mueve los cuerpos y las decisiones.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -395,6 +437,8 @@
     "territorio"
    ],
    "postura": "El trazado de la ciudad ya es una forma de organizar la vida política.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -413,6 +457,8 @@
     "virtud"
    ],
    "postura": "El azar aparente nace de la composición de partes mínimas; la medida serena la vida.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -431,6 +477,8 @@
     "deliberacion"
    ],
    "postura": "Reconocer que no se sabe es el principio de toda buena decisión.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -449,6 +497,8 @@
     "incertidumbre"
    ],
    "postura": "El miedo, el honor y el interés mueven a las ciudades más que sus palabras.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -467,6 +517,8 @@
     "naturaleza"
    ],
    "postura": "La salud depende de aires, aguas y lugares, y no solo del cuerpo.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -485,6 +537,8 @@
     "expertos"
    ],
    "postura": "El cuidado imparcial beneficia a todos más que la lealtad de clan.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -503,6 +557,8 @@
     "dignidad"
    ],
    "postura": "La virtud basta y no necesita rango ni riqueza.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -521,6 +577,8 @@
     "jerarquia"
    ],
    "postura": "Administrar bien una casa y un ejército exige el mismo saber.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -539,6 +597,8 @@
     "ciudadania"
    ],
    "postura": "Educar en el discurso es educar para lo común.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -557,6 +617,8 @@
     "jerarquia"
    ],
    "postura": "Debe gobernar quien conoce el bien, no quien persigue el poder.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -575,6 +637,8 @@
     "ciudadania"
    ],
    "postura": "Se puede ser ciudadano del mundo y no de una ciudad.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -593,6 +657,8 @@
     "amistad"
    ],
    "postura": "La ciudad existe para vivir bien, y la mezcla de regímenes la hace estable.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -611,6 +677,8 @@
     "ciudadania"
    ],
    "postura": "Una democracia que no delibera a tiempo pierde su libertad.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -629,6 +697,8 @@
     "burocracia"
    ],
    "postura": "Una ley igual para todos vale más que la virtud de los nobles.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -647,6 +717,8 @@
     "resistencia"
    ],
    "postura": "Primero el pueblo; el gobernante que lo abandona pierde el mandato.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -665,6 +737,8 @@
     "cambio"
    ],
    "postura": "Toda distinción depende del lugar desde donde se mira.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -683,6 +757,8 @@
     "virtud"
    ],
    "postura": "Observar plantas y personas con paciencia es una forma de conocer.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -701,6 +777,8 @@
     "informacion"
    ],
    "postura": "La prosperidad del pueblo es la del gobernante, y hay que administrarla con método.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -719,6 +797,8 @@
     "virtud"
    ],
    "postura": "La vida buena se sostiene en la amistad y en liberarse del miedo.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -737,6 +817,8 @@
     "verdad"
    ],
    "postura": "Ante razones equivalentes conviene suspender el juicio.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -755,6 +837,8 @@
     "ciudadania"
    ],
    "postura": "Todos los seres con razón comparten una misma ciudad.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -773,6 +857,8 @@
     "verdad"
    ],
    "postura": "De pocos principios claros se deduce un edificio entero.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -791,6 +877,8 @@
     "virtud"
    ],
    "postura": "Las personas se forman; por eso hacen falta ritos y educación.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -809,6 +897,8 @@
     "burocracia"
    ],
    "postura": "El orden depende de reglas y controles, no de la bondad de quien manda.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -827,6 +917,8 @@
     "legitimidad"
    ],
    "postura": "El poder que renuncia a la conquista puede honrar todas las creencias.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -845,6 +937,8 @@
     "diseno"
    ],
    "postura": "Con el punto de apoyo adecuado, una fuerza pequeña mueve lo enorme.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -863,6 +957,8 @@
     "naturaleza"
    ],
    "postura": "Los desastres advierten al gobernante que rompió la armonía entre cielo y tierra.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -881,6 +977,8 @@
     "poderes"
    ],
    "postura": "Los regímenes puros degeneran; la mezcla de contrapesos resiste.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -899,6 +997,8 @@
     "mercado"
    ],
    "postura": "La historia honesta se escribe aunque incomode al poder.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -917,6 +1017,8 @@
     "comunidad"
    ],
    "postura": "La república es cosa del pueblo cuando lo une el acuerdo sobre el derecho.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -935,6 +1037,8 @@
     "cambio"
    ],
    "postura": "Una mínima desviación basta para que exista novedad en el mundo.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -953,6 +1057,8 @@
     "conflicto"
    ],
    "postura": "La codicia deshace desde dentro lo que ningún enemigo pudo vencer.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -971,6 +1077,8 @@
     "metodo"
    ],
    "postura": "El saber se ordena en disciplinas que forman a la persona libre.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -989,6 +1097,8 @@
     "armonia"
    ],
    "postura": "Lo construido debe ser firme, útil y bello a la vez.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1007,6 +1117,8 @@
     "instituciones"
    ],
    "postura": "Las instituciones de Roma nacieron de disputas entre patricios y plebeyos.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -1025,6 +1137,8 @@
     "razon"
    ],
    "postura": "La ley revelada y la razón del cosmos dicen lo mismo de maneras distintas.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -1043,6 +1157,8 @@
     "dignidad"
    ],
    "postura": "Quien todo lo puede necesita, sobre todo, gobernarse a sí mismo.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -1061,6 +1177,8 @@
     "opinion"
    ],
    "postura": "Solo una buena persona llega a ser verdadero orador.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1079,6 +1197,8 @@
     "poder"
    ],
    "postura": "El carácter de quien dirige se ve mejor comparando vidas.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -1097,6 +1217,8 @@
     "incertidumbre"
    ],
    "postura": "Distingue lo que depende de ti de lo que no, y actúa allí.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -1115,6 +1237,8 @@
     "legitimidad"
    ],
    "postura": "Bajo un poder sin límites hasta el lenguaje aprende a mentir.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1133,6 +1257,8 @@
     "escepticismo"
    ],
    "postura": "Las cosas carecen de esencia propia: son relaciones.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1151,6 +1277,8 @@
     "metodo"
    ],
    "postura": "Las creencias heredadas deben probarse con hechos.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1169,6 +1297,8 @@
     "ciudadania"
    ],
    "postura": "El derecho se ordena en personas, cosas y acciones.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1187,6 +1317,8 @@
     "cambio"
    ],
    "postura": "Lo que no sirve al enjambre no sirve a la abeja.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -1205,6 +1337,8 @@
     "armonia"
    ],
    "postura": "Curar exige unir razón y experiencia.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1223,6 +1357,8 @@
     "observador"
    ],
    "postura": "Un buen modelo salva las apariencias y permite anticipar.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -1241,6 +1377,8 @@
     "metodo"
    ],
    "postura": "A cada argumento se le puede oponer otro de igual peso.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1259,6 +1397,8 @@
     "dignidad"
    ],
    "postura": "Justicia es la voluntad constante de dar a cada uno lo suyo.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1277,6 +1417,8 @@
     "dignidad"
    ],
    "postura": "Creer no puede ser asunto de coacción.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1295,6 +1437,8 @@
     "naturaleza"
    ],
    "postura": "Todo procede de una unidad y tiende a volver a ella.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -1313,6 +1457,8 @@
     "verdad"
    ],
    "postura": "Lo desconocido puede nombrarse y operarse.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1331,6 +1477,8 @@
     "resistencia"
    ],
    "postura": "Enseñar en público es ya una forma de autoridad civil.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1349,6 +1497,8 @@
     "comunidad"
    ],
    "postura": "Sin justicia, los reinos no se distinguen de bandas de ladrones.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -1367,6 +1517,8 @@
     "armonia"
    ],
    "postura": "Siete artes acompañan a la mente que busca saber.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -1385,6 +1537,8 @@
     "causalidad"
    ],
    "postura": "Lo que percibimos ya viene dado por la mente que percibe.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1403,6 +1557,8 @@
     "razon"
    ],
    "postura": "La fortuna gira; gobernarse es no depender de su rueda.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1421,6 +1577,8 @@
     "interpretacion"
    ],
    "postura": "Reunir la ley dispersa es una forma de gobernar.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1439,6 +1597,8 @@
     "trabajo"
    ],
    "postura": "Una regla breve, trabajo y consejo sostienen la vida común.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1457,6 +1617,8 @@
     "ley"
    ],
    "postura": "El origen de las palabras abre el sentido de las cosas.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -1475,6 +1637,8 @@
     "verdad"
    ],
    "postura": "El cero y las deudas también son números con reglas.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1493,6 +1657,8 @@
     "red"
    ],
    "postura": "Traducir es tender un puente entre mundos.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -1511,6 +1677,8 @@
     "armonia"
    ],
    "postura": "Cada parte refleja a todas las demás, como en una red de joyas.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1529,6 +1697,8 @@
     "burocracia"
    ],
    "postura": "Los asuntos importantes no se deciden a solas.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -1547,6 +1717,8 @@
     "ciclo"
    ],
    "postura": "Una historia compartida puede crear un pueblo.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -1565,6 +1737,8 @@
     "metodo"
    ],
    "postura": "La interpretación de la ley necesita un método explícito.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1583,6 +1757,8 @@
     "estado"
    ],
    "postura": "El tributo justo es proporcional a lo que la tierra produce.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -1601,6 +1777,8 @@
     "informacion"
    ],
    "postura": "Un procedimiento claro resuelve familias enteras de problemas.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1619,6 +1797,8 @@
     "observador"
    ],
    "postura": "La separación entre sujeto y mundo es provisional.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1637,6 +1817,8 @@
     "probabilidad"
    ],
    "postura": "La verdad se acoge venga del pueblo que venga.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1655,6 +1837,8 @@
     "jerarquia"
    ],
    "postura": "La ciudad perfecta coopera para la felicidad como un cuerpo sano.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -1673,6 +1857,8 @@
     "cuidado"
    ],
    "postura": "Honrar a un maestro incluye corregirlo.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1691,6 +1877,8 @@
     "ciudad"
    ],
    "postura": "Quien no viaja repite; quien compara entiende.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -1709,6 +1897,8 @@
     "justicia"
    ],
    "postura": "La gloria del rey se retira cuando deja de ser justo.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -1727,6 +1917,8 @@
     "escepticismo"
    ],
    "postura": "Quien busca la verdad debe desconfiar de sus autores y experimentar.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1745,6 +1937,8 @@
     "cuidado"
    ],
    "postura": "Lo posible necesita una causa para llegar a existir.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1763,6 +1957,8 @@
     "reconocimiento"
    ],
    "postura": "Para entender a otro pueblo hay que leerlo en su lengua.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -1781,6 +1977,8 @@
     "instituciones"
    ],
    "postura": "El gobierno es un contrato con deberes de ambas partes.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1799,6 +1997,8 @@
     "informacion"
    ],
    "postura": "Un reino soporta la incredulidad, pero no la injusticia.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -1817,6 +2017,8 @@
     "reconocimiento"
    ],
    "postura": "El poder de corte se juega en gestos, afectos y rangos.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -1835,6 +2037,8 @@
     "desarrollo"
    ],
    "postura": "El Estado debe prestar al campesino para librarlo del usurero.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -1853,6 +2057,8 @@
     "instituciones"
    ],
    "postura": "La historia es el espejo donde el gobierno se corrige.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1871,6 +2077,8 @@
     "cambio"
    ],
    "postura": "El paisaje cambia tan lento que solo la observación paciente lo revela.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1889,6 +2097,8 @@
     "lenguaje"
    ],
    "postura": "Creer también pide entender.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -1907,6 +2117,8 @@
     "conocimiento"
    ],
    "postura": "La costumbre de ver dos cosas juntas no prueba que una cause la otra.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1925,6 +2137,8 @@
     "interpretacion"
    ],
    "postura": "Poner autoridades en contradicción obliga a pensar.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1943,6 +2157,8 @@
     "cuidado"
    ],
    "postura": "Una misma fuerza verde recorre el cuerpo, el canto y el mundo.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -1961,6 +2177,8 @@
     "interpretacion"
    ],
    "postura": "Las normas contradictorias pueden concordarse con método.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1979,6 +2197,8 @@
     "ley"
    ],
    "postura": "El reino es un cuerpo, y el tirano no es su cabeza.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -1997,6 +2217,8 @@
     "conocimiento"
    ],
    "postura": "Una mente sola frente a la naturaleza puede llegar lejos.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2015,6 +2237,8 @@
     "ley"
    ],
    "postura": "La verdad no contradice a la verdad.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2033,6 +2257,8 @@
     "interpretacion"
    ],
    "postura": "La ley busca el bienestar del cuerpo y del alma de la comunidad.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2051,6 +2277,8 @@
     "virtud"
    ],
    "postura": "Investigar las cosas es también cultivarse.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -2069,6 +2297,8 @@
     "reconocimiento"
    ],
    "postura": "El corazón puede acoger todas las formas.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -2087,6 +2317,8 @@
     "valor"
    ],
    "postura": "Las cifras indias vuelven transparente el comercio.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -2105,6 +2337,8 @@
     "entrelazamiento"
    ],
    "postura": "Práctica y despertar son una sola cosa.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2123,6 +2357,8 @@
     "cambio"
    ],
    "postura": "Cada quien palpa una parte y la llama el todo.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2141,6 +2377,8 @@
     "expertos"
    ],
    "postura": "Sin experiencia ni lenguas, el argumento no convence.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2159,6 +2397,8 @@
     "justicia"
    ],
    "postura": "Una ley injusta es más violencia que ley.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2177,6 +2417,8 @@
     "lenguaje"
    ],
    "postura": "La ley debe estar en la lengua que la gente habla.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2195,6 +2437,8 @@
     "informacion"
    ],
    "postura": "Combinar conceptos básicos puede generar todas las preguntas.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2213,6 +2457,8 @@
     "justicia"
    ],
    "postura": "La paz universal requiere un poder civil distinto del religioso.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2231,6 +2477,8 @@
     "ley"
    ],
    "postura": "El legislador es el conjunto de los ciudadanos.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2249,6 +2497,8 @@
     "poderes"
    ],
    "postura": "No multipliques entidades ni poderes sin necesidad.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -2267,6 +2517,8 @@
     "causalidad"
    ],
    "postura": "Ante opciones iguales, la voluntad puede aplazar para examinar mejor.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2285,6 +2537,8 @@
     "legitimidad"
    ],
    "postura": "La moneda es de la comunidad, no del príncipe.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -2303,6 +2557,8 @@
     "ley"
    ],
    "postura": "Una ciudad que no reconoce superior es príncipe de sí misma.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2321,6 +2577,8 @@
     "interpretacion"
    ],
    "postura": "El dominio sin rectitud no es legítimo.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -2339,6 +2597,8 @@
     "trabajo"
    ],
    "postura": "La cohesión del grupo funda los Estados y su pérdida los disuelve.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -2357,6 +2617,8 @@
     "ciudad"
    ],
    "postura": "Las mujeres pueden edificar su propia ciudad con razones y ejemplos.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2375,6 +2637,8 @@
     "ciudad"
    ],
    "postura": "Todo en la tierra es pasajero; por eso gobernar pide medida.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2393,6 +2657,8 @@
     "legitimidad"
    ],
    "postura": "Los opuestos coinciden en lo que nuestra medida no alcanza.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -2411,6 +2677,8 @@
     "armonia"
    ],
    "postura": "La ciudad es una casa grande y la casa una ciudad pequeña.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2429,6 +2697,8 @@
     "verdad"
    ],
    "postura": "El análisis de la lengua puede derribar un título de poder.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2447,6 +2717,8 @@
     "complementariedad"
    ],
    "postura": "El ser humano no tiene lugar fijo: se hace a sí mismo.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -2465,6 +2737,8 @@
     "metodo"
    ],
    "postura": "Cada operación deja dos huellas, y el equilibrio permite controlarla.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -2483,6 +2757,8 @@
     "deliberacion"
    ],
    "postura": "Un pueblo de hábitos libres solo admite un gobierno civil.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2501,6 +2777,8 @@
     "interpretacion"
    ],
    "postura": "La paz más injusta suele costar menos que la guerra más justa.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2519,6 +2797,8 @@
     "incertidumbre"
    ],
    "postura": "Los tumultos bien encauzados producen buenas leyes.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2537,6 +2817,8 @@
     "cambio"
    ],
    "postura": "Cambiar de centro simplifica el cielo entero.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -2555,6 +2837,8 @@
     "entrelazamiento"
    ],
    "postura": "Saber y actuar son una misma cosa.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -2573,6 +2857,8 @@
     "justicia"
    ],
    "postura": "Imaginar otra sociedad permite juzgar la propia.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -2591,6 +2877,8 @@
     "dignidad"
    ],
    "postura": "Los pueblos de América eran verdaderos dueños antes de llegar los españoles.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2609,6 +2897,8 @@
     "poder"
    ],
    "postura": "Los ejemplos engañan: cada caso pide discreción.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2627,6 +2917,8 @@
     "interpretacion"
    ],
    "postura": "El poder civil no llega hasta la conciencia.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -2645,6 +2937,8 @@
     "justicia"
    ],
    "postura": "Todas las naciones del mundo son humanas, y ningún dominio vale sin consentimiento.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2663,6 +2957,8 @@
     "conflicto"
    ],
    "postura": "Defendió la conquista por una supuesta jerarquía natural entre pueblos.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -2681,6 +2977,8 @@
     "hacienda"
    ],
    "postura": "La pobreza es asunto de la ciudad, no solo de la limosna.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -2699,6 +2997,8 @@
     "conocimiento"
    ],
    "postura": "Para conocer un mundo hay que escribirlo con sus propios sabios.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2717,6 +3017,8 @@
     "justicia"
    ],
    "postura": "Donde abunda el dinero, vale menos.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2735,6 +3037,8 @@
     "ley"
    ],
    "postura": "Los magistrados menores pueden frenar al rey que tiraniza.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -2753,6 +3057,8 @@
     "armonia"
    ],
    "postura": "La paz con todos es la base de un imperio de muchas creencias.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -2771,6 +3077,8 @@
     "legitimidad"
    ],
    "postura": "El tirano cae cuando se deja de sostenerlo.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2789,6 +3097,8 @@
     "ley"
    ],
    "postura": "El Estado necesita un poder supremo, perpetuo e indivisible.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2807,6 +3117,8 @@
     "reconocimiento"
    ],
    "postura": "Llamamos barbarie a lo que no es nuestra costumbre.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -2825,6 +3137,8 @@
     "legitimidad"
    ],
    "postura": "El rey que se vuelve tirano puede ser depuesto.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -2843,6 +3157,8 @@
     "reciprocidad"
    ],
    "postura": "Un buen gobierno andino es posible si se detiene el abuso colonial.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2861,6 +3177,8 @@
     "territorio"
    ],
    "postura": "Quien pertenece a dos mundos puede traducir uno al otro.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -2879,6 +3197,8 @@
     "eleccion"
    ],
    "postura": "El precio justo nace de la estimación común.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2897,6 +3217,8 @@
     "desarrollo"
    ],
    "postura": "La grandeza de un Estado está en su gente e industria.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2915,6 +3237,8 @@
     "soberania"
    ],
    "postura": "El poder viene a los reyes por medio de la comunidad.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2933,6 +3257,8 @@
     "soberania"
    ],
    "postura": "La sociedad se arma de asociaciones que se asocian.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2951,6 +3277,8 @@
     "poder"
    ],
    "postura": "Para mandar sobre la naturaleza primero hay que obedecerla.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -2969,6 +3297,8 @@
     "observador"
    ],
    "postura": "La naturaleza se lee con matemáticas y experimento, no por autoridad.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -2987,6 +3317,8 @@
     "cuidado"
    ],
    "postura": "El poder repartido por adulación acaba en ruina.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -3005,6 +3337,8 @@
     "propiedad"
    ],
    "postura": "Una ciudad puede enseñar con sus propios muros.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -3023,6 +3357,8 @@
     "metodo"
    ],
    "postura": "El movimiento de los planetas guarda proporciones musicales.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -3041,6 +3377,8 @@
     "hacienda"
    ],
    "postura": "La economía también es asunto del Estado, no solo de la casa.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -3059,6 +3397,8 @@
     "soberania"
    ],
    "postura": "Incluso en la guerra hay derecho.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3077,6 +3417,8 @@
     "conflicto"
    ],
    "postura": "Sin un poder común, el miedo hace imposible la vida en sociedad.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3095,6 +3437,8 @@
     "razon"
    ],
    "postura": "La diferencia de saber viene de la educación, no de la naturaleza.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -3113,6 +3457,8 @@
     "escepticismo"
    ],
    "postura": "Conviene dudar de todo una vez y dividir los problemas.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3131,6 +3477,8 @@
     "poderes"
    ],
    "postura": "El pueblo es el anfitrión y el príncipe, el huésped.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3149,6 +3497,8 @@
     "resistencia"
    ],
    "postura": "La verdad se fortalece en el encuentro abierto con el error.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -3167,6 +3517,8 @@
     "poderes"
    ],
    "postura": "Quien tiene la tierra acaba teniendo el poder.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3185,6 +3537,8 @@
     "resistencia"
    ],
    "postura": "Nadie está obligado por un gobierno que no consintió.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3203,6 +3557,8 @@
     "comunidad"
    ],
    "postura": "La tierra es un tesoro común para todos.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3221,6 +3577,8 @@
     "conocimiento"
    ],
    "postura": "La materia toda percibe y se organiza.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3239,6 +3597,8 @@
     "eleccion"
    ],
    "postura": "Hay que apostar: no elegir también es una elección.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3257,6 +3617,8 @@
     "estado"
    ],
    "postura": "El gobierno debe hablar en número, peso y medida.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -3275,6 +3637,8 @@
     "justicia"
    ],
    "postura": "Una apuesta interrumpida puede repartirse según los futuros posibles.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3293,6 +3657,8 @@
     "metodo"
    ],
    "postura": "El azar tiene un valor esperado que puede calcularse.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3311,6 +3677,8 @@
     "entrelazamiento"
    ],
    "postura": "El fin del Estado es la libertad.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3329,6 +3697,8 @@
     "dignidad"
    ],
    "postura": "La vida en sociedad es una ley que nace de nuestra fragilidad.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3347,6 +3717,8 @@
     "resistencia"
    ],
    "postura": "El gobierno es un encargo que el pueblo puede retirar.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -3365,6 +3737,8 @@
     "jerarquia"
    ],
    "postura": "El rey responde solo ante Dios.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3383,6 +3757,8 @@
     "metodo"
    ],
    "postura": "Unas pocas leyes explican la caída y el cielo.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3401,6 +3777,8 @@
     "posibilidad"
    ],
    "postura": "Cada ser refleja el universo desde su punto de vista.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -3419,6 +3797,8 @@
     "resistencia"
    ],
    "postura": "Estudiar no es un permiso que otro conceda.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3437,6 +3817,8 @@
     "opinion"
    ],
    "postura": "Una sociedad de ateos podría ser decente.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -3455,6 +3837,8 @@
     "verdad"
    ],
    "postura": "Con muchas observaciones, la frecuencia se acerca a la probabilidad.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3473,6 +3857,8 @@
     "jerarquia"
    ],
    "postura": "Si nadie nace esclavo, ¿por qué las mujeres sí?",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3491,6 +3877,8 @@
     "virtud"
    ],
    "postura": "Los vicios privados pueden producir beneficios públicos.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3509,6 +3897,8 @@
     "conocimiento"
    ],
    "postura": "Conocemos de verdad aquello que hemos hecho.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3527,6 +3917,8 @@
     "valor"
    ],
    "postura": "El empresario compra a precio cierto y vende a precio incierto.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3545,6 +3937,8 @@
     "territorio"
    ],
    "postura": "Hace falta que el poder frene al poder.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3563,6 +3957,8 @@
     "justicia"
    ],
    "postura": "El fanatismo se cura con discusión y leyes.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -3581,6 +3977,8 @@
     "naturaleza"
    ],
    "postura": "La economía es un circuito que puede dibujarse.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3599,6 +3997,8 @@
     "conocimiento"
    ],
    "postura": "Las colonias unidas pueden lo que separadas no.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -3617,6 +4017,8 @@
     "incertidumbre"
    ],
    "postura": "Cada evidencia nueva obliga a revisar lo que creíamos.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3635,6 +4037,8 @@
     "reciprocidad"
    ],
    "postura": "Las convenciones de justicia surgen poco a poco del interés repetido.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3653,6 +4057,8 @@
     "desigualdad"
    ],
    "postura": "La ley obliga porque el pueblo se la da a sí mismo.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -3671,6 +4077,8 @@
     "trabajo"
    ],
    "postura": "Reunir y abrir el saber cambia la forma de pensar.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3689,6 +4097,8 @@
     "emergencia"
    ],
    "postura": "El intercambio coordina a personas que no se conocen.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3707,6 +4117,8 @@
     "conflicto"
    ],
    "postura": "Hay instituciones que resultan de la acción, no de un plan.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -3725,6 +4137,8 @@
     "hacienda"
    ],
    "postura": "Liberar el trabajo y el comercio desata el progreso.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3743,6 +4157,8 @@
     "federalismo"
    ],
    "postura": "Toda acción política debe poder hacerse pública.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -3761,6 +4177,8 @@
     "comunidad"
    ],
    "postura": "La sociedad es una asociación entre vivos, muertos y quienes nacerán.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3779,6 +4197,8 @@
     "justicia"
    ],
    "postura": "La pena cierta y moderada disuade más que la cruel.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3797,6 +4217,8 @@
     "desigualdad"
    ],
    "postura": "Cada generación tiene derecho a gobernarse.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -3815,6 +4237,8 @@
     "eleccion"
    ],
    "postura": "Muchas personas algo informadas aciertan más que una, pero pueden caer en ciclos.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3833,6 +4257,8 @@
     "interpretacion"
    ],
    "postura": "Cada pueblo piensa desde su lengua.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3851,6 +4277,8 @@
     "ciudadania"
    ],
    "postura": "Los gobiernos obtienen sus poderes del consentimiento.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3869,6 +4297,8 @@
     "reconocimiento"
    ],
    "postura": "Si la mujer puede subir al cadalso, puede subir a la tribuna.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3887,6 +4317,8 @@
     "diseno"
    ],
    "postura": "Una medida se juzga por la felicidad que produce.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3905,6 +4337,8 @@
     "poderes"
    ],
    "postura": "La nación es anterior a la constitución y la crea.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -3923,6 +4357,8 @@
     "naturaleza"
    ],
    "postura": "La probabilidad mide nuestra ignorancia en un mundo determinado.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3941,6 +4377,8 @@
     "federalismo"
    ],
    "postura": "América puede gobernarse como un solo cuerpo independiente.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -3959,6 +4397,8 @@
     "conflicto"
    ],
    "postura": "Las facciones no se suprimen: se hace que se controlen.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3977,6 +4417,8 @@
     "hacienda"
    ],
    "postura": "Una nación joven necesita gobierno enérgico e industria.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -3995,6 +4437,8 @@
     "justicia"
    ],
    "postura": "El juicio propio hace innecesario al gobierno.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4013,6 +4457,8 @@
     "ciudadania"
    ],
    "postura": "Sin educación igual no hay virtud pública.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4031,6 +4477,8 @@
     "trabajo"
    ],
    "postura": "Conviene administrar cosas más que gobernar personas.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4049,6 +4497,8 @@
     "federalismo"
    ],
    "postura": "Una república dividida no resiste: primero, un gobierno común.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4067,6 +4517,8 @@
     "federalismo"
    ],
    "postura": "América pide igualdad de representación, no favores.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4085,6 +4537,8 @@
     "desigualdad"
    ],
    "postura": "La población presiona siempre sobre los recursos.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -4103,6 +4557,8 @@
     "opinion"
    ],
    "postura": "Los modernos quieren vida privada, pero no deben renunciar a vigilar.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -4121,6 +4577,8 @@
     "trabajo"
    ],
    "postura": "La producción abre camino a los productos.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4139,6 +4597,8 @@
     "conocimiento"
    ],
    "postura": "El conocimiento del territorio es base de su prosperidad.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -4157,6 +4617,8 @@
     "territorio"
    ],
    "postura": "La naturaleza es un todo donde cada fuerza actúa sobre las demás.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -4175,6 +4637,8 @@
     "conocimiento"
    ],
    "postura": "América no debe imitar servilmente: o inventa o se equivoca.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -4193,6 +4657,8 @@
     "cambio"
    ],
    "postura": "La libertad se realiza en instituciones que nos reconocen.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -4211,6 +4677,8 @@
     "comunidad"
    ],
    "postura": "El entorno forma el carácter; cambiarlo es posible.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4229,6 +4697,8 @@
     "hacienda"
    ],
    "postura": "El problema central es cómo se reparte el producto entre clases.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4247,6 +4717,8 @@
     "trabajo"
    ],
    "postura": "El trabajo puede organizarse según las pasiones.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -4265,6 +4737,8 @@
     "cambio"
    ],
    "postura": "La tradición releída puede corregir la crueldad hecha costumbre.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4283,6 +4757,8 @@
     "incertidumbre"
    ],
    "postura": "Los errores siguen una ley y con ella se corrigen.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4301,6 +4777,8 @@
     "estado"
    ],
    "postura": "La guerra continúa la política en medio de la niebla.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4319,6 +4797,8 @@
     "instituciones"
    ],
    "postura": "Las repúblicas nuevas necesitan una gramática y un código propios.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4337,6 +4817,8 @@
     "territorio"
    ],
    "postura": "Las leyes deben ajustarse a cada pueblo y no copiarse.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -4355,6 +4837,8 @@
     "mercado"
    ],
    "postura": "Quien subió por la escalera suele patearla.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4373,6 +4857,8 @@
     "poderes"
    ],
    "postura": "Las armas dan independencia; solo las leyes dan libertad.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4391,6 +4877,8 @@
     "diseno"
    ],
    "postura": "El trabajo mental también se puede dividir y mecanizar.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -4409,6 +4897,8 @@
     "metodo"
    ],
    "postura": "La sociedad muestra regularidades aunque cada persona sea imprevisible.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4427,6 +4917,8 @@
     "metodo"
    ],
    "postura": "Saber para prever, prever para actuar.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4445,6 +4937,8 @@
     "ley"
    ],
    "postura": "Una buena decisión mira también los efectos que no se ven.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4463,6 +4957,8 @@
     "reconocimiento"
    ],
    "postura": "La emancipación obrera no existe sin la de las mujeres.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -4481,6 +4977,8 @@
     "instituciones"
    ],
    "postura": "El arte de asociarse protege la libertad en las democracias.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4499,6 +4997,8 @@
     "dignidad"
    ],
    "postura": "Silenciar una opinión roba a todos, sea cierta o falsa.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4517,6 +5017,8 @@
     "ciudadania"
    ],
    "postura": "Nadie debe decidir por otra parte de la humanidad cuál es su esfera.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -4535,6 +5037,8 @@
     "lenguaje"
    ],
    "postura": "La lógica puede tratar relaciones, no solo cosas.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4553,6 +5057,8 @@
     "reciprocidad"
    ],
    "postura": "El orden puede venir de pactos mutuos sin un amo.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4571,6 +5077,8 @@
     "naturaleza"
    ],
    "postura": "El diseño aparente surge de variación y selección.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4589,6 +5097,8 @@
     "territorio"
    ],
    "postura": "Gobernar es poblar un territorio con instituciones.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -4607,6 +5117,8 @@
     "desarrollo"
    ],
    "postura": "La oposición entre ciudad y campo marcó su idea de nación.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -4625,6 +5137,8 @@
     "estado"
    ],
    "postura": "Ningún gobierno de sabios evita la dominación.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -4643,6 +5157,8 @@
     "probabilidad"
    ],
    "postura": "El razonamiento puede calcularse con unos y ceros.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4661,6 +5177,8 @@
     "diseno"
    ],
    "postura": "Una máquina podría operar con símbolos, no solo con números.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4679,6 +5197,8 @@
     "valor"
    ],
    "postura": "El capital es una relación social, no una cosa.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4697,6 +5217,8 @@
     "desigualdad"
    ],
    "postura": "El Estado aparece cuando la sociedad se parte en clases.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -4715,6 +5237,8 @@
     "instituciones"
    ],
    "postura": "El parentesco fue una forma de gobierno anterior al Estado.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -4733,6 +5257,8 @@
     "ciudadania"
    ],
    "postura": "El poder no concede nada sin una demanda.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4751,6 +5277,8 @@
     "legitimidad"
    ],
    "postura": "Ante una ley injusta, el lugar de la persona justa puede ser la cárcel.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4769,6 +5297,8 @@
     "resistencia"
    ],
    "postura": "La igualdad que olvida a unas no es igualdad.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4787,6 +5317,8 @@
     "cambio"
    ],
    "postura": "La sociedad crece como un organismo que se diferencia.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4805,6 +5337,8 @@
     "legitimidad"
    ],
    "postura": "Un régimen tiene una parte que inspira y otra que funciona.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -4823,6 +5357,8 @@
     "comunidad"
    ],
    "postura": "El mestizaje es la condición democrática de Colombia.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -4841,6 +5377,8 @@
     "informacion"
    ],
    "postura": "Las fuerzas viven en campos, no solo en cuerpos.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -4859,6 +5397,8 @@
     "desarrollo"
    ],
    "postura": "Un país independiente necesita personas independientes.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -4877,6 +5417,8 @@
     "red"
    ],
    "postura": "Todos los mercados dependen unos de otros a la vez.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4895,6 +5437,8 @@
     "eleccion"
    ],
    "postura": "Usar un recurso con más eficiencia puede aumentar su consumo.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -4913,6 +5457,8 @@
     "probabilidad"
    ],
    "postura": "El sentido de una idea está en sus consecuencias prácticas.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Decisión y azar",
    "cotejado": false
   },
   {
@@ -4931,6 +5477,8 @@
     "mercado"
    ],
    "postura": "El dinero surgió sin que nadie lo decretara.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4949,6 +5497,8 @@
     "desigualdad"
    ],
    "postura": "El valor de la tierra lo crea la comunidad y debe volver a ella.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4967,6 +5517,8 @@
     "reciprocidad"
    ],
    "postura": "La cooperación también es un factor de evolución.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -4985,6 +5537,8 @@
     "territorio"
    ],
    "postura": "Los oficios agrupados crean ventajas que flotan en el aire.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5003,6 +5557,8 @@
     "complementariedad"
    ],
    "postura": "La verdad de una idea es un proceso: le ocurre.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5021,6 +5577,8 @@
     "valor"
    ],
    "postura": "Los valores tienen una historia de fuerzas.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -5039,6 +5597,8 @@
     "probabilidad"
    ],
    "postura": "Los acuerdos posibles forman una zona, no un punto.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5057,6 +5617,8 @@
     "lenguaje"
    ],
    "postura": "Hay infinitos mayores que otros.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5075,6 +5637,8 @@
     "verdad"
    ],
    "postura": "El pensamiento necesita una escritura más exacta que el habla.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5093,6 +5657,8 @@
     "jerarquia"
    ],
    "postura": "Las élites circulan, y no todo óptimo es justo.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5111,6 +5677,8 @@
     "instituciones"
    ],
    "postura": "Sostuvo que la república debía elegir entre regeneración o catástrofe.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -5129,6 +5697,8 @@
     "dignidad"
    ],
    "postura": "Un pueblo despierta cuando se ve retratado.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5147,6 +5717,8 @@
     "territorio"
    ],
    "postura": "El Estado es territorio, pueblo y poder, y se limita por su propio derecho.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5165,6 +5737,8 @@
     "poder"
    ],
    "postura": "La multitud piensa distinto de quienes la forman.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -5183,6 +5757,8 @@
     "reconocimiento"
    ],
    "postura": "El buen gobernante es quien conoce los elementos de su país.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5201,6 +5777,8 @@
     "incertidumbre"
    ],
    "postura": "Diferencias mínimas al inicio pueden dar resultados enormes.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -5219,6 +5797,8 @@
     "cambio"
    ],
    "postura": "Lo que nos une por arraigo no es lo mismo que lo que nos une por contrato.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5237,6 +5817,8 @@
     "expertos"
    ],
    "postura": "La administración debe estudiarse aparte de la contienda política.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -5255,6 +5837,8 @@
     "expertos"
    ],
    "postura": "Habría una única mejor manera de hacer cada tarea.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -5273,6 +5857,8 @@
     "interpretacion"
    ],
    "postura": "La vida en común se paga con renuncias que dejan malestar.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -5291,6 +5877,8 @@
     "interpretacion"
    ],
    "postura": "El sentido de un signo depende de sus diferencias con los demás.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5309,6 +5897,8 @@
     "jerarquia"
    ],
    "postura": "El consumo sirve para mostrar rango.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5327,6 +5917,8 @@
     "ritual"
    ],
    "postura": "La diferencia entre personas también puede unirlas.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5345,6 +5937,8 @@
     "ciudad"
    ],
    "postura": "La sociedad no es una cosa: es interacción.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -5363,6 +5957,8 @@
     "instituciones"
    ],
    "postura": "Un mínimo nacional protege a todos del deterioro.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5381,6 +5977,8 @@
     "probabilidad"
    ],
    "postura": "La energía se intercambia en porciones discretas.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5399,6 +5997,8 @@
     "legitimidad"
    ],
    "postura": "Una minoría organizada gobierna siempre a una mayoría dispersa.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5417,6 +6017,8 @@
     "metodo"
    ],
    "postura": "Cada cultura se entiende por su propia historia.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5435,6 +6037,8 @@
     "conocimiento"
    ],
    "postura": "Quien usa el zapato sabe dónde aprieta.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5453,6 +6057,8 @@
     "conocimiento"
    ],
    "postura": "El tiempo vivido crea lo que ningún cálculo anticipa.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -5471,6 +6077,8 @@
     "interpretacion"
    ],
    "postura": "La ciencia olvida el mundo vivido del que nació.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -5489,6 +6097,8 @@
     "ciudad"
    ],
    "postura": "La democracia se aprende conviviendo con quien es distinto.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5507,6 +6117,8 @@
     "estado"
    ],
    "postura": "La nación como máquina sacrifica lo humano.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -5525,6 +6137,8 @@
     "naturaleza"
    ],
    "postura": "La realidad está hecha de sucesos, no de cosas.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5543,6 +6157,8 @@
     "razon"
    ],
    "postura": "Las matemáticas pueden fundarse en axiomas consistentes.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5561,6 +6177,8 @@
     "conflicto"
    ],
    "postura": "El poder con otros rinde más que el poder sobre otros.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -5579,6 +6197,8 @@
     "estado"
    ],
    "postura": "El Estado reclama con éxito el monopolio de la violencia legítima.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5597,6 +6217,8 @@
     "cambio"
    ],
    "postura": "Sin ciudadanos nuevos no hay Estado nuevo.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -5615,6 +6237,8 @@
     "desarrollo"
    ],
    "postura": "Nación, democracia y sustento van juntos.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -5633,6 +6257,8 @@
     "observador"
    ],
    "postura": "Mirarse con los ojos de quien desprecia parte la conciencia en dos.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5651,6 +6277,8 @@
     "comunidad"
    ],
    "postura": "Los medios son la semilla del fin.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5669,6 +6297,8 @@
     "hegemonia"
    ],
    "postura": "El Estado burgués no se hereda: se rompe.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5687,6 +6317,8 @@
     "opinion"
    ],
    "postura": "La libertad es siempre la de quien piensa distinto.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5705,6 +6337,8 @@
     "lenguaje"
    ],
    "postura": "El poder es a lo social lo que la energía a la física.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5723,6 +6357,8 @@
     "valor"
    ],
    "postura": "Todo regalo obliga a dar, recibir y devolver.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -5741,6 +6377,8 @@
     "federalismo"
    ],
    "postura": "La unidad humana será libre y diversa o no será.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5759,6 +6397,8 @@
     "poder"
    ],
    "postura": "Quien dice organización dice oligarquía.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5777,6 +6417,8 @@
     "ley"
    ],
    "postura": "El principio de movimiento del islam es la reinterpretación.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -5795,6 +6437,8 @@
     "naturaleza"
    ],
    "postura": "Quien causa un daño a otros debe ver ese costo en el precio.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5813,6 +6457,8 @@
     "comunidad"
    ],
    "postura": "La persona se hace en el encuentro.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5831,6 +6477,8 @@
     "causalidad"
    ],
    "postura": "No hay reloj universal: medir depende del marco.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5849,6 +6497,8 @@
     "razon"
    ],
    "postura": "Detrás de cada simetría hay algo que se conserva.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5867,6 +6517,8 @@
     "constitucion"
    ],
    "postura": "Cada norma vale por otra superior que la autoriza.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5885,6 +6537,8 @@
     "cooperacion"
    ],
    "postura": "Reparamos el barco del saber en alta mar, sin dique seco.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -5903,6 +6557,8 @@
     "comunidad"
    ],
    "postura": "Entre el 800 y el 200 a. C. varias civilizaciones despertaron a la vez.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5921,6 +6577,8 @@
     "expertos"
    ],
    "postura": "El especialista puede ser un ignorante instruido.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5939,6 +6597,8 @@
     "trabajo"
    ],
    "postura": "Sobre el futuro lejano simplemente no sabemos, y aun así hay que decidir.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5957,6 +6617,8 @@
     "ciclo"
    ],
    "postura": "El capitalismo avanza destruyendo lo que creó.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5975,6 +6637,8 @@
     "lenguaje"
    ],
    "postura": "Descripciones incompatibles pueden ser ambas necesarias.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -5993,6 +6657,8 @@
     "mercado"
    ],
    "postura": "El riesgo se calcula; la incertidumbre no.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6011,6 +6677,8 @@
     "reciprocidad"
    ],
    "postura": "La economía estaba dentro de la sociedad hasta que se quiso al revés.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6029,6 +6697,8 @@
     "observador"
    ],
    "postura": "Dos sistemas que interactuaron ya no pueden describirse por separado.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6047,6 +6717,8 @@
     "incertidumbre"
    ],
    "postura": "La teoría no da el resultado, sino su probabilidad.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6065,6 +6737,8 @@
     "comunidad"
    ],
    "postura": "Cada cultura elige un arco de posibilidades humanas.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6083,6 +6757,8 @@
     "poder"
    ],
    "postura": "Afirmó que manda quien decide sobre la excepción; puso su teoría al servicio del nazismo.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6101,6 +6777,8 @@
     "informacion"
    ],
    "postura": "Actuamos sobre imágenes del mundo, no sobre el mundo.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6119,6 +6797,8 @@
     "comunidad"
    ],
    "postura": "Seguir una regla es una práctica, no una fórmula.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6137,6 +6817,8 @@
     "verdad"
    ],
    "postura": "La técnica moderna hace ver todo como reserva disponible.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6155,6 +6837,8 @@
     "metodo"
    ],
    "postura": "Conocer el pasado es volver a pensar sus pensamientos.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6173,6 +6857,8 @@
     "desigualdad"
    ],
    "postura": "Sin democracia social, la política descansa sobre un volcán.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -6191,6 +6877,8 @@
     "conflicto"
    ],
    "postura": "Se domina con consentimiento, no solo con fuerza.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -6209,6 +6897,8 @@
     "cambio"
    ],
    "postura": "Hipótesis audaces, comprobación minuciosa.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6227,6 +6917,8 @@
     "posibilidad"
    ],
    "postura": "La historia debe leerse a contrapelo, del lado de los vencidos.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -6245,6 +6937,8 @@
     "poder"
    ],
    "postura": "Sostuvo que en cada situación hay una contradicción principal que ordena las demás.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6263,6 +6957,8 @@
     "comunidad"
    ],
    "postura": "El problema del indio es el problema de la tierra.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -6281,6 +6977,8 @@
     "diseno"
    ],
    "postura": "Gobernar es corregir el rumbo con retroalimentación.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6299,6 +6997,8 @@
     "posibilidad"
    ],
    "postura": "Todo pensamiento se sitúa en una posición social.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -6317,6 +7017,8 @@
     "opinion"
    ],
    "postura": "La verdad nace entre voces, no dentro de una sola.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6335,6 +7037,8 @@
     "conocimiento"
    ],
    "postura": "Pensamos con herramientas que primero fueron compartidas.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -6353,6 +7057,8 @@
     "cambio"
    ],
    "postura": "El Estado y el autocontrol crecieron juntos.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6371,6 +7077,8 @@
     "ciclo"
    ],
    "postura": "La pobreza se alimenta a sí misma si nadie interviene.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6389,6 +7097,8 @@
     "lenguaje"
    ],
    "postura": "El mito político se fabrica con técnica.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -6407,6 +7117,8 @@
     "mercado"
    ],
    "postura": "El saber necesario está disperso y ningún centro lo reúne.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6425,6 +7137,8 @@
     "virtud"
    ],
    "postura": "Olvidar a los antiguos deja sin medida a los modernos.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -6443,6 +7157,8 @@
     "valor"
    ],
    "postura": "Sin precios no hay cálculo económico racional.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6461,6 +7177,8 @@
     "naturaleza"
    ],
    "postura": "La física y la psique podrían ser aspectos de lo mismo.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -6479,6 +7197,8 @@
     "armonia"
    ],
    "postura": "Los pueblos sueñan con imágenes compartidas.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -6497,6 +7217,8 @@
     "verdad"
    ],
    "postura": "Comprender es dejar que dos horizontes se encuentren.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6515,6 +7237,8 @@
     "posibilidad"
    ],
    "postura": "No vemos la naturaleza en sí, sino expuesta a nuestra pregunta.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6533,6 +7257,8 @@
     "reconocimiento"
    ],
    "postura": "El deseo pasa siempre por el lenguaje de otro.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6551,6 +7277,8 @@
     "posibilidad"
    ],
    "postura": "Los estados pueden sumarse y formar otro estado.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6569,6 +7297,8 @@
     "instituciones"
    ],
    "postura": "Lo importante es poder cambiar de gobierno sin sangre y corregir el error.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -6587,6 +7317,8 @@
     "mercado"
    ],
    "postura": "Bajo los sucesos corre una historia lenta.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6605,6 +7337,8 @@
     "emergencia"
    ],
    "postura": "Sabemos más de lo que podemos decir.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -6623,6 +7357,8 @@
     "complementariedad"
    ],
    "postura": "La experiencia es anterior a la división entre sujeto y objeto.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6641,6 +7377,8 @@
     "estado"
    ],
    "postura": "El interés definido como poder guía a los Estados.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6659,6 +7397,8 @@
     "probabilidad"
    ],
    "postura": "Los conflictos de intereses tienen estructura matemática.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6677,6 +7417,8 @@
     "eleccion"
    ],
    "postura": "Todo dato económico trae error y conviene decirlo.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6695,6 +7437,8 @@
     "verdad"
    ],
    "postura": "La creencia se mide por la apuesta que aceptarías.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6713,6 +7457,8 @@
     "ciclo"
    ],
    "postura": "El pleno empleo se frena por razones políticas, no técnicas.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6731,6 +7477,8 @@
     "estado"
    ],
    "postura": "La historia es una lucha por ser reconocido.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6749,6 +7497,8 @@
     "metodo"
    ],
    "postura": "Se conoce contra un conocimiento anterior.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -6767,6 +7517,8 @@
     "observador"
    ],
    "postura": "Los hechos se forman dentro de un estilo de pensamiento.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6785,6 +7537,8 @@
     "naturaleza"
    ],
    "postura": "La mente no está en la cabeza, sino en el circuito.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -6803,6 +7557,8 @@
     "cambio"
    ],
    "postura": "Una teoría que ignora a quién sirve ya sirve a alguien.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6821,6 +7577,8 @@
     "resistencia"
    ],
    "postura": "Lo que no encaja en el concepto merece ser escuchado.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6839,6 +7597,8 @@
     "opinion"
    ],
    "postura": "La comodidad puede ser una forma de control.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -6857,6 +7617,8 @@
     "reconocimiento"
    ],
    "postura": "Estamos condenados a elegir.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6875,6 +7637,8 @@
     "poder"
    ],
    "postura": "Se decide entre lo preferible y lo detestable, no entre bien y mal.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6893,6 +7657,8 @@
     "posibilidad"
    ],
    "postura": "El poder surge cuando la gente actúa junta y se deshace cuando se dispersa.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -6911,6 +7677,8 @@
     "incertidumbre"
    ],
    "postura": "Todo sistema suficientemente rico tiene verdades que no puede probar.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6929,6 +7697,8 @@
     "comunidad"
    ],
    "postura": "Lo universal es un encuentro del dar y el recibir.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6947,6 +7717,8 @@
     "reconocimiento"
    ],
    "postura": "El rostro del otro obliga antes de cualquier contrato.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -6965,6 +7737,8 @@
     "posibilidad"
    ],
    "postura": "No se nace mujer: se llega a serlo.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -6983,6 +7757,8 @@
     "reciprocidad"
    ],
    "postura": "Mitos y parentescos tienen gramática.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7001,6 +7777,8 @@
     "entrelazamiento"
    ],
    "postura": "Conocemos con el cuerpo, desde un lugar.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7019,6 +7797,8 @@
     "estado"
    ],
    "postura": "Puede haber opulencia privada y miseria pública a la vez.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7037,6 +7817,8 @@
     "comunidad"
    ],
    "postura": "El arraigo es una necesidad del alma.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -7055,6 +7837,8 @@
     "conflicto"
    ],
    "postura": "Los fines valiosos chocan y no hay fórmula que los reconcilie.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7073,6 +7857,8 @@
     "ley"
    ],
    "postura": "La democracia es un conjunto de reglas para decidir juntos.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7091,6 +7877,8 @@
     "instituciones"
    ],
    "postura": "La institución existe para resultados que están fuera de ella.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7109,6 +7897,8 @@
     "informacion"
    ],
    "postura": "Una definición falsa puede volverse verdadera por sus consecuencias.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7127,6 +7917,8 @@
     "propiedad"
    ],
    "postura": "Lo que cuesta ponerse de acuerdo explica por qué hay empresas y normas.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7145,6 +7937,8 @@
     "instituciones"
    ],
    "postura": "Decir es también hacer.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7163,6 +7957,8 @@
     "metodo"
    ],
    "postura": "Hay preguntas bien planteadas que ningún procedimiento decide.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7181,6 +7977,8 @@
     "justicia"
    ],
    "postura": "Rebelarse también es fijar un límite.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7199,6 +7997,8 @@
     "poder"
    ],
    "postura": "La colonización también embrutece al colonizador.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7217,6 +8017,8 @@
     "interpretacion"
    ],
    "postura": "El Estado mexicano fue patrimonial antes que moderno.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -7235,6 +8037,8 @@
     "mercado"
    ],
    "postura": "El comercio entre centro y periferia no reparte por igual.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7253,6 +8057,8 @@
     "interpretacion"
    ],
    "postura": "Leyó a Brasil desde la mezcla y la casa patriarcal.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7271,6 +8077,8 @@
     "ciudadania"
    ],
    "postura": "En Haití los esclavizados tomaron en serio la libertad universal.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -7289,6 +8097,8 @@
     "resistencia"
    ],
    "postura": "Quien está inconforme puede irse o hablar; la lealtad hace que hable.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -7307,6 +8117,8 @@
     "informacion"
    ],
    "postura": "No optimizamos: buscamos algo suficientemente bueno.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7325,6 +8137,8 @@
     "incertidumbre"
    ],
    "postura": "La información mide la sorpresa que se resuelve.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7343,6 +8157,8 @@
     "interpretacion"
    ],
    "postura": "Los problemas privados suelen ser asuntos públicos.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -7361,6 +8177,8 @@
     "dignidad"
    ],
    "postura": "La vida social se actúa ante otros.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -7379,6 +8197,8 @@
     "complejidad"
    ],
    "postura": "La calle viva se ordena con miles de ojos, no con un plan.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -7397,6 +8217,8 @@
     "red"
    ],
    "postura": "Sistemas muy distintos comparten principios de organización.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7415,6 +8237,8 @@
     "diseno"
    ],
    "postura": "Solo la variedad puede absorber la variedad.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7433,6 +8257,8 @@
     "red"
    ],
    "postura": "El propósito de un sistema es lo que hace.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7451,6 +8277,8 @@
     "posibilidad"
    ],
    "postura": "Actúa siempre de modo que aumenten las opciones.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7469,6 +8297,8 @@
     "revolucion"
    ],
    "postura": "Cada generación descubre su misión y la cumple o la traiciona.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7487,6 +8317,8 @@
     "probabilidad"
    ],
    "postura": "Ninguna teoría local de variables ocultas reproduce las predicciones cuánticas.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7505,6 +8337,8 @@
     "deliberacion"
    ],
    "postura": "Lo separado es la superficie de un orden que se pliega.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7523,6 +8357,8 @@
     "escepticismo"
    ],
    "postura": "Se puede vivir con la duda y no saber.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7541,6 +8377,8 @@
     "entrelazamiento"
    ],
    "postura": "El resultado solo existe relativo al estado del observador.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7559,6 +8397,8 @@
     "posibilidad"
    ],
    "postura": "Lo físico nace de preguntas que se responden sí o no.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7577,6 +8417,8 @@
     "naturaleza"
    ],
    "postura": "Dos observadores pueden describir distinto el mismo hecho.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7595,6 +8437,8 @@
     "cambio"
    ],
    "postura": "Lejos del equilibrio, la fluctuación crea orden.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7613,6 +8457,8 @@
     "causalidad"
    ],
    "postura": "Un sistema puede ser determinista e impredecible.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -7631,6 +8477,8 @@
     "probabilidad"
    ],
    "postura": "Lo irregular tiene forma y los extremos importan.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7649,6 +8497,8 @@
     "valor"
    ],
    "postura": "Ningún sistema de votación por orden cumple a la vez condiciones razonables.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7667,6 +8517,8 @@
     "cooperacion"
    ],
    "postura": "Hay bienes que todos disfrutan y nadie quiere pagar.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Decisión y azar",
    "cotejado": false
   },
   {
@@ -7685,6 +8537,8 @@
     "estado"
    ],
    "postura": "El mercado permite unanimidad sin uniformidad.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7703,6 +8557,8 @@
     "cooperacion"
    ],
    "postura": "Hay equilibrio cuando nadie gana cambiando solo.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7721,6 +8577,8 @@
     "ciudad"
    ],
    "postura": "Preferencias leves pueden producir una segregación que nadie quiso.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Decisión y azar",
    "cotejado": false
   },
   {
@@ -7739,6 +8597,8 @@
     "hacienda"
    ],
    "postura": "Importa más elegir bien las reglas que la jugada.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7757,6 +8617,8 @@
     "informacion"
    ],
    "postura": "Informarse para votar cuesta, y por eso muchos no lo hacen.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7775,6 +8637,8 @@
     "poder"
    ],
    "postura": "Los grupos grandes no actúan por su interés sin incentivos.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -7793,6 +8657,8 @@
     "conflicto"
    ],
    "postura": "Sostuvo que un recurso abierto a todos termina destruido.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -7811,6 +8677,8 @@
     "comunidad"
    ],
    "postura": "Las comunidades pueden cuidar un bien común con reglas propias.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -7829,6 +8697,8 @@
     "red"
    ],
    "postura": "Muchos centros de decisión pueden gobernar mejor que uno.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -7847,6 +8717,8 @@
     "desarrollo"
    ],
    "postura": "Las instituciones son las reglas del juego.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -7865,6 +8737,8 @@
     "mercado"
    ],
    "postura": "Mercado y jerarquía son formas alternativas de gobernar tratos.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7883,6 +8757,8 @@
     "deliberacion"
    ],
    "postura": "La democracia real es competencia y participación en grados.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -7901,6 +8777,8 @@
     "burocracia"
    ],
    "postura": "Las políticas avanzan por ajustes, no por grandes diseños.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7919,6 +8797,8 @@
     "legitimidad"
    ],
    "postura": "La política asigna valores con autoridad para una sociedad.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7937,6 +8817,8 @@
     "red"
    ],
    "postura": "Gobernar es un asunto de comunicación más que de fuerza.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7955,6 +8837,8 @@
     "poder"
    ],
    "postura": "Las ciencias deben ponerse al servicio de la decisión democrática.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7973,6 +8857,8 @@
     "incertidumbre"
    ],
    "postura": "Muchas decisiones razonables juntas pueden frenar una política.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -7991,6 +8877,8 @@
     "legitimidad"
    ],
    "postura": "La democracia necesita hábitos, no solo reglas.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8009,6 +8897,8 @@
     "territorio"
    ],
    "postura": "El trato entre campo y ciudad marcó los regímenes modernos.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8027,6 +8917,8 @@
     "mercado"
    ],
    "postura": "Propuso que todos los países recorren etapas parecidas.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8045,6 +8937,8 @@
     "desigualdad"
    ],
    "postura": "El crecimiento parte de una economía dual.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8063,6 +8957,8 @@
     "instituciones"
    ],
    "postura": "Reglas justas son las que elegiríamos sin saber qué lugar nos toca.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -8081,6 +8977,8 @@
     "justicia"
    ],
    "postura": "Una distribución es justa si sus pasos lo fueron.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -8099,6 +8997,8 @@
     "instituciones"
    ],
    "postura": "Hay reglas para actuar y reglas para reconocer las reglas.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8117,6 +9017,8 @@
     "diseno"
    ],
    "postura": "Un sistema de reglas secretas o imposibles no es derecho.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8135,6 +9037,8 @@
     "dignidad"
    ],
    "postura": "Los derechos son triunfos frente a la mayoría.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8153,6 +9057,8 @@
     "comunidad"
    ],
    "postura": "La ciencia cambia por revoluciones, no solo por acumulación.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8171,6 +9077,8 @@
     "expertos"
    ],
    "postura": "Ningún método único agota la ciencia.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8189,6 +9097,8 @@
     "conocimiento"
    ],
    "postura": "Se juzgan programas completos, no hipótesis sueltas.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -8207,6 +9117,8 @@
     "conocimiento"
    ],
    "postura": "Hay que distinguir sin separar y unir sin confundir.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8225,6 +9137,8 @@
     "estado"
    ],
    "postura": "Gobernar es conducir conductas; poder y saber se producen juntos.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8243,6 +9157,8 @@
     "posibilidad"
    ],
    "postura": "Un rizoma conecta cualquier punto con otro sin centro.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -8261,6 +9177,8 @@
     "posibilidad"
    ],
    "postura": "Ambiente, sociedad y mente se cuidan juntos.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8279,6 +9197,8 @@
     "legitimidad"
    ],
    "postura": "Los grandes relatos ya no legitiman por sí solos.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8297,6 +9217,8 @@
     "justicia"
    ],
    "postura": "Ningún texto se cierra sobre sí mismo.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8315,6 +9237,8 @@
     "deliberacion"
    ],
    "postura": "Una sociedad autónoma sabe que se da sus propias leyes.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -8333,6 +9257,8 @@
     "legitimidad"
    ],
    "postura": "En democracia el lugar del poder está vacío.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8351,6 +9277,8 @@
     "legitimidad"
    ],
    "postura": "Solo valen las normas que los afectados aceptarían en un diálogo sin coacción.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -8369,6 +9297,8 @@
     "informacion"
    ],
    "postura": "La sociedad se compone de comunicaciones, no de personas.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8387,6 +9317,8 @@
     "cuidado"
    ],
    "postura": "Todo lo dicho es dicho por un observador.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8405,6 +9337,8 @@
     "conocimiento"
    ],
    "postura": "El mundo se conoce haciéndolo aparecer con el cuerpo.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8423,6 +9357,8 @@
     "reconocimiento"
    ],
    "postura": "El gusto también reparte lugares sociales.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -8441,6 +9377,8 @@
     "lenguaje"
    ],
    "postura": "Quien camina reescribe el mapa del que planea.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -8459,6 +9397,8 @@
     "resistencia"
    ],
    "postura": "El espacio es un producto social.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -8477,6 +9417,8 @@
     "incertidumbre"
    ],
    "postura": "Tiene poder quien controla una zona de incertidumbre.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8495,6 +9437,8 @@
     "incertidumbre"
    ],
    "postura": "Actúa de modo que la vida futura siga siendo posible.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -8513,6 +9457,8 @@
     "poder"
    ],
    "postura": "La técnica se vuelve un medio que impone sus fines.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -8531,6 +9477,8 @@
     "expertos"
    ],
    "postura": "Pasado cierto umbral, las instituciones producen lo contrario de su fin.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -8549,6 +9497,8 @@
     "dignidad"
    ],
    "postura": "Nadie educa a nadie: nos educamos entre todos.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8567,6 +9517,8 @@
     "comunidad"
    ],
    "postura": "Investigar con la gente produce saber sentipensante.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8585,6 +9537,8 @@
     "conflicto"
    ],
    "postura": "El amor eficaz pide cambiar las estructuras.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8603,6 +9557,8 @@
     "interpretacion"
    ],
    "postura": "Desconfió de la modernidad y de sus promesas democráticas.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8621,6 +9577,8 @@
     "revolucion"
    ],
    "postura": "La pobreza no es destino, sino injusticia.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8639,6 +9597,8 @@
     "reconocimiento"
    ],
    "postura": "La política se juzga desde sus víctimas.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8657,6 +9617,8 @@
     "trabajo"
    ],
    "postura": "La colonia terminó, pero su clasificación del mundo sigue.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -8675,6 +9637,8 @@
     "estado"
    ],
    "postura": "El subdesarrollo es una forma, no una etapa.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8693,6 +9657,8 @@
     "conflicto"
    ],
    "postura": "La dependencia también se teje con alianzas internas.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8711,6 +9677,8 @@
     "territorio"
    ],
    "postura": "Sin reforma agraria la democracia colombiana queda incompleta.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -8729,6 +9697,8 @@
     "opinion"
    ],
    "postura": "Distinguió el país político del país nacional.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -8747,6 +9717,8 @@
     "opinion"
    ],
    "postura": "Las ideas de una república también tienen historia.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -8765,6 +9737,8 @@
     "comunidad"
    ],
    "postura": "Vivos y ancestros comparten una misma lucha por la libertad.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8783,6 +9757,8 @@
     "federalismo"
    ],
    "postura": "Una independencia sin economía propia es aparente.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8801,6 +9777,8 @@
     "desarrollo"
    ],
    "postura": "El desarrollo es de personas, no de cosas.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8819,6 +9797,8 @@
     "naturaleza"
    ],
    "postura": "La cultura es la semilla de la liberación.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8837,6 +9817,8 @@
     "conocimiento"
    ],
    "postura": "África debe leer su historia desde sí misma.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8855,6 +9837,8 @@
     "resistencia"
    ],
    "postura": "Plantar árboles puede ser construir democracia.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -8873,6 +9857,8 @@
     "conflicto"
    ],
    "postura": "También el opresor debe ser liberado.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8891,6 +9877,8 @@
     "reconocimiento"
    ],
    "postura": "Una persona es persona a través de otras.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8909,6 +9897,8 @@
     "interpretacion"
    ],
    "postura": "La democracia por consenso tiene raíces africanas.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -8927,6 +9917,8 @@
     "entrelazamiento"
    ],
    "postura": "Soy porque somos.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -8945,6 +9937,8 @@
     "entrelazamiento"
    ],
    "postura": "La injusticia en un lugar amenaza la justicia en todos.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8963,6 +9957,8 @@
     "expertos"
    ],
    "postura": "En la naturaleza nada existe solo.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -8981,6 +9977,8 @@
     "cuidado"
    ],
    "postura": "La tierra es una comunidad a la que pertenecemos.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -8999,6 +9997,8 @@
     "cambio"
    ],
    "postura": "La economía no puede escapar a la termodinámica.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9017,6 +10017,8 @@
     "diseno"
    ],
    "postura": "La escala adecuada devuelve dignidad al trabajo.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9035,6 +10037,8 @@
     "naturaleza"
    ],
    "postura": "El punto de mayor palanca es cambiar el paradigma.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9053,6 +10057,8 @@
     "emergencia"
    ],
    "postura": "La vida regula el planeta que la sostiene.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9071,6 +10077,8 @@
     "naturaleza"
    ],
    "postura": "La vida avanzó más por alianza que por combate.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9089,6 +10097,8 @@
     "emergencia"
    ],
    "postura": "La reciprocidad puede surgir entre egoístas que se reencuentran.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -9107,6 +10117,8 @@
     "cambio"
    ],
    "postura": "Muchos agentes que se adaptan crean orden sin director.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9125,6 +10137,8 @@
     "conflicto"
    ],
    "postura": "Si la participación crece más que las instituciones, llega la inestabilidad.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9143,6 +10157,8 @@
     "estado"
    ],
    "postura": "La estructura sin autoridad central condiciona a los Estados.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9161,6 +10177,8 @@
     "ley"
    ],
    "postura": "Sin gobierno mundial aún hay sociedad entre Estados.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9179,6 +10197,8 @@
     "ciudad"
    ],
    "postura": "Dominar la naturaleza viene de dominarnos entre nosotros.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9197,6 +10217,8 @@
     "mercado"
    ],
    "postura": "La calma prolongada siembra la crisis.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9215,6 +10237,8 @@
     "incertidumbre"
    ],
    "postura": "Decidir con coherencia equivale a usar probabilidades propias.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9233,6 +10257,8 @@
     "incertidumbre"
    ],
    "postura": "La probabilidad no existe fuera de quien apuesta.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9251,6 +10277,8 @@
     "eleccion"
    ],
    "postura": "Elegimos entre futuros imaginados.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9269,6 +10297,8 @@
     "observador"
    ],
    "postura": "El modo de presentar una opción cambia la elección.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9287,6 +10317,8 @@
     "lenguaje"
    ],
    "postura": "La cultura es una trama de sentidos que hay que leer.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -9305,6 +10337,8 @@
     "comunidad"
    ],
    "postura": "Las instituciones deciden qué recordamos y qué riesgo tememos.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9323,6 +10357,8 @@
     "comunidad"
    ],
    "postura": "Hubo sociedades que se organizaron para impedir el Estado.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -9341,6 +10377,8 @@
     "ciudadania"
    ],
    "postura": "Con la democracia hay que resolver también el sustento.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -9359,6 +10397,8 @@
     "cuidado"
    ],
    "postura": "Las cosas no preceden a sus relaciones: surgen con ellas.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9377,6 +10417,8 @@
     "estado"
    ],
    "postura": "Propone que las personas somos funciones de onda que caminan; es una tesis muy discutida.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9395,6 +10437,8 @@
     "informacion"
    ],
    "postura": "El formalismo cuántico puede modelar decisiones sin afirmar que el cerebro sea cuántico.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9413,6 +10457,8 @@
     "observador"
    ],
    "postura": "El orden de las preguntas cambia las respuestas, y hay matemática para eso.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9431,6 +10477,8 @@
     "conflicto"
    ],
    "postura": "La tecnología y las ideas cuánticas ya alteran la política mundial.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9449,6 +10497,8 @@
     "naturaleza"
    ],
    "postura": "Las propiedades existen solo en relación con algo más.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9467,6 +10517,8 @@
     "verdad"
    ],
    "postura": "El experimento mostró correlaciones que ninguna explicación local cubre.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Razón y método",
    "cotejado": false
   },
   {
@@ -9485,6 +10537,8 @@
     "observador"
    ],
    "postura": "Realidad e información no pueden separarse en la práctica.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9503,6 +10557,8 @@
     "posibilidad"
    ],
    "postura": "Los problemas son inevitables y también solubles.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9521,6 +10577,8 @@
     "emergencia"
    ],
    "postura": "Lo clásico emerge cuando el entorno registra lo que ocurre.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9539,6 +10597,8 @@
     "naturaleza"
    ],
    "postura": "Conviene ir más despacio y dejar entrar a quien no fue invitado.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9557,6 +10617,8 @@
     "expertos"
    ],
    "postura": "Las cosas también participan en lo político.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9575,6 +10637,8 @@
     "entrelazamiento"
    ],
    "postura": "Todo saber mira desde algún lugar y debe responder por ello.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9593,6 +10657,8 @@
     "expertos"
    ],
    "postura": "Empezar por las vidas marginadas vuelve más objetiva la ciencia.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9611,6 +10677,8 @@
     "conocimiento"
    ],
    "postura": "El orden social y el conocimiento se producen a la vez.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -9629,6 +10697,8 @@
     "deliberacion"
    ],
    "postura": "Con hechos inciertos y decisiones urgentes, hay que ampliar la comunidad de pares.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9647,6 +10717,8 @@
     "dignidad"
    ],
    "postura": "El falso reconocimiento es una forma de opresión.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9665,6 +10737,8 @@
     "interpretacion"
    ],
    "postura": "Discutimos con restos de tradiciones que ya no compartimos.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -9683,6 +10757,8 @@
     "complementariedad"
    ],
    "postura": "Cada bien tiene su propio criterio de reparto.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -9701,6 +10777,8 @@
     "deliberacion"
    ],
    "postura": "Poner precio a algo puede cambiar lo que significa.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -9719,6 +10797,8 @@
     "deliberacion"
    ],
    "postura": "Desarrollar es ampliar lo que la gente puede ser y hacer.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -9737,6 +10817,8 @@
     "cuidado"
    ],
    "postura": "Una vida digna exige un umbral de capacidades.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -9755,6 +10837,8 @@
     "reciprocidad"
    ],
    "postura": "En un campamento todos preferimos compartir.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9773,6 +10857,8 @@
     "deliberacion"
    ],
    "postura": "Repartir bien no basta si persiste la opresión.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9791,6 +10877,8 @@
     "ciudadania"
    ],
    "postura": "Justicia es redistribuir, reconocer y representar.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9809,6 +10897,8 @@
     "dignidad"
    ],
    "postura": "Los conflictos sociales nacen del desprecio.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -9827,6 +10917,8 @@
     "reconocimiento"
    ],
    "postura": "La identidad se sostiene repitiéndola.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -9845,6 +10937,8 @@
     "ciudadania"
    ],
    "postura": "El contrato social ocultó otro contrato de subordinación.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -9863,6 +10957,8 @@
     "entrelazamiento"
    ],
    "postura": "Las opresiones se cruzan y la ley las mira por separado.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9881,6 +10977,8 @@
     "resistencia"
    ],
    "postura": "El aula puede ser un lugar de libertad.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -9899,6 +10997,8 @@
     "trabajo"
    ],
    "postura": "No hay emancipación que deje intacta la cárcel de otros.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -9917,6 +11017,8 @@
     "reconocimiento"
    ],
    "postura": "Hay una voz moral que piensa desde las relaciones.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -9935,6 +11037,8 @@
     "deliberacion"
    ],
    "postura": "Cuidar es mantener y reparar el mundo, y es asunto público.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -9953,6 +11057,8 @@
     "propiedad"
    ],
    "postura": "El capitalismo se apoyó en cercar tierras y cuerpos.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -9971,6 +11077,8 @@
     "resistencia"
    ],
    "postura": "La violencia contra las mujeres comunica un mandato de poder.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -9989,6 +11097,8 @@
     "poder"
    ],
    "postura": "La colonia también impuso un orden de género.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -10007,6 +11117,8 @@
     "complementariedad"
    ],
    "postura": "Quien vive en la frontera aprende a sostener contradicciones.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10025,6 +11137,8 @@
     "conocimiento"
    ],
    "postura": "Describir a otros puede ser una manera de dominarlos.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -10043,6 +11157,8 @@
     "poder"
    ],
    "postura": "El problema no es solo hablar, sino ser escuchado.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10061,6 +11177,8 @@
     "poder"
    ],
    "postura": "Los campesinos tienen política, aunque el archivo la niegue.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10079,6 +11197,8 @@
     "estado"
    ],
    "postura": "La mayoría negocia con el Estado como población, no como ciudadanía.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10097,6 +11217,8 @@
     "hegemonia"
    ],
    "postura": "Quien recibe un mensaje también lo negocia.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -10115,6 +11237,8 @@
     "dignidad"
    ],
    "postura": "Soberano es quien define qué vidas importan.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -10133,6 +11257,8 @@
     "reconocimiento"
    ],
    "postura": "Las categorías occidentales no describen todas las sociedades.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -10151,6 +11277,8 @@
     "entrelazamiento"
    ],
    "postura": "Ser humano es afirmar la humanidad de los demás.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -10169,6 +11297,8 @@
     "poder"
    ],
    "postura": "África fue también una idea fabricada por bibliotecas ajenas.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -10187,6 +11317,8 @@
     "territorio"
    ],
    "postura": "La colonia gobernó dos mundos con dos leyes.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10205,6 +11337,8 @@
     "ciudadania"
    ],
    "postura": "La empresa gobierna a sus trabajadores casi sin rendir cuentas.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10223,6 +11357,8 @@
     "ciudadania"
    ],
    "postura": "Ser libre es no vivir a merced de otro.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10241,6 +11377,8 @@
     "estado"
    ],
    "postura": "Para entender una idea hay que saber qué hacía su autor al escribirla.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10259,6 +11397,8 @@
     "interpretacion"
    ],
    "postura": "Los conceptos guardan experiencias y expectativas.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10277,6 +11417,8 @@
     "opinion"
    ],
    "postura": "La desconfianza organizada también es democracia.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10295,6 +11437,8 @@
     "probabilidad"
    ],
    "postura": "Los antiguos sorteaban; elegir es también una forma aristocrática.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Decisión y azar",
    "cotejado": false
   },
   {
@@ -10313,6 +11457,8 @@
     "conocimiento"
    ],
    "postura": "Muchas miradas diversas pueden decidir mejor que pocos expertos.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Decisión y azar",
    "cotejado": false
   },
   {
@@ -10331,6 +11477,8 @@
     "ciudad"
    ],
    "postura": "Participar sirve cuando hay poder real sobre un problema concreto.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10349,6 +11497,8 @@
     "diseno"
    ],
    "postura": "Las alternativas viables se construyen en las grietas de lo existente.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10367,6 +11517,8 @@
     "opinion"
    ],
    "postura": "Hay que convertir enemigos en adversarios.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10385,6 +11537,8 @@
     "conflicto"
    ],
    "postura": "El pueblo no existe antes: se construye.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10403,6 +11557,8 @@
     "ciudadania"
    ],
    "postura": "Hay política cuando los que no cuentan se hacen contar.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10421,6 +11577,8 @@
     "poder"
    ],
    "postura": "La excepción amenaza con volverse regla.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Ley y justicia",
    "cotejado": false
   },
   {
@@ -10439,6 +11597,8 @@
     "reconocimiento"
    ],
    "postura": "Igualdad y libertad caen juntas.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -10457,6 +11617,8 @@
     "posibilidad"
    ],
    "postura": "Lo nuevo irrumpe y pide fidelidad.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -10475,6 +11637,8 @@
     "reconocimiento"
    ],
    "postura": "La comunidad no es una obra: es estar expuestos juntos.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10493,6 +11657,8 @@
     "cuidado"
    ],
    "postura": "Lo común es una deuda, no una posesión.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10511,6 +11677,8 @@
     "ritual"
    ],
    "postura": "Nos explotamos solos creyendo que nos realizamos.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -10529,6 +11697,8 @@
     "territorio"
    ],
    "postura": "Habitamos espacios que nos inmunizan.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -10547,6 +11717,8 @@
     "poder"
    ],
    "postura": "La ideología no está en lo que creemos, sino en lo que hacemos.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10565,6 +11737,8 @@
     "diseno"
    ],
    "postura": "El individuo es resultado de una relación en curso.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10583,6 +11757,8 @@
     "conocimiento"
    ],
    "postura": "La estructura limita y también habilita.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10601,6 +11777,8 @@
     "naturaleza"
    ],
    "postura": "La modernidad reparte también los riesgos que produce.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Decisión y azar",
    "cotejado": false
   },
   {
@@ -10619,6 +11797,8 @@
     "incertidumbre"
    ],
    "postura": "Las formas sociales ya no duran lo que dura una vida.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -10637,6 +11817,8 @@
     "poder"
    ],
    "postura": "El poder circula por redes y quien las programa manda.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -10655,6 +11837,8 @@
     "mercado"
    ],
    "postura": "Las novedades llegan por conocidos, no por íntimos.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -10673,6 +11857,8 @@
     "complejidad"
    ],
    "postura": "En muchas redes pocos nodos concentran las conexiones.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10691,6 +11877,8 @@
     "instituciones"
    ],
    "postura": "Donde hay asociaciones y confianza, el gobierno rinde más.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10709,6 +11897,8 @@
     "poder"
    ],
    "postura": "Lo global se ensambla dentro de lo nacional.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10727,6 +11917,8 @@
     "mercado"
    ],
    "postura": "El derecho a la ciudad es poder cambiarla.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10745,6 +11937,8 @@
     "ciclo"
    ],
    "postura": "La unidad de análisis es el sistema-mundo, no el país.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10763,6 +11957,8 @@
     "hacienda"
    ],
    "postura": "La guerra hizo al Estado y el Estado hizo la guerra.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10781,6 +11977,8 @@
     "burocracia"
    ],
    "postura": "Las revoluciones estallan cuando el Estado se quiebra.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10799,6 +11997,8 @@
     "resistencia"
    ],
    "postura": "El plan que ignora el saber práctico fracasa.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -10817,6 +12017,8 @@
     "red"
    ],
    "postura": "El poder viene de redes ideológicas, económicas, militares y políticas.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10835,6 +12037,8 @@
     "instituciones"
    ],
    "postura": "Hacen falta a la vez Estado, ley y rendición de cuentas.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -10853,6 +12057,8 @@
     "cooperacion"
    ],
    "postura": "La gente cumple cuando cree que el trato es justo.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -10871,6 +12077,8 @@
     "poder"
    ],
    "postura": "Las instituciones inclusivas sostienen la prosperidad.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -10889,6 +12097,8 @@
     "mercado"
    ],
    "postura": "Con información desigual, el mercado no se corrige solo.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10907,6 +12117,8 @@
     "incertidumbre"
    ],
    "postura": "Cuando uno sabe más que el otro, el trato puede desaparecer.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Decisión y azar",
    "cotejado": false
   },
   {
@@ -10925,6 +12137,8 @@
     "probabilidad"
    ],
    "postura": "Pensamos con atajos que fallan de forma predecible.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10943,6 +12157,8 @@
     "poder"
    ],
    "postura": "Diseñar las opciones ya es influir en la decisión.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10961,6 +12177,8 @@
     "propiedad"
    ],
    "postura": "Si el capital rinde más que la economía, la desigualdad crece.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10979,6 +12197,8 @@
     "causalidad"
    ],
    "postura": "Preguntas pequeñas y bien probadas cambian políticas.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -10997,6 +12217,8 @@
     "dignidad"
    ],
    "postura": "Los detalles del diseño deciden si una política funciona.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11015,6 +12237,8 @@
     "instituciones"
    ],
    "postura": "No caben a la vez hiperglobalización, soberanía y democracia plenas.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11033,6 +12257,8 @@
     "desarrollo"
    ],
    "postura": "El Estado también crea mercados y asume riesgos.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -11051,6 +12277,8 @@
     "diseno"
    ],
    "postura": "La economía cabe entre un piso social y un techo ecológico.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11069,6 +12297,8 @@
     "mercado"
    ],
    "postura": "Los países ricos no hicieron lo que hoy recetan.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11087,6 +12317,8 @@
     "diseno"
    ],
    "postura": "El desarrollo es un discurso, y otros mundos son posibles.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -11105,6 +12337,8 @@
     "naturaleza"
    ],
    "postura": "Las necesidades son pocas; lo que cambia es cómo se satisfacen.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11123,6 +12357,8 @@
     "reconocimiento"
    ],
    "postura": "No hay justicia social sin justicia entre saberes.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -11141,6 +12377,8 @@
     "resistencia"
    ],
    "postura": "Lo ch'ixi une contrarios sin fundirlos.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -11159,6 +12397,8 @@
     "resistencia"
    ],
    "postura": "La idea de una humanidad separada de la tierra es un engaño.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -11177,6 +12417,8 @@
     "cuidado"
    ],
    "postura": "La tierra es un regalo y pide correspondencia.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11195,6 +12437,8 @@
     "resistencia"
    ],
    "postura": "Si mueren los chamanes y la selva, cae el cielo.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -11213,6 +12457,8 @@
     "complementariedad"
    ],
    "postura": "Muchos seres comparten cultura y habitan naturalezas distintas.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11231,6 +12477,8 @@
     "conocimiento"
    ],
    "postura": "Separar naturaleza y cultura es solo una opción entre varias.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11249,6 +12497,8 @@
     "resistencia"
    ],
    "postura": "Las semillas son un bien común.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11267,6 +12517,8 @@
     "legitimidad"
    ],
    "postura": "Votar no basta si quien gana no rinde cuentas.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -11285,6 +12537,8 @@
     "interpretacion"
    ],
    "postura": "La política también tiene una dimensión afectiva.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -11303,6 +12557,8 @@
     "cambio"
    ],
    "postura": "En América Latina lo moderno y lo tradicional conviven mezclados.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -11321,6 +12577,8 @@
     "comunidad"
    ],
    "postura": "Importa menos el medio que lo que la gente hace con él.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11339,6 +12597,8 @@
     "desarrollo"
    ],
    "postura": "El extractivismo cambia de signo político, pero no de lógica.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -11357,6 +12617,8 @@
     "ciudadania"
    ],
    "postura": "La convivencia mejora cuando ley, moral y cultura se acercan.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -11375,6 +12637,8 @@
     "ciudadania"
    ],
    "postura": "Sin orden justo la libertad es privilegio.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11393,6 +12657,8 @@
     "dignidad"
    ],
    "postura": "Los derechos sociales también pueden exigirse ante un juez.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11411,6 +12677,8 @@
     "conflicto"
    ],
    "postura": "El Estado llegó a las regiones de manera desigual.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11429,6 +12697,8 @@
     "legitimidad"
    ],
    "postura": "En Colombia orden y violencia han convivido.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11447,6 +12717,8 @@
     "conflicto"
    ],
    "postura": "En Colombia la soberanía ha estado en vilo.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11465,6 +12737,8 @@
     "razon"
    ],
    "postura": "Un pueblo maduro sabe vivir en el conflicto.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -11483,6 +12757,8 @@
     "resistencia"
    ],
    "postura": "El país se conoce oyendo a quien lo camina.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -11501,6 +12777,8 @@
     "ley"
    ],
    "postura": "El cuidado es trabajo y debe contarse.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -11519,6 +12797,8 @@
     "informacion"
    ],
    "postura": "El control debe pensarse antes de construir la inteligencia.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -11537,6 +12817,8 @@
     "valor"
    ],
    "postura": "Una máquina útil debe dudar de cuáles son nuestras metas.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11555,6 +12837,8 @@
     "red"
    ],
    "postura": "Los datos no hablan de causas sin un modelo.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11573,6 +12857,8 @@
     "diseno"
    ],
    "postura": "Vivimos en un entorno de información que también se cuida.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11591,6 +12877,8 @@
     "mercado"
    ],
    "postura": "La conducta humana se volvió materia prima.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11609,6 +12897,8 @@
     "informacion"
    ],
    "postura": "En lo digital, el código regula como una ley.",
+   "grupo": "Ley y justicia",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -11627,6 +12917,8 @@
     "informacion"
    ],
    "postura": "Muchas personas pueden producir juntas sin empresa ni Estado.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -11645,6 +12937,8 @@
     "expertos"
    ],
    "postura": "Un modelo es una opinión escrita en matemáticas.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -11663,6 +12957,8 @@
     "naturaleza"
    ],
    "postura": "La IA está hecha de minerales, trabajo y datos.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11681,6 +12977,8 @@
     "reconocimiento"
    ],
    "postura": "Los buscadores pueden repetir viejas jerarquías.",
+   "grupo": "Dignidad y resistencia",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -11699,6 +12997,8 @@
     "estado"
    ],
    "postura": "Chile intentó gobernar su economía como una red cibernética.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11717,6 +13017,8 @@
     "cooperacion"
    ],
    "postura": "La tecnología puede buscar acuerdos improbables entre quienes discrepan.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -11735,6 +13037,8 @@
     "mercado"
    ],
    "postura": "Votar puede expresar también intensidad, no solo preferencia.",
+   "grupo": "Mercado y reparto",
+   "grupo_vecino": "Decisión y azar",
    "cotejado": false
   },
   {
@@ -11753,6 +13057,8 @@
     "complejidad"
    ],
    "postura": "Algunas cosas mejoran con el desorden.",
+   "grupo": "Decisión y azar",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11771,6 +13077,8 @@
     "naturaleza"
    ],
    "postura": "Persistir no es lo mismo que mantenerse igual.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11789,6 +13097,8 @@
     "complejidad"
    ],
    "postura": "Lo posible se amplía con cada paso que se da.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11807,6 +13117,8 @@
     "ritual"
    ],
    "postura": "Aprender a hablar es aprender a ser parte.",
+   "grupo": "Lenguaje e interpretación",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   },
   {
@@ -11825,6 +13137,8 @@
     "red"
    ],
    "postura": "Las cosas también tienen capacidad de afectar.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Relación y observador",
    "cotejado": false
   },
   {
@@ -11843,6 +13157,8 @@
     "cambio"
    ],
    "postura": "Somos sujetos nómadas y conectados con lo no humano.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11861,6 +13177,8 @@
     "interpretacion"
    ],
    "postura": "No hay una sola técnica universal, sino cosmotécnicas.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Lenguaje e interpretación",
    "cotejado": false
   },
   {
@@ -11879,6 +13197,8 @@
     "instituciones"
    ],
    "postura": "El mundo debería pensarse como un solo cuerpo político.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "Dignidad y resistencia",
    "cotejado": false
   },
   {
@@ -11897,6 +13217,8 @@
     "instituciones"
    ],
    "postura": "Gobernar pasa por redes que se organizan solas.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -11915,6 +13237,8 @@
     "cooperacion"
    ],
    "postura": "Nadie solo tiene el saber para resolver problemas complejos.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11933,6 +13257,8 @@
     "estado"
    ],
    "postura": "La gobernanza desdibuja la frontera entre lo público y lo privado.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -11951,6 +13277,8 @@
     "burocracia"
    ],
    "postura": "Todo gobierno opera con información, autoridad, dinero y organización.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -11969,6 +13297,8 @@
     "legitimidad"
    ],
    "postura": "El directivo público crea valor si tiene apoyo y capacidad.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "Mercado y reparto",
    "cotejado": false
   },
   {
@@ -11987,6 +13317,8 @@
     "burocracia"
    ],
    "postura": "El gobierno es necesario, pero ya no basta para dirigir la sociedad.",
+   "grupo": "Estado y poder",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -12005,6 +13337,8 @@
     "red"
    ],
    "postura": "La autoridad se reparte entre muchos niveles.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Estado y poder",
    "cotejado": false
   },
   {
@@ -12023,6 +13357,8 @@
     "conocimiento"
    ],
    "postura": "Se pueden fijar metas provisionales y corregirlas comparando.",
+   "grupo": "Saber y vida pública",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -12041,6 +13377,8 @@
     "informacion"
    ],
    "postura": "Todavía no hay una sola ciencia de la complejidad.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -12059,6 +13397,8 @@
     "informacion"
    ],
    "postura": "Reglas simples pueden dar conductas que solo se conocen corriéndolas.",
+   "grupo": "Razón y método",
+   "grupo_vecino": "Naturaleza y sistemas",
    "cotejado": false
   },
   {
@@ -12077,6 +13417,8 @@
     "diseno"
    ],
    "postura": "Propone pasar de predecir y controlar a relacionarse con la complejidad.",
+   "grupo": "Relación y observador",
+   "grupo_vecino": "",
    "cotejado": false
   },
   {
@@ -12095,6 +13437,8 @@
     "informacion"
    ],
    "postura": "Usa el término para otra cosa: cómo regular las tecnologías cuánticas entre Estados, empresas y sociedad.",
+   "grupo": "Naturaleza y sistemas",
+   "grupo_vecino": "Saber y vida pública",
    "cotejado": false
   }
  ],
