@@ -1,0 +1,3220 @@
+{
+"revistas": [
+"Governance",
+"American Political Science Review",
+"Regulation & Governance",
+"Public Administration Review",
+"Policy Sciences",
+"Government Information Quarterly",
+"World Development",
+"Ecological Economics",
+"Theory, Culture & Society",
+"Big Data & Society",
+"Synthese",
+"Philosophy & Technology",
+"Law & Society Review",
+"Discourse & Society",
+"Language in Society",
+"Colombia Internacional",
+"Revista de Estudios Sociales"
+],
+"titulos": [
+5977,
+7306
+],
+"conceptos": {
+"ley": [
+33.6,
+33.5,
+"igual",
+167
+],
+"natural": [
+5.3,
+3.7,
+"igual",
+20
+],
+"soberania": [
+2.9,
+4.6,
+"igual",
+29
+],
+"estado": [
+34.8,
+27.2,
+"igual",
+190
+],
+"ciudadania": [
+25.2,
+35.2,
+"sube",
+215
+],
+"lenguaje": [
+5.6,
+10.8,
+"sube",
+67
+],
+"gramatica": [
+0.3,
+0.8,
+"sube",
+7
+],
+"signo": [
+2.4,
+5.9,
+"igual",
+32
+],
+"traduccion": [
+2.7,
+1.4,
+"igual",
+8
+],
+"interpretacion": [
+4.1,
+2.5,
+"igual",
+17
+],
+"propiedad": [
+5.7,
+4.7,
+"igual",
+41
+],
+"constitucion": [
+3.7,
+2.7,
+"igual",
+19
+],
+"razon": [
+4.8,
+4.0,
+"igual",
+45
+],
+"conocimiento": [
+18.5,
+18.8,
+"igual",
+201
+],
+"metodo": [
+8.6,
+6.9,
+"igual",
+57
+],
+"causalidad": [
+7.3,
+4.8,
+"igual",
+46
+],
+"escepticismo": [
+1.4,
+1.3,
+"igual",
+11
+],
+"verdad": [
+3.8,
+6.0,
+"igual",
+50
+],
+"informacion": [
+77.1,
+49.1,
+"baja",
+382
+],
+"expertos": [
+3.6,
+3.9,
+"igual",
+26
+],
+"complementariedad": [
+2.7,
+2.7,
+"igual",
+23
+],
+"algoritmo": [
+10.5,
+81.2,
+"sube",
+660
+],
+"deliberacion": [
+6.3,
+2.0,
+"igual",
+16
+],
+"poder": [
+16.4,
+19.0,
+"igual",
+122
+],
+"legitimidad": [
+10.6,
+7.3,
+"igual",
+47
+],
+"conflicto": [
+25.1,
+26.2,
+"igual",
+167
+],
+"hegemonia": [
+17.6,
+18.0,
+"igual",
+80
+],
+"revolucion": [
+3.7,
+2.7,
+"igual",
+21
+],
+"opinion": [
+24.5,
+22.6,
+"igual",
+120
+],
+"reconocimiento": [
+17.5,
+16.6,
+"igual",
+82
+],
+"resistencia": [
+8.9,
+16.0,
+"sube",
+89
+],
+"discurso": [
+13.7,
+11.7,
+"igual",
+48
+],
+"acto": [
+0.5,
+1.9,
+"sube",
+12
+],
+"metafora": [
+2.3,
+1.8,
+"igual",
+13
+],
+"narrativa": [
+9.5,
+14.3,
+"sube",
+62
+],
+"decolonialidad": [
+1.3,
+7.8,
+"sube",
+50
+],
+"justicia": [
+15.4,
+19.3,
+"igual",
+141
+],
+"valor": [
+15.8,
+21.9,
+"igual",
+188
+],
+"mercado": [
+19.1,
+15.1,
+"igual",
+160
+],
+"trabajo": [
+20.5,
+27.3,
+"igual",
+195
+],
+"desigualdad": [
+12.0,
+13.9,
+"igual",
+139
+],
+"desarrollo": [
+19.2,
+15.2,
+"igual",
+162
+],
+"eleccion": [
+15.6,
+15.5,
+"igual",
+160
+],
+"probabilidad": [
+1.8,
+1.1,
+"igual",
+13
+],
+"hacienda": [
+8.9,
+10.5,
+"igual",
+88
+],
+"instituciones": [
+22.8,
+23.2,
+"igual",
+160
+],
+"burocracia": [
+18.8,
+32.3,
+"sube",
+213
+],
+"jerarquia": [
+8.8,
+3.4,
+"igual",
+25
+],
+"red": [
+15.2,
+11.2,
+"igual",
+84
+],
+"poderes": [
+0.2,
+0.7,
+"igual",
+4
+],
+"federalismo": [
+12.6,
+7.5,
+"baja",
+58
+],
+"territorio": [
+18.1,
+15.5,
+"igual",
+167
+],
+"ciudad": [
+18.5,
+16.5,
+"igual",
+125
+],
+"diseno": [
+10.3,
+18.1,
+"sube",
+121
+],
+"plataforma": [
+3.4,
+11.7,
+"sube",
+64
+],
+"innovacion": [
+8.6,
+7.6,
+"igual",
+57
+],
+"transparencia": [
+15.3,
+15.2,
+"igual",
+104
+],
+"armonia": [
+4.2,
+7.9,
+"igual",
+43
+],
+"virtud": [
+19.2,
+28.5,
+"sube",
+258
+],
+"amistad": [
+0.4,
+0.1,
+"igual",
+1
+],
+"comunidad": [
+14.3,
+14.0,
+"igual",
+95
+],
+"cuidado": [
+3.6,
+9.9,
+"sube",
+52
+],
+"cooperacion": [
+11.9,
+20.0,
+"sube",
+114
+],
+"reciprocidad": [
+0.9,
+0.5,
+"igual",
+6
+],
+"ritual": [
+0.3,
+1.0,
+"sube",
+4
+],
+"dignidad": [
+0.4,
+0.8,
+"igual",
+4
+],
+"confianza": [
+9.3,
+18.5,
+"sube",
+129
+],
+"cambio": [
+33.7,
+31.6,
+"igual",
+270
+],
+"ciclo": [
+1.7,
+1.7,
+"igual",
+13
+],
+"incertidumbre": [
+8.7,
+14.3,
+"sube",
+122
+],
+"complejidad": [
+4.3,
+6.0,
+"igual",
+47
+],
+"emergencia": [
+3.4,
+3.1,
+"igual",
+24
+],
+"observador": [
+1.3,
+1.3,
+"igual",
+11
+],
+"entrelazamiento": [
+5.4,
+9.5,
+"igual",
+62
+],
+"posibilidad": [
+10.5,
+14.7,
+"igual",
+117
+],
+"naturaleza": [
+37.7,
+41.4,
+"igual",
+421
+],
+"resiliencia": [
+2.0,
+6.9,
+"sube",
+54
+],
+"sostenibilidad": [
+10.3,
+9.4,
+"igual",
+106
+],
+"clima": [
+13.4,
+28.1,
+"sube",
+279
+]
+},
+"autores": {
+"confucio": [
+2,
+0
+],
+"platon": [
+3,
+0
+],
+"aristoteles": [
+2,
+7
+],
+"pirron": [
+2,
+1
+],
+"ciceron": [
+1,
+0
+],
+"agustin": [
+0,
+1
+],
+"maquiavelo": [
+2,
+0
+],
+"calvino": [
+0,
+1
+],
+"hobbes": [
+2,
+1
+],
+"descartes": [
+1,
+1
+],
+"cavendish": [
+1,
+0
+],
+"spinoza": [
+1,
+2
+],
+"leibniz": [
+1,
+0
+],
+"mandeville": [
+1,
+0
+],
+"montesquieu": [
+1,
+0
+],
+"bayes": [
+2,
+0
+],
+"hume": [
+3,
+5
+],
+"rousseau": [
+3,
+1
+],
+"diderot": [
+1,
+0
+],
+"smith": [
+2,
+1
+],
+"kant": [
+7,
+5
+],
+"burke": [
+1,
+0
+],
+"herder": [
+0,
+1
+],
+"bentham": [
+1,
+1
+],
+"humboldt": [
+2,
+0
+],
+"hegel": [
+0,
+1
+],
+"bolivar": [
+1,
+0
+],
+"tocqueville": [
+4,
+1
+],
+"marx": [
+3,
+6
+],
+"douglass": [
+1,
+1
+],
+"thoreau": [
+1,
+0
+],
+"truth": [
+13,
+10
+],
+"peirce": [
+3,
+0
+],
+"wjames": [
+0,
+1
+],
+"nietzsche": [
+0,
+2
+],
+"frege": [
+3,
+1
+],
+"pareto": [
+0,
+1
+],
+"poincare": [
+1,
+0
+],
+"wilson": [
+3,
+1
+],
+"freud": [
+0,
+2
+],
+"veblen": [
+1,
+1
+],
+"durkheim": [
+1,
+2
+],
+"dewey": [
+2,
+1
+],
+"husserl": [
+2,
+0
+],
+"whitehead": [
+0,
+1
+],
+"hilbert": [
+1,
+2
+],
+"follett": [
+1,
+0
+],
+"weber": [
+2,
+2
+],
+"aurobindo": [
+0,
+1
+],
+"keynes": [
+2,
+1
+],
+"polanyi_k": [
+0,
+1
+],
+"benedict": [
+2,
+0
+],
+"schmitt": [
+0,
+1
+],
+"lippmann": [
+1,
+0
+],
+"wittgenstein": [
+5,
+8
+],
+"heidegger": [
+1,
+6
+],
+"ambedkar": [
+0,
+1
+],
+"benjamin": [
+2,
+1
+],
+"mao": [
+1,
+1
+],
+"mannheim": [
+0,
+1
+],
+"elias": [
+0,
+1
+],
+"strauss_l": [
+1,
+1
+],
+"gadamer": [
+1,
+0
+],
+"heisenberg": [
+0,
+1
+],
+"lacan": [
+1,
+1
+],
+"dirac": [
+1,
+0
+],
+"polanyi_m": [
+0,
+1
+],
+"vonneumann": [
+0,
+1
+],
+"morgenstern": [
+0,
+1
+],
+"bateson": [
+1,
+0
+],
+"adorno": [
+0,
+1
+],
+"marcuse": [
+0,
+1
+],
+"sartre": [
+1,
+0
+],
+"arendt": [
+2,
+1
+],
+"levinas": [
+2,
+1
+],
+"levistrauss": [
+0,
+1
+],
+"merleau": [
+1,
+0
+],
+"weil": [
+1,
+0
+],
+"berlin": [
+5,
+4
+],
+"turing": [
+0,
+1
+],
+"camus": [
+0,
+1
+],
+"cjames": [
+0,
+1
+],
+"shannon": [
+4,
+1
+],
+"jjacobs": [
+1,
+0
+],
+"vonfoerster": [
+1,
+0
+],
+"fanon": [
+1,
+1
+],
+"lorenz": [
+0,
+1
+],
+"friedman": [
+1,
+0
+],
+"ostrom": [
+1,
+2
+],
+"vostrom": [
+1,
+1
+],
+"williamson": [
+1,
+0
+],
+"lasswell": [
+4,
+9
+],
+"rostow": [
+0,
+1
+],
+"rawls": [
+1,
+4
+],
+"foucault": [
+14,
+4
+],
+"deleuze": [
+7,
+1
+],
+"guattari": [
+5,
+0
+],
+"lyotard": [
+0,
+2
+],
+"derrida": [
+1,
+2
+],
+"castoriadis": [
+0,
+4
+],
+"lefort": [
+0,
+2
+],
+"habermas": [
+4,
+3
+],
+"luhmann": [
+1,
+0
+],
+"bourdieu": [
+2,
+3
+],
+"illich": [
+1,
+1
+],
+"ggutierrez": [
+0,
+1
+],
+"celsofurtado": [
+0,
+1
+],
+"cardoso": [
+1,
+0
+],
+"jaramillouribe": [
+3,
+0
+],
+"zapataolivella": [
+0,
+1
+],
+"cabral": [
+0,
+1
+],
+"georgescu": [
+1,
+0
+],
+"schumacher": [
+2,
+0
+],
+"margulis": [
+1,
+0
+],
+"finetti": [
+2,
+0
+],
+"douglas": [
+1,
+3
+],
+"barad": [
+1,
+0
+],
+"stengers": [
+2,
+1
+],
+"latour": [
+2,
+9
+],
+"haraway": [
+3,
+0
+],
+"sen": [
+1,
+0
+],
+"butler": [
+0,
+2
+],
+"spivak": [
+0,
+1
+],
+"hall": [
+3,
+1
+],
+"mbembe": [
+1,
+2
+],
+"ranciere": [
+5,
+0
+],
+"agamben": [
+2,
+2
+],
+"badiou": [
+1,
+0
+],
+"nancy": [
+1,
+0
+],
+"esposito": [
+2,
+1
+],
+"sloterdijk": [
+1,
+0
+],
+"zizek": [
+0,
+1
+],
+"simondon": [
+3,
+4
+],
+"beck": [
+4,
+0
+],
+"bauman": [
+3,
+0
+],
+"tilly": [
+0,
+1
+],
+"fukuyama": [
+2,
+0
+],
+"piketty": [
+2,
+0
+],
+"chang": [
+0,
+1
+],
+"escobar": [
+0,
+1
+],
+"sousasantos": [
+1,
+0
+],
+"viveiros": [
+0,
+2
+],
+"descola": [
+0,
+1
+],
+"fgonzalez": [
+1,
+0
+],
+"mturibe": [
+3,
+0
+],
+"floridi": [
+0,
+3
+],
+"jbennett": [
+1,
+0
+],
+"yukhui": [
+0,
+1
+],
+"wolfram": [
+1,
+0
+],
+"whumboldt": [
+2,
+0
+],
+"barthes": [
+1,
+0
+],
+"greimas": [
+0,
+1
+],
+"kristeva": [
+0,
+1
+],
+"carnap": [
+5,
+0
+],
+"tarski": [
+1,
+0
+],
+"quine": [
+1,
+0
+],
+"davidson": [
+1,
+0
+],
+"searle": [
+1,
+0
+],
+"kripke": [
+1,
+2
+],
+"brandom": [
+3,
+0
+],
+"labov": [
+1,
+1
+],
+"lakoff": [
+0,
+1
+],
+"wodak": [
+1,
+0
+],
+"glissant": [
+0,
+1
+],
+"danaher": [
+0,
+2
+],
+"jpierre": [
+1,
+0
+],
+"rittel": [
+1,
+0
+],
+"dstone": [
+1,
+0
+],
+"oneillo": [
+1,
+0
+]
+},
+"lecturas": {
+"amistad": [
+[
+"Boosting peer influence for the climate? – Intervening friendship networks with serious games to promote food knowledge and reduce meat consumption",
+"Anja Köbrich Leon y otros",
+2026,
+"Ecological Economics",
+"10.1016/j.ecolecon.2025.108797",
+2
+]
+],
+"poderes": [
+[
+"Limiting bureaucratic discretion? Analyzing the design and exercise of administrative judicial review in the welfare sector",
+"Karin Leijon y otros",
+2024,
+"Governance",
+"10.1111/gove.12891",
+5
+],
+[
+"Checks and Balances and Institutional Gridlock: Implications for Authoritarianism",
+"Fatih Serkant Adiguzel",
+2025,
+"Governance",
+"10.1111/gove.70017",
+2
+],
+[
+"Power Unleashed: Theorizing a Weak Ecology of Checks and Balances and Its Consequences. A Case From the Global South",
+"Oliver Meza y otros",
+2025,
+"Regulation & Governance",
+"10.1111/rego.70105",
+1
+]
+],
+"ritual": [
+[
+"Meaningful disinformation: Narrative rituals and affective folktales",
+"Marco Bastos y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517231215361",
+12
+],
+[
+"A discursive study of parents’ identity construction in Chinese wedding ceremony",
+"Keyuan Wang y otros",
+2023,
+"Discourse & Society",
+"10.1177/09579265231205374",
+3
+],
+[
+"Daniel Z. Kádár,\n                    Ritual and language\n                    . New York: Cambridge University Press, 2024. Pp. 249. Pb. $35",
+"Sixian Hah",
+2026,
+"Language in Society",
+"10.1017/s0047404525101309",
+0
+]
+],
+"dignidad": [
+[
+"Understanding and addressing “Benevolent Indignities”: Unintentional violations of human dignity by well-meaning international actors",
+"Paul Clayton Perrin",
+2025,
+"World Development",
+"10.1016/j.worlddev.2025.107152",
+1
+],
+[
+"Domination and Dignity: A Conversation with Vincent Lloyd on the Black Radical Tradition",
+"Maxwell Kennel",
+2025,
+"Theory, Culture & Society",
+"10.1177/02632764251326455",
+0
+],
+[
+"Unpacking social scoring systems and their impact on fairness and digital dignity",
+"Maud Reveilhac y otros",
+2026,
+"Big Data & Society",
+"10.1177/20539517261434338",
+0
+]
+],
+"reciprocidad": [
+[
+"Do gifts buy votes? Evidence from sub-Saharan Africa and Latin America",
+"Jorge Gallego y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2022.106125",
+12
+],
+[
+"Ripples of reciprocity: Navigating trust and collective governance in hydrosocial territories",
+"Wannes Slosse y otros",
+2025,
+"World Development",
+"10.1016/j.worlddev.2024.106900",
+9
+],
+[
+"The valorization of interactions. Gift exchange, power and value creation on digital platforms",
+"Oliver Nachtwey y otros",
+2024,
+"Big Data & Society",
+"10.1177/20539517241259639",
+8
+]
+],
+"gramatica": [
+[
+"Natural language syntax complies with the free-energy principle",
+"Elliot Murphy y otros",
+2024,
+"Synthese",
+"10.1007/s11229-024-04566-3",
+17
+],
+[
+"Understanding regulation using the Institutional Grammar 2.0",
+"Saba Siddiki y otros",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12546",
+14
+],
+[
+"Using the institutional grammar to understand collective resource management in a heterogenous cooperative facing external shocks",
+"Damion Jonathan Bunders y otros",
+2024,
+"Regulation & Governance",
+"10.1111/rego.12607",
+1
+]
+],
+"traduccion": [
+[
+"How Cases Speak to One Another: Using Translation to Rethink Generalization in Political Science Research",
+"ERICA S. SIMMONS y otros",
+2025,
+"American Political Science Review",
+"10.1017/s0003055425000140",
+17
+],
+[
+"Bruno Latour and Translation",
+"Stephen Muecke",
+2024,
+"Theory, Culture & Society",
+"10.1177/02632764241275572",
+4
+],
+[
+"The Illusion of “AI-First”: Organizational Rationality and the Performative Translation of AI Hype",
+"Francesco Branda",
+2026,
+"Philosophy & Technology",
+"10.1007/s13347-026-01081-w",
+3
+]
+],
+"escepticismo": [
+[
+"After Critique: Cynicism, Scepticism and the Politics of Laughter",
+"Benedikt Korf",
+2023,
+"Theory, Culture & Society",
+"10.1177/02632764231211899",
+5
+],
+[
+"Partners in crime? Radical scepticism and malevolent global conspiracy theories",
+"Genia Schönbaumsfeld",
+2024,
+"Synthese",
+"10.1007/s11229-024-04736-3",
+3
+],
+[
+"Matraversian skepticism and models of memory",
+"Merel Semeijn",
+2024,
+"Synthese",
+"10.1007/s11229-024-04776-9",
+3
+]
+],
+"observador": [
+[
+"Situated authenticity in episodic memory",
+"Roy Dings y otros",
+2023,
+"Synthese",
+"10.1007/s11229-023-04309-w",
+14
+],
+[
+"The multifaceted and situated data center imaginary of Dutch Twitter",
+"Karin van Es y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517231155064",
+11
+],
+[
+"The rise of AI sovereignty: Authoritarian technological imaginaries as a form of reflexive control",
+"Gregory Asmolov",
+2026,
+"Big Data & Society",
+"10.1177/20539517261426455",
+5
+]
+],
+"acto": [
+[
+"Large Language Models, Agency, and Why Speech Acts are Beyond Them (For Now) – A Kantian-Cum-Pragmatist Case",
+"Reto Gubelmann",
+2024,
+"Philosophy & Technology",
+"10.1007/s13347-024-00696-1",
+42
+],
+[
+"Performative updates and the modeling of speech acts",
+"Manfred Krifka",
+2024,
+"Synthese",
+"10.1007/s11229-023-04359-0",
+17
+],
+[
+"Toward intelligence or ignorance? Performativity and uncertainty in government tech narratives",
+"Leif Sundberg y otros",
+2025,
+"Government Information Quarterly",
+"10.1016/j.giq.2025.102032",
+9
+]
+],
+"metafora": [
+[
+"Towards an ecological metaphor for regenerative circular economies",
+"Filippos K. Zisopoulos y otros",
+2025,
+"Ecological Economics",
+"10.1016/j.ecolecon.2025.108545",
+12
+],
+[
+"To change or not to change: Transformations of ecological metaphors in Chinese government microblogs",
+"Kaiwen Yang y otros",
+2024,
+"Discourse & Society",
+"10.1177/09579265241265512",
+5
+],
+[
+"On metaphors of mathematics: Between Blumenberg’s nonconceptuality and Grothendieck’s waves",
+"Michael Friedman",
+2024,
+"Synthese",
+"10.1007/s11229-024-04558-3",
+3
+]
+],
+"probabilidad": [
+[
+"Does economic complexity reduce the probability of a fiscal crisis?",
+"Jose E. Gomez-Gonzalez y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2023.106250",
+36
+],
+[
+"The stealth legitimization of a controversial policy tool: Statistical profiling in French Public Employment Service",
+"Alizée Delpierre y otros",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12541",
+14
+],
+[
+"Big data for official migration statistics: Evidence from 29 national statistical institutions",
+"Ahmad Wali Ahmad Yar y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517231210244",
+7
+]
+],
+"ciclo": [
+[
+"Manipulative tactics are the norm in political emails: Evidence from 300K emails from the 2020 US election cycle",
+"Arunesh Mathur y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517221145371",
+27
+],
+[
+"Are SRI funds financing carbon emissions? An input-output life cycle assessment of investment funds",
+"Ioana-Stefania Popescu y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.107918",
+25
+],
+[
+"Improving biodiversity resilience requires both public and private finance: A life-cycle analysis of biodiversity finance",
+"Jesper Beverdam y otros",
+2025,
+"Ecological Economics",
+"10.1016/j.ecolecon.2025.108607",
+22
+]
+],
+"deliberacion": [
+[
+"How Deliberation Happens: Enabling Deliberative Reason",
+"SIMON NIEMEYER y otros",
+2023,
+"American Political Science Review",
+"10.1017/s0003055423000023",
+83
+],
+[
+"Artificial Intelligence in deliberation: The AI penalty and the emergence of a new deliberative divide",
+"Andreas Jungherr y otros",
+2025,
+"Government Information Quarterly",
+"10.1016/j.giq.2025.102079",
+29
+],
+[
+"Enhancing Deliberation with Digital Democratic Innovations",
+"Anna Mikhaylovskaya",
+2024,
+"Philosophy & Technology",
+"10.1007/s13347-023-00692-x",
+28
+]
+],
+"interpretacion": [
+[
+"The construction of self-sovereign identity: Extending the interpretive flexibility of technology towards institutions",
+"Linda Weigl y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101873",
+34
+],
+[
+"Moral Hermeneutics in R&D Teams: Making Sense of Conflicting Responsibilities in Technological Innovation",
+"Marco Innocenti",
+2025,
+"Philosophy & Technology",
+"10.1007/s13347-025-00848-x",
+4
+],
+[
+"Taxing Language: Do Interpreting Fees Affect Immigrant Healthcare Usage? Evidence From a Regression Discontinuity Design",
+"Aske Halling",
+2025,
+"Public Administration Review",
+"10.1111/puar.13930",
+3
+]
+],
+"constitucion": [
+[
+"The life and death of constitutions",
+"Kim Lane Scheppele",
+2023,
+"Law & Society Review",
+"10.1111/lasr.12692",
+8
+],
+[
+"Social Capital, Institutional Rules, and Constitutional Amendment Rates",
+"WILLIAM D. BLAKE y otros",
+2023,
+"American Political Science Review",
+"10.1017/s0003055423000606",
+6
+],
+[
+"Publius’ Proleptic Constitution",
+"CONNOR M. EWING",
+2023,
+"American Political Science Review",
+"10.1017/s0003055423001119",
+4
+]
+],
+"natural": [
+[
+"The politics of supply chain regulations: Towards foreign corporate accountability in the area of human rights and the environment?",
+"Maria‐Therese Gustafsson y otros",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12526",
+115
+],
+[
+"An integrated approach to corporate due diligence from a human rights, environmental, and\n                    TWAIL\n                    perspective",
+"Fatimazahra Dehbi y otros",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12538",
+37
+],
+[
+"The promises and challenges of addressing artificial intelligence with human rights",
+"Onur Bakiner",
+2023,
+"Big Data & Society",
+"10.1177/20539517231205476",
+35
+]
+],
+"revolucion": [
+[
+"Experimenting with a green ‘Green Revolution’. Evidence from a randomised controlled trial in Indonesia",
+"Michael Grimm y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2022.107727",
+21
+],
+[
+"The data revolution in justice",
+"Manuel Ramos-Maqueda y otros",
+2025,
+"World Development",
+"10.1016/j.worlddev.2024.106834",
+13
+],
+[
+"Ideology and Revolution in Civil Wars: The “Marxist Paradox”",
+"LAIA BALCELLS y otros",
+2025,
+"American Political Science Review",
+"10.1017/s0003055425000188",
+12
+]
+],
+"complementariedad": [
+[
+"Protein pluralism and food systems transition: A review of sustainable protein meta-narratives",
+"Ryan Katz-Rosene y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2022.106121",
+42
+],
+[
+"Rethinking complementarity: The co‐evolution of public and private governance in corporate climate disclosure",
+"Christian Elliott y otros",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12550",
+27
+],
+[
+"Human-AI Complementarity in Diagnostic Radiology: The Case of Double Reading",
+"Isaac Wagner y otros",
+2025,
+"Philosophy & Technology",
+"10.1007/s13347-025-00886-5",
+9
+]
+],
+"emergencia": [
+[
+"The emergence of artificial intelligence ethics auditing",
+"Daniel S Schiff y otros",
+2024,
+"Big Data & Society",
+"10.1177/20539517241299732",
+69
+],
+[
+"Governing in the digital age: The emergence of dynamic smart urban governance modes",
+"Erico Przeybilovicz y otros",
+2024,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101907",
+59
+],
+[
+"Comparative analysis of Rights of Nature (RoN) case studies worldwide: Features of emergence and design",
+"Viktoria Kahui y otros",
+2024,
+"Ecological Economics",
+"10.1016/j.ecolecon.2024.108193",
+31
+]
+],
+"jerarquia": [
+[
+"How much a dollar cost: Currency hierarchy as a driver of ecologically unequal exchange",
+"Christopher Olk",
+2024,
+"World Development",
+"10.1016/j.worlddev.2024.106649",
+21
+],
+[
+"Elite Change without Regime Change: Authoritarian Persistence in Africa and the End of the Cold War",
+"JOSEF WOLDENSE y otros",
+2023,
+"American Political Science Review",
+"10.1017/s0003055423000151",
+18
+],
+[
+"Elite Cues and Noncompliance",
+"ZACHARY P. DICKSON y otros",
+2024,
+"American Political Science Review",
+"10.1017/s0003055424000741",
+14
+]
+],
+"expertos": [
+[
+"AI as super-controversy: Eliciting AI and society controversies with an extended expert community in the UK",
+"Noortje Marres y otros",
+2024,
+"Big Data & Society",
+"10.1177/20539517241255103",
+41
+],
+[
+"Citizens' perceptions of the legitimacy of independent agencies: The effects of expertise‐based and reputation‐sourced authority",
+"Dovilė Rimkutė y otros",
+2025,
+"Public Administration Review",
+"10.1111/puar.13916",
+21
+],
+[
+"A feeling for the algorithm: Diversity, expertise, and artificial intelligence",
+"Catherine Stinson y otros",
+2024,
+"Big Data & Society",
+"10.1177/20539517231224247",
+20
+]
+],
+"soberania": [
+[
+"Pushing boundaries: An empirical view on the digital sovereignty of six governments in the midst of geopolitical tensions",
+"Bernardus Jansen y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101862",
+61
+],
+[
+"An alternative planetary future? Digital sovereignty frameworks and the decolonial option",
+"Sebastián Lehuedé",
+2024,
+"Big Data & Society",
+"10.1177/20539517231221778",
+56
+],
+[
+"The construction of self-sovereign identity: Extending the interpretive flexibility of technology towards institutions",
+"Linda Weigl y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101873",
+34
+]
+],
+"signo": [
+[
+"Nothing but symbolic: Chinese new authoritarianism, smart government, and the challenge of multi-level governance",
+"Jun Zhang y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101880",
+38
+],
+[
+"The generic uniqueness of AI imagery: A critical approach to Dall-E as semiotic technology",
+"Gustav Westberg y otros",
+2024,
+"Discourse & Society",
+"10.1177/09579265241274788",
+31
+],
+[
+"Representative bureaucracy and organizational attractiveness: An experimental study of symbolic representation of the US and UK police",
+"Karen Johnston y otros",
+2023,
+"Public Administration Review",
+"10.1111/puar.13675",
+24
+]
+],
+"propiedad": [
+[
+"The ambidextrous leadership‐innovative work behavior relationship in the public sector: The mediating role of psychological ownership",
+"Elisavet Kousina y otros",
+2023,
+"Public Administration Review",
+"10.1111/puar.13650",
+49
+],
+[
+"Governing the European Union's recovery and resilience facility: National ownership and performance‐based financing in theory and practice",
+"Jonathan Zeitlin y otros",
+2024,
+"Regulation & Governance",
+"10.1111/rego.12619",
+48
+],
+[
+"Intellectual property rights protection and trade: An empirical analysis",
+"Emmanuelle Auriol y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2022.106072",
+35
+]
+],
+"armonia": [
+[
+"Organizing public sector AI adoption: Navigating between separation and integration",
+"Friso Selten y otros",
+2024,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101885",
+167
+],
+[
+"Empirical research on policy integration: a review and new directions",
+"Philipp Trein y otros",
+2023,
+"Policy Sciences",
+"10.1007/s11077-022-09489-9",
+66
+],
+[
+"The labor market integration of Syrian refugees in Turkey",
+"Murat Demirci y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2022.106138",
+57
+]
+],
+"razon": [
+[
+"How Deliberation Happens: Enabling Deliberative Reason",
+"SIMON NIEMEYER y otros",
+2023,
+"American Political Science Review",
+"10.1017/s0003055423000023",
+83
+],
+[
+"The case for partisan motivated reasoning",
+"Daniel Williams",
+2023,
+"Synthese",
+"10.1007/s11229-023-04223-1",
+28
+],
+[
+"Decolonizing development economics: A critique of the late neoclassical reason",
+"Yahya M. Madra y otros",
+2025,
+"World Development",
+"10.1016/j.worlddev.2024.106875",
+9
+]
+],
+"causalidad": [
+[
+"Causal Panel Analysis under Parallel Trends: Lessons from a Large Reanalysis Study",
+"ALBERT CHIU y otros",
+2025,
+"American Political Science Review",
+"10.1017/s0003055425000243",
+30
+],
+[
+"The explanatory nature of constraints: Law-based, mathematical, and causal",
+"Lauren N. Ross",
+2023,
+"Synthese",
+"10.1007/s11229-023-04281-5",
+30
+],
+[
+"How natural resource rents, exports, and government resource revenues determine Genuine Savings: Causal evidence from oil, gas, and coal",
+"Charan van Krevel y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2024.106657",
+24
+]
+],
+"legitimidad": [
+[
+"How trust matters for the performance and legitimacy of regulatory regimes: The differential impact of watchful trust and good‐faith trust",
+"Koen Verhoest y otros",
+2024,
+"Regulation & Governance",
+"10.1111/rego.12596",
+40
+],
+[
+"Towards a multifaceted measure of perceived legitimacy of participatory governance",
+"Tessa Haesevoets y otros",
+2023,
+"Governance",
+"10.1111/gove.12800",
+31
+],
+[
+"State Support for Religion and Government Legitimacy in Christian-Majority Countries",
+"JONATHAN FOX y otros",
+2023,
+"American Political Science Review",
+"10.1017/s0003055422001320",
+30
+]
+],
+"complejidad": [
+[
+"Does economic complexity reduce the probability of a fiscal crisis?",
+"Jose E. Gomez-Gonzalez y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2023.106250",
+36
+],
+[
+"Public values and sector service delivery preferences: Public preferences on contracting from simple to complex human services",
+"Jaclyn Piatak y otros",
+2024,
+"Public Administration Review",
+"10.1111/puar.13794",
+31
+],
+[
+"Policy complexity and implementation performance in the European Union",
+"Maximilian Haag y otros",
+2024,
+"Regulation & Governance",
+"10.1111/rego.12580",
+28
+]
+],
+"discurso": [
+[
+"‘It will never be well with SARS’: A discourse analytic study of the #EndSARS protests on social media",
+"Sopuruchi Christian Aboh",
+2023,
+"Discourse & Society",
+"10.1177/09579265231200994",
+29
+],
+[
+"Generating reality and silencing debate: Synthetic data as discursive device",
+"Paula Helm y otros",
+2024,
+"Big Data & Society",
+"10.1177/20539517241249447",
+23
+],
+[
+"From criticism to conspiracies: The populist discourse of COVID-19 sceptics in Germany’s Querdenken community on Telegram",
+"Rémi Almodt",
+2023,
+"Discourse & Society",
+"10.1177/09579265231191971",
+22
+]
+],
+"verdad": [
+[
+"The Liar’s Dividend: Can Politicians Claim Misinformation to Evade Accountability?",
+"KAYLYN JACKSON SCHIFF y otros",
+2024,
+"American Political Science Review",
+"10.1017/s0003055423001454",
+60
+],
+[
+"Ground truth tracings (GTT): On the epistemic limits of machine learning",
+"Edward B Kang",
+2023,
+"Big Data & Society",
+"10.1177/20539517221146122",
+45
+],
+[
+"Inconvenient truths about logistic regression and the remedy of marginal effects",
+"Michael Howell‐Moroney",
+2023,
+"Public Administration Review",
+"10.1111/puar.13786",
+35
+]
+],
+"decolonialidad": [
+[
+"Artificial Intelligence in the Colonial Matrix of Power",
+"James Muldoon y otros",
+2023,
+"Philosophy & Technology",
+"10.1007/s13347-023-00687-8",
+162
+],
+[
+"An alternative planetary future? Digital sovereignty frameworks and the decolonial option",
+"Sebastián Lehuedé",
+2024,
+"Big Data & Society",
+"10.1177/20539517231221778",
+56
+],
+[
+"Critical data studies with Latin America: Theorizing beyond data colonialism",
+"Jonas C. L. Valente y otros",
+2024,
+"Big Data & Society",
+"10.1177/20539517241227875",
+47
+]
+],
+"cuidado": [
+[
+"Well-being costs of unpaid care: Gendered evidence from a contextualized time-use survey in India",
+"Aashima Sinha y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2023.106419",
+54
+],
+[
+"Care Ethics and the Future of Work: a Different Voice",
+"Madelaine Ley",
+2023,
+"Philosophy & Technology",
+"10.1007/s13347-022-00604-5",
+16
+],
+[
+"Do individual PES buyers care about additionality and free-riding? A choice experiment",
+"Oliver Frings y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.107944",
+14
+]
+],
+"resiliencia": [
+[
+"Explaining Ukraine's resilience to Russia's invasion: The role of local governance",
+"Maryna Rabinovych y otros",
+2023,
+"Governance",
+"10.1111/gove.12827",
+57
+],
+[
+"Urban resilience, digital technologies, and the economic recovery of a city from the pandemic",
+"Yonghua Zou",
+2023,
+"Public Administration Review",
+"10.1111/puar.13678",
+57
+],
+[
+"Governing the European Union's recovery and resilience facility: National ownership and performance‐based financing in theory and practice",
+"Jonathan Zeitlin y otros",
+2024,
+"Regulation & Governance",
+"10.1111/rego.12619",
+48
+]
+],
+"metodo": [
+[
+"Methodological lessons for negotiating power, political capabilities, and resilience in research on climate change responses",
+"Petra Tschakert y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2023.106247",
+47
+],
+[
+"Proposing a carbon emission responsibility allocation method with benchmark approach",
+"Yang Zhang y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.107971",
+45
+],
+[
+"A conceptual digital policy framework via mixed-methods approach: Navigating public value for value-driven digital transformation",
+"Joong-Yeup Lee y otros",
+2024,
+"Government Information Quarterly",
+"10.1016/j.giq.2024.101961",
+33
+]
+],
+"innovacion": [
+[
+"How does environmental regulation promote green technology innovation? Evidence from China's total emission control policy",
+"Zheming Yan y otros",
+2024,
+"Ecological Economics",
+"10.1016/j.ecolecon.2024.108137",
+204
+],
+[
+"Are smart cities green? The role of environmental and digital policies for Eco-innovation in China",
+"Despoina Filiou y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2023.106212",
+154
+],
+[
+"Toward circular economy: The impact of policy instruments on circular economy innovation for European small medium enterprises",
+"Qiuzhen Ren y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.107761",
+100
+]
+],
+"federalismo": [
+[
+"Is stress among street‐level bureaucrats associated with experiences of administrative burden among clients? A multilevel study of the Danish unemployment sector",
+"Kim Sass Mikkelsen y otros",
+2023,
+"Public Administration Review",
+"10.1111/puar.13673",
+48
+],
+[
+"Nothing but symbolic: Chinese new authoritarianism, smart government, and the challenge of multi-level governance",
+"Jun Zhang y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101880",
+38
+],
+[
+"How to promote AI in the US federal government: Insights from policy process frameworks",
+"Muhammad Salar Khan y otros",
+2024,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101908",
+32
+]
+],
+"narrativa": [
+[
+"Strategically constructed narratives on artificial intelligence: What stories are told in governmental artificial intelligence policies?",
+"Ali A. Guenduez y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101719",
+127
+],
+[
+"Leading digital transformation: A narrative perspective",
+"Jeppe Agger Nielsen y otros",
+2023,
+"Public Administration Review",
+"10.1111/puar.13721",
+50
+],
+[
+"Deconstructing substitution narratives: The case of bioeconomy innovations from the forest-based sector",
+"Alexandru Giurca y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.107753",
+45
+]
+],
+"entrelazamiento": [
+[
+"The world wide web of carbon: Toward a relational footprinting of information and communications technology's climate impacts",
+"Anne Pasek y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517231158994",
+50
+],
+[
+"Realizing quantum-safe information sharing: Implementation and adoption challenges and policy recommendations for quantum-safe transitions",
+"Ini Kong y otros",
+2024,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101884",
+41
+],
+[
+"Ethics of Quantum Computing: an Outline",
+"Luca M. Possati",
+2023,
+"Philosophy & Technology",
+"10.1007/s13347-023-00651-6",
+40
+]
+],
+"plataforma": [
+[
+"How platforms govern: Social regulation in digital capitalism",
+"Petter Törnberg",
+2023,
+"Big Data & Society",
+"10.1177/20539517231153808",
+131
+],
+[
+"Foundation models are platform models: Prompting and the political economy of AI",
+"Sarah Burkhardt y otros",
+2024,
+"Big Data & Society",
+"10.1177/20539517241247839",
+72
+],
+[
+"Digital transparency and citizen participation: Evidence from the online crowdsourcing platform of the City of Sacramento",
+"Boyuan Zhao y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101868",
+58
+]
+],
+"lenguaje": [
+[
+"AI as Agency Without Intelligence: on ChatGPT, Large Language Models, and Other Generative Models",
+"Luciano Floridi",
+2023,
+"Philosophy & Technology",
+"10.1007/s13347-023-00621-y",
+367
+],
+[
+"In Conversation with Artificial Intelligence: Aligning language Models with Human Values",
+"Atoosa Kasirzadeh y otros",
+2023,
+"Philosophy & Technology",
+"10.1007/s13347-023-00606-x",
+120
+],
+[
+"Structured like a language model: Analysing AI as an automated subject",
+"Liam Magee y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517231210273",
+43
+]
+],
+"hegemonia": [
+[
+"Reversion to the Mean, or Their Version of the Dream? Latino Voting in an Age of Populism",
+"BERNARD L. FRAGA y otros",
+2024,
+"American Political Science Review",
+"10.1017/s0003055424000406",
+45
+],
+[
+"Introduction “street‐level bureaucracy, populism, and democratic backsliding”",
+"Gabriela Spanghero Lotta y otros",
+2024,
+"Governance",
+"10.1111/gove.12906",
+29
+],
+[
+"Producing the disciplined English-speaking subjects: Language policing, development ideology, and English medium of instruction policy",
+"Prem Phyak",
+2023,
+"Language in Society",
+"10.1017/s0047404523000052",
+26
+]
+],
+"reconocimiento": [
+[
+"Under big brother's watchful eye: Cross-country attitudes toward facial recognition technology",
+"Genia Kostka y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101761",
+55
+],
+[
+"Should government chatbots behave like civil servants? The effect of chatbot identity characteristics on citizen experience",
+"Xuesong Li y otros",
+2024,
+"Government Information Quarterly",
+"10.1016/j.giq.2024.101957",
+38
+],
+[
+"Digital identity as platform-mediated surveillance",
+"Silvia Masiero",
+2023,
+"Big Data & Society",
+"10.1177/20539517221135176",
+36
+]
+],
+"red": [
+[
+"Modes of network governance revisited: Assessing their prevalence, promises, and limitations in the literature",
+"Steven van den Oord y otros",
+2023,
+"Public Administration Review",
+"10.1111/puar.13736",
+60
+],
+[
+"Strategies to advance the dream of integrated digital public service delivery in inter-organizational collaboration networks",
+"Stijn Wouters y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101779",
+50
+],
+[
+"Expansive and extractive networks of Web3",
+"Jathan Sadowski y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517231159629",
+36
+]
+],
+"hacienda": [
+[
+"Is there a fiscal resource curse? Resource rents, fiscal capacity and political institutions in developing economies",
+"Tania Masi y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2024.106532",
+40
+],
+[
+"The impossible love of fossil fuel companies for carbon taxes",
+"Alain Naef",
+2024,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.108045",
+33
+],
+[
+"AI: Friend or foe of fairness perceptions of the tax administration? A survey experiment on citizens' procedural fairness perceptions",
+"Anouk Decuypere y otros",
+2025,
+"Government Information Quarterly",
+"10.1016/j.giq.2024.102002",
+23
+]
+],
+"resistencia": [
+[
+"Administrative responses to democratic backsliding: When is bureaucratic resistance justified?",
+"Michael W. Bauer",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12567",
+51
+],
+[
+"The Effect of Protesters’ Gender on Public Reactions to Protests and Protest Repression",
+"MARTIN NAUNOV",
+2024,
+"American Political Science Review",
+"10.1017/s0003055424000133",
+29
+],
+[
+"Quiet resistance speaks: A global literature review of the politics of popular resistance to climate adaptation interventions",
+"Ana Maria Vargas Falla y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2023.106530",
+29
+]
+],
+"comunidad": [
+[
+"The role of evidence-based misogyny in antifeminist online communities of the ‘manosphere’",
+"Ann-Kathrin Rothermel",
+2023,
+"Big Data & Society",
+"10.1177/20539517221145671",
+64
+],
+[
+"AI as super-controversy: Eliciting AI and society controversies with an extended expert community in the UK",
+"Noortje Marres y otros",
+2024,
+"Big Data & Society",
+"10.1177/20539517241255103",
+41
+],
+[
+"Contested Killings: The Mobilizing Effects of Community Contact with Police Violence",
+"KEVIN T. MORRIS y otros",
+2023,
+"American Political Science Review",
+"10.1017/s0003055423000321",
+37
+]
+],
+"transparencia": [
+[
+"Dislocated accountabilities in the  “AI supply chain”: Modularity and developers’ notions of responsibility",
+"David Gray Widder y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517231177620",
+130
+],
+[
+"The politics of supply chain regulations: Towards foreign corporate accountability in the area of human rights and the environment?",
+"Maria‐Therese Gustafsson y otros",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12526",
+115
+],
+[
+"Hardening corporate accountability in commodity supply chains under the\n                    European Union\n                    Deforestation Regulation",
+"Laila Berning y otros",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12540",
+75
+]
+],
+"sostenibilidad": [
+[
+"Global plastic pollution, sustainable development, and plastic justice",
+"Peter Stoett y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2024.106756",
+165
+],
+[
+"Is digital transformation the Deus ex Machina towards sustainability transition of the European SMEs?",
+"Nikos Chatzistamoulou",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.107739",
+130
+],
+[
+"Gender equality and sustainable development: A cross-country study on women's contribution to the adoption of the climate-smart agriculture in Sub-Saharan Africa",
+"Chiara Perelli y otros",
+2024,
+"Ecological Economics",
+"10.1016/j.ecolecon.2024.108145",
+121
+]
+],
+"cooperacion": [
+[
+"A shift in paradigm? Collaborative public administration in the context of national digitalization strategies",
+"Gerhard Hammerschmid y otros",
+2023,
+"Governance",
+"10.1111/gove.12778",
+60
+],
+[
+"Designing boundary resources in digital government platforms for collaborative service innovation",
+"Yiwei Gong y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101777",
+58
+],
+[
+"Strategies to advance the dream of integrated digital public service delivery in inter-organizational collaboration networks",
+"Stijn Wouters y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101779",
+50
+]
+],
+"posibilidad": [
+[
+"AI adoption and diffusion in public administration: A systematic literature review and future research agenda",
+"Rohit Madan y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101774",
+509
+],
+[
+"Circular economy for resource security in the European Union (EU): Case study, research framework, and future directions",
+"Brian Baldassarre",
+2025,
+"Ecological Economics",
+"10.1016/j.ecolecon.2024.108345",
+91
+],
+[
+"Indigenous peoples and artificial intelligence: A systematic review and future directions",
+"Maneesha Perera y otros",
+2025,
+"Big Data & Society",
+"10.1177/20539517251349170",
+64
+]
+],
+"opinion": [
+[
+"Government Digital Transformation: Understanding the Role of Government Social Media",
+"Yun-Peng Yuan y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101775",
+127
+],
+[
+"Filter Bubbles and the Unfeeling: How AI for Social Media Can Foster Extremism and Polarization",
+"Ermelinda Rodilosso",
+2024,
+"Philosophy & Technology",
+"10.1007/s13347-024-00758-4",
+65
+],
+[
+"Toxic Speech and Limited Demand for Content Moderation on Social Media",
+"FRANZISKA PRADEL y otros",
+2024,
+"American Political Science Review",
+"10.1017/s000305542300134x",
+59
+]
+],
+"diseno": [
+[
+"Integrated policymaking: Institutional designs for implementing the sustainable development goals (SDGs)",
+"Anita Breuer y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2023.106317",
+106
+],
+[
+"Designing boundary resources in digital government platforms for collaborative service innovation",
+"Yiwei Gong y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101777",
+58
+],
+[
+"Leadership and institutional design in collaborative government digitalisation: Evidence from Belgium, Denmark, Estonia, Germany, and the UK",
+"Jessica Breaugh y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101788",
+49
+]
+],
+"poder": [
+[
+"Artificial Intelligence in the Colonial Matrix of Power",
+"James Muldoon y otros",
+2023,
+"Philosophy & Technology",
+"10.1007/s13347-023-00687-8",
+162
+],
+[
+"The power of wind: The global wind energy industry's successes and failures",
+"Oliver Summerfield-Ryan y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.107841",
+81
+],
+[
+"Methodological lessons for negotiating power, political capabilities, and resilience in research on climate change responses",
+"Petra Tschakert y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2023.106247",
+47
+]
+],
+"incertidumbre": [
+[
+"Trustworthy artificial intelligence and the European Union\n                    AI\n                    act: On the conflation of trustworthiness and acceptability of risk",
+"Johann Laux y otros",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12512",
+401
+],
+[
+"European\n                    artificial intelligence\n                    “trusted throughout the world”: Risk‐based regulation and the fashioning of a competitive common AI market",
+"Regine Paul",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12563",
+55
+],
+[
+"Understanding user interactions and perceptions of AI risk in Singapore",
+"Taberez Ahmed Neyazi y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517231213823",
+40
+]
+],
+"ciudad": [
+[
+"Are smart cities green? The role of environmental and digital policies for Eco-innovation in China",
+"Despoina Filiou y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2023.106212",
+154
+],
+[
+"Barriers to artificial intelligence adoption in smart cities: A systematic literature review and research agenda",
+"Amal Ben Rjab y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101814",
+101
+],
+[
+"Smart cities & citizen discontent: A systematic review of the literature",
+"Anouk van Twist y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101799",
+99
+]
+],
+"confianza": [
+[
+"Trustworthy artificial intelligence and the European Union\n                    AI\n                    act: On the conflation of trustworthiness and acceptability of risk",
+"Johann Laux y otros",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12512",
+401
+],
+[
+"‘Just like I thought’: Street‐level bureaucrats trust\n                    AI\n                    recommendations if they confirm their professional judgment",
+"Friso Selten y otros",
+2023,
+"Public Administration Review",
+"10.1111/puar.13602",
+137
+],
+[
+"Do citizens trust trustworthy artificial intelligence? Experimental evidence on the limits of ethical AI measures in government",
+"Bjorn Kleizen y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101834",
+86
+]
+],
+"desigualdad": [
+[
+"Impact of energy poverty on public health: A non-linear study from an international perspective",
+"Chien-Chiang Lee y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2023.106444",
+108
+],
+[
+"Capitalism and extreme poverty: A global analysis of real wages, human height, and mortality since the long 16th century",
+"Dylan Sullivan y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2022.106026",
+78
+],
+[
+"Does economic growth reduce multidimensional poverty? Evidence from low- and middle-income countries",
+"P. Balasubramanian y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2022.106119",
+70
+]
+],
+"justicia": [
+[
+"Global plastic pollution, sustainable development, and plastic justice",
+"Peter Stoett y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2024.106756",
+165
+],
+[
+"Environmental justice and green innovation: A quasi-natural experiment based on the establishment of environmental courts in China",
+"Xiulin Qi y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2022.107700",
+86
+],
+[
+"Beyond social equity: Talking social justice in public administration",
+"Camilla Stivers y otros",
+2023,
+"Public Administration Review",
+"10.1111/puar.13620",
+77
+]
+],
+"mercado": [
+[
+"Impacts of the Russian invasion of Ukraine on the global wheat market",
+"Stephen Devadoss y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2023.106396",
+81
+],
+[
+"The labor market integration of Syrian refugees in Turkey",
+"Murat Demirci y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2022.106138",
+57
+],
+[
+"European\n                    artificial intelligence\n                    “trusted throughout the world”: Risk‐based regulation and the fashioning of a competitive common AI market",
+"Regine Paul",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12563",
+55
+]
+],
+"eleccion": [
+[
+"Citizen preferences and government chatbot social characteristics: Evidence from a discrete choice experiment",
+"Jingrui Ju y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101785",
+71
+],
+[
+"International expansion of renewable energy capacities: The role of innovation and choice of policy instruments",
+"Erik Hille y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2022.107658",
+52
+],
+[
+"Incentives, Rewards or Both in Payments for Ecosystem Services: Drawing a Link Between Farmers' Preferences and Biodiversity Levels",
+"Carolin Canessa y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.107954",
+49
+]
+],
+"instituciones": [
+[
+"Integrated policymaking: Institutional designs for implementing the sustainable development goals (SDGs)",
+"Anita Breuer y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2023.106317",
+106
+],
+[
+"Institutional factors driving citizen perceptions of AI in government: Evidence from a survey experiment on policing",
+"Kaylyn Jackson Schiff y otros",
+2023,
+"Public Administration Review",
+"10.1111/puar.13754",
+76
+],
+[
+"Institutional challenges in agile adoption: Evidence from a public sector IT project",
+"David Baxter y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101858",
+68
+]
+],
+"desarrollo": [
+[
+"The impacts of armed conflict on human development: A review of the literature",
+"Paola Vesco y otros",
+2025,
+"World Development",
+"10.1016/j.worlddev.2024.106806",
+131
+],
+[
+"Gender equality and sustainable development: A cross-country study on women's contribution to the adoption of the climate-smart agriculture in Sub-Saharan Africa",
+"Chiara Perelli y otros",
+2024,
+"Ecological Economics",
+"10.1016/j.ecolecon.2024.108145",
+121
+],
+[
+"Ecologically unequal exchange and uneven development patterns along global value chains",
+"Jeffrey Althouse y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2023.106308",
+78
+]
+],
+"ley": [
+[
+"Automation bias in public administration – an interdisciplinary perspective from law and psychology",
+"Hannah Ruschemeier y otros",
+2024,
+"Government Information Quarterly",
+"10.1016/j.giq.2024.101953",
+63
+],
+[
+"Regulating for trust: Can law establish trust in artificial intelligence?",
+"Aurelia Tamò‐Larrieux y otros",
+2023,
+"Regulation & Governance",
+"10.1111/rego.12568",
+55
+],
+[
+"Web scraping for research: Legal, ethical, institutional, and scientific considerations",
+"Megan A Brown y otros",
+2025,
+"Big Data & Society",
+"10.1177/20539517251381686",
+53
+]
+],
+"conflicto": [
+[
+"The impacts of armed conflict on human development: A review of the literature",
+"Paola Vesco y otros",
+2025,
+"World Development",
+"10.1016/j.worlddev.2024.106806",
+131
+],
+[
+"Patterns of Affective Polarization toward Parties and Leaders across the Democratic World",
+"ANDRES REILJAN y otros",
+2023,
+"American Political Science Review",
+"10.1017/s0003055423000485",
+97
+],
+[
+"Filter Bubbles and the Unfeeling: How AI for Social Media Can Foster Extremism and Polarization",
+"Ermelinda Rodilosso",
+2024,
+"Philosophy & Technology",
+"10.1007/s13347-024-00758-4",
+65
+]
+],
+"territorio": [
+[
+"Adoption and intensity of agricultural mechanization and their impact on non-farm employment of rural women",
+"Wanglin Ma y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2023.106434",
+80
+],
+[
+"Regional competition, rural pollution haven and environmental injustice in China",
+"Cong Zhang y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2022.107669",
+72
+],
+[
+"The ecosystem approach to agricultural value chain finance: A framework for rural credit",
+"Roberto Villalba y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2022.106177",
+62
+]
+],
+"valor": [
+[
+"The dynamics of AI capability and its influence on public value creation of AI within public administration",
+"Colin van Noordt y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101860",
+135
+],
+[
+"Digitalization, positioning in global value chain and carbon emissions embodied in exports: Evidence from global manufacturing production-based emissions",
+"Yongming Huang y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2022.107674",
+124
+],
+[
+"In Conversation with Artificial Intelligence: Aligning language Models with Human Values",
+"Atoosa Kasirzadeh y otros",
+2023,
+"Philosophy & Technology",
+"10.1007/s13347-023-00606-x",
+120
+]
+],
+"estado": [
+[
+"The Guardian State: Strengthening the public service against democratic backsliding",
+"Kutsal Yesilkagit y otros",
+2024,
+"Public Administration Review",
+"10.1111/puar.13808",
+122
+],
+[
+"Strategies of Green Industrial Policy: How States Position Firms in Global Supply Chains",
+"BENTLEY B. ALLAN y otros",
+2024,
+"American Political Science Review",
+"10.1017/s0003055424000364",
+74
+],
+[
+"Virtual state, where are you? A literature review, framework and agenda for failed digital transformation",
+"Shirley Kempeneer y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517231160528",
+51
+]
+],
+"trabajo": [
+[
+"The problem with annotation. Human labour and outsourcing between France and Madagascar",
+"Clément Le Ludec y otros",
+2023,
+"Big Data & Society",
+"10.1177/20539517231188723",
+92
+],
+[
+"Adoption and intensity of agricultural mechanization and their impact on non-farm employment of rural women",
+"Wanglin Ma y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2023.106434",
+80
+],
+[
+"Norms that matter: Exploring the distribution of women’s work between income generation, expenditure-saving and unpaid domestic responsibilities in India",
+"Ashwini Deshpande y otros",
+2024,
+"World Development",
+"10.1016/j.worlddev.2023.106435",
+73
+]
+],
+"conocimiento": [
+[
+"Stakeholder engagement in the co-production of knowledge for environmental decision-making",
+"Andrea K. Gerlak y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2023.106336",
+113
+],
+[
+"Deepfakes and the epistemic apocalypse",
+"Joshua Habgood-Coote",
+2023,
+"Synthese",
+"10.1007/s11229-023-04097-3",
+62
+],
+[
+"The AI-mediated communication dilemma: epistemic trust, social media, and the challenge of generative artificial intelligence",
+"Siavosh Sahebi y otros",
+2025,
+"Synthese",
+"10.1007/s11229-025-04963-2",
+58
+]
+],
+"burocracia": [
+[
+"‘Just like I thought’: Street‐level bureaucrats trust\n                    AI\n                    recommendations if they confirm their professional judgment",
+"Friso Selten y otros",
+2023,
+"Public Administration Review",
+"10.1111/puar.13602",
+137
+],
+[
+"The Guardian State: Strengthening the public service against democratic backsliding",
+"Kutsal Yesilkagit y otros",
+2024,
+"Public Administration Review",
+"10.1111/puar.13808",
+122
+],
+[
+"Administrative exclusion in the infrastructure‐level bureaucracy: The case of the Dutch daycare benefit scandal",
+"Rik Peeters y otros",
+2023,
+"Public Administration Review",
+"10.1111/puar.13615",
+97
+]
+],
+"ciudadania": [
+[
+"A systematic analysis of digital tools for citizen participation",
+"Bokyong Shin y otros",
+2024,
+"Government Information Quarterly",
+"10.1016/j.giq.2024.101954",
+139
+],
+[
+"Searching for inclusive artificial intelligence for social good: Participatory governance and policy recommendations for making AI more inclusive and benign for society",
+"M. Jae Moon",
+2023,
+"Public Administration Review",
+"10.1111/puar.13648",
+105
+],
+[
+"Smart cities & citizen discontent: A systematic review of the literature",
+"Anouk van Twist y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101799",
+99
+]
+],
+"virtud": [
+[
+"Artificial Intelligence (AI) in Islamic Ethics: Towards Pluralist Ethical Benchmarking for AI",
+"Ezieddin Elmahjub",
+2023,
+"Philosophy & Technology",
+"10.1007/s13347-023-00668-x",
+99
+],
+[
+"Do citizens trust trustworthy artificial intelligence? Experimental evidence on the limits of ethical AI measures in government",
+"Bjorn Kleizen y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101834",
+86
+],
+[
+"The emergence of artificial intelligence ethics auditing",
+"Daniel S Schiff y otros",
+2024,
+"Big Data & Society",
+"10.1177/20539517241299732",
+69
+]
+],
+"cambio": [
+[
+"The impact of legacy systems on digital transformation in European public administration: Lesson learned from a multi case analysis",
+"Zahir Irani y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101784",
+145
+],
+[
+"Is digital transformation the Deus ex Machina towards sustainability transition of the European SMEs?",
+"Nikos Chatzistamoulou",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.107739",
+130
+],
+[
+"Government Digital Transformation: Understanding the Role of Government Social Media",
+"Yun-Peng Yuan y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101775",
+127
+]
+],
+"clima": [
+[
+"Digitalization, positioning in global value chain and carbon emissions embodied in exports: Evidence from global manufacturing production-based emissions",
+"Yongming Huang y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2022.107674",
+124
+],
+[
+"The impacts of household structure transitions on household carbon emissions in China",
+"Yimeng Zhang y otros",
+2023,
+"Ecological Economics",
+"10.1016/j.ecolecon.2022.107734",
+116
+],
+[
+"How to Get Coal Country to Vote for Climate Policy: The Effect of a “Just Transition Agreement” on Spanish Election Results",
+"DIANE BOLET y otros",
+2023,
+"American Political Science Review",
+"10.1017/s0003055423001235",
+88
+]
+],
+"informacion": [
+[
+"Data infrastructure studies on an unequal planet",
+"Patrick Brodie",
+2023,
+"Big Data & Society",
+"10.1177/20539517231182402",
+96
+],
+[
+"Trends and challenges of e-government chatbots: Advances in exploring open government data and citizen participation content",
+"María E. Cortés-Cediel y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2023.101877",
+90
+],
+[
+"Machine learning and the politics  of synthetic data",
+"Benjamin N Jacobsen",
+2023,
+"Big Data & Society",
+"10.1177/20539517221145372",
+88
+]
+],
+"naturaleza": [
+[
+"How does environmental regulation promote green technology innovation? Evidence from China's total emission control policy",
+"Zheming Yan y otros",
+2024,
+"Ecological Economics",
+"10.1016/j.ecolecon.2024.108137",
+204
+],
+[
+"Unlocking “lock-in” and path dependency: A review across disciplines and socio-environmental contexts",
+"Jenny E. Goldstein y otros",
+2023,
+"World Development",
+"10.1016/j.worlddev.2022.106116",
+184
+],
+[
+"Impact of industrial intelligence on green total factor productivity: The indispensability of the environmental system",
+"Siying Yang y otros",
+2024,
+"Ecological Economics",
+"10.1016/j.ecolecon.2023.108021",
+131
+]
+],
+"algoritmo": [
+[
+"AI adoption and diffusion in public administration: A systematic literature review and future research agenda",
+"Rohit Madan y otros",
+2023,
+"Government Information Quarterly",
+"10.1016/j.giq.2022.101774",
+509
+],
+[
+"AI as Agency Without Intelligence: on ChatGPT, Large Language Models, and Other Generative Models",
+"Luciano Floridi",
+2023,
+"Philosophy & Technology",
+"10.1007/s13347-023-00621-y",
+367
+],
+[
+"The uncontroversial ‘thingness’ of AI",
+"Lucy Suchman",
+2023,
+"Big Data & Society",
+"10.1177/20539517231206794",
+250
+]
+]
+},
+"fecha": "2026-12-29"
+}

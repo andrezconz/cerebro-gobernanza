@@ -1,0 +1,4374 @@
+{
+ "res": {
+  "conceptos": [
+   0.787,
+   0.253,
+   0.132,
+   0.763,
+   0.809,
+   0.21,
+   0.295
+  ],
+  "fama": [
+   0.68,
+   0.133,
+   0.068,
+   0.651,
+   0.707,
+   0.102,
+   0.165
+  ],
+  "logística": [
+   0.931,
+   0.43,
+   0.176,
+   0.92,
+   0.942,
+   0.382,
+   0.477
+  ],
+  "XGBoost": [
+   0.924,
+   0.424,
+   0.207,
+   0.912,
+   0.934,
+   0.378,
+   0.472
+  ],
+  "XGBoost sin fama ni lecturas": [
+   0.887,
+   0.357,
+   0.177,
+   0.871,
+   0.901,
+   0.311,
+   0.403
+  ]
+ },
+ "n_train": 505,
+ "n_test": 310,
+ "imp": [
+  [
+   "años entre obras",
+   0.212
+  ],
+  [
+   "afinidad entre las dos regiones",
+   0.182
+  ],
+  [
+   "veces que ya fue leído",
+   0.119
+  ],
+  [
+   "parecido de conceptos",
+   0.117
+  ],
+  [
+   "afinidad entre las dos áreas",
+   0.095
+  ],
+  [
+   "misma región",
+   0.093
+  ],
+  [
+   "misma área",
+   0.081
+  ],
+  [
+   "misma pregunta",
+   0.037
+  ],
+  [
+   "conceptos en común",
+   0.029
+  ],
+  [
+   "parecido de las posturas",
+   0.022
+  ],
+  [
+   "lecturas en común",
+   0.014
+  ]
+ ],
+ "inter": [
+  [
+   "afinidad entre las dos regiones",
+   "años entre obras",
+   0.039,
+   [
+    [
+     0.111,
+     0.024
+    ],
+    [
+     0.165,
+     0.074
+    ]
+   ]
+  ],
+  [
+   "afinidad entre las dos regiones",
+   "misma región",
+   0.029,
+   [
+    [
+     0.041,
+     0.199
+    ],
+    [
+     0.102,
+     0.138
+    ]
+   ]
+  ],
+  [
+   "afinidad entre las dos áreas",
+   "parecido de conceptos",
+   0.014,
+   [
+    [
+     0.01,
+     0.163
+    ],
+    [
+     0.067,
+     0.421
+    ]
+   ]
+  ],
+  [
+   "afinidad entre las dos regiones",
+   "veces que ya fue leído",
+   0.012,
+   [
+    [
+     0.051,
+     0.135
+    ],
+    [
+     0.063,
+     0.224
+    ]
+   ]
+  ],
+  [
+   "veces que ya fue leído",
+   "años entre obras",
+   0.011,
+   [
+    [
+     0.093,
+     0.011
+    ],
+    [
+     0.298,
+     0.118
+    ]
+   ]
+  ],
+  [
+   "afinidad entre las dos áreas",
+   "años entre obras",
+   0.011,
+   [
+    [
+     0.049,
+     0.017
+    ],
+    [
+     0.221,
+     0.08
+    ]
+   ]
+  ],
+  [
+   "afinidad entre las dos regiones",
+   "afinidad entre las dos áreas",
+   0.01,
+   [
+    [
+     0.031,
+     0.113
+    ],
+    [
+     0.036,
+     0.193
+    ]
+   ]
+  ],
+  [
+   "años entre obras",
+   "parecido de conceptos",
+   0.01,
+   [
+    [
+     0.044,
+     0.438
+    ],
+    [
+     0.03,
+     0.143
+    ]
+   ]
+  ]
+ ],
+ "omis": [
+  [
+   "whumboldt",
+   "grimm",
+   0.977
+  ],
+  [
+   "halliday",
+   "saussure",
+   0.973
+  ],
+  [
+   "dpecaut",
+   "weber",
+   0.971
+  ],
+  [
+   "kristeva",
+   "saussure",
+   0.97
+  ],
+  [
+   "geertz",
+   "boas",
+   0.969
+  ],
+  [
+   "skocpol",
+   "weber",
+   0.967
+  ],
+  [
+   "ochs",
+   "hymes",
+   0.966
+  ],
+  [
+   "lasswell",
+   "lippmann",
+   0.964
+  ],
+  [
+   "vandijk",
+   "foucault",
+   0.963
+  ],
+  [
+   "krenak",
+   "kopenawa",
+   0.962
+  ],
+  [
+   "fleck",
+   "mannheim",
+   0.96
+  ],
+  [
+   "wigner",
+   "einstein",
+   0.96
+  ],
+  [
+   "harding",
+   "husserl",
+   0.959
+  ],
+  [
+   "taleb",
+   "holling",
+   0.959
+  ],
+  [
+   "dussel",
+   "fanon",
+   0.959
+  ],
+  [
+   "benedict",
+   "sapir",
+   0.958
+  ],
+  [
+   "aguilargil",
+   "cesaire",
+   0.958
+  ],
+  [
+   "tarski",
+   "godel",
+   0.958
+  ],
+  [
+   "haraway",
+   "husserl",
+   0.958
+  ],
+  [
+   "ricardo",
+   "say",
+   0.957
+  ],
+  [
+   "wodak",
+   "foucault",
+   0.956
+  ],
+  [
+   "davidson",
+   "gadamer",
+   0.956
+  ],
+  [
+   "hymes",
+   "sapir",
+   0.956
+  ],
+  [
+   "mariana",
+   "laboetie",
+   0.956
+  ]
+ ],
+ "areas": [
+  [
+   "paz",
+   "weber",
+   0.961
+  ],
+  [
+   "said",
+   "husserl",
+   0.955
+  ],
+  [
+   "laclau",
+   "habermas",
+   0.953
+  ],
+  [
+   "wigner",
+   "husserl",
+   0.952
+  ],
+  [
+   "march",
+   "austin",
+   0.951
+  ],
+  [
+   "mhmoore",
+   "weber",
+   0.927
+  ],
+  [
+   "gilligan",
+   "levinas",
+   0.923
+  ],
+  [
+   "hymes",
+   "durkheim",
+   0.921
+  ],
+  [
+   "zuboff",
+   "foucault",
+   0.918
+  ],
+  [
+   "dworkin",
+   "freud",
+   0.916
+  ],
+  [
+   "falsborda",
+   "kuhn",
+   0.916
+  ],
+  [
+   "tamale",
+   "cesaire",
+   0.915
+  ],
+  [
+   "mamdani",
+   "foucault",
+   0.913
+  ],
+  [
+   "aulloa",
+   "habermas",
+   0.908
+  ],
+  [
+   "hwhite",
+   "benjamin",
+   0.904
+  ],
+  [
+   "geertz",
+   "saussure",
+   0.902
+  ],
+  [
+   "bohr",
+   "wjames",
+   0.9
+  ],
+  [
+   "aghosh",
+   "latour",
+   0.899
+  ],
+  [
+   "schelling_t",
+   "spencer",
+   0.897
+  ],
+  [
+   "zharris",
+   "carnap",
+   0.893
+  ],
+  [
+   "cabral",
+   "heidegger",
+   0.884
+  ],
+  [
+   "granovetter",
+   "hayek",
+   0.881
+  ],
+  [
+   "vaswani",
+   "firth",
+   0.879
+  ],
+  [
+   "savage",
+   "keynes",
+   0.877
+  ]
+ ],
+ "ajuste": [
+  250,
+  3
+ ],
+ "prop": {
+  "whumboldt": [
+   "grimm",
+   "aristoteles",
+   "nebrija"
+  ],
+  "halliday": [
+   "saussure",
+   "kristeva",
+   "jakobson"
+  ],
+  "dpecaut": [
+   "weber",
+   "cardoso",
+   "camilotorres"
+  ],
+  "kristeva": [
+   "saussure",
+   "hjelmslev",
+   "firth"
+  ],
+  "geertz": [
+   "boas",
+   "benedict",
+   "saussure"
+  ],
+  "skocpol": [
+   "weber",
+   "kuhn",
+   "lenin"
+  ],
+  "lotman": [
+   "saussure",
+   "greimas",
+   "kristeva"
+  ],
+  "eco": [
+   "saussure",
+   "barthes",
+   "hjelmslev"
+  ],
+  "ochs": [
+   "hymes",
+   "sapir",
+   "benedict"
+  ],
+  "lasswell": [
+   "lippmann",
+   "ortega",
+   "wilson"
+  ],
+  "vandijk": [
+   "foucault",
+   "fairclough",
+   "habermas"
+  ],
+  "krenak": [
+   "kopenawa",
+   "bcaceres",
+   "mariategui"
+  ],
+  "paz": [
+   "weber",
+   "saussure",
+   "heidegger"
+  ],
+  "fleck": [
+   "mannheim",
+   "dewey",
+   "einstein"
+  ],
+  "wigner": [
+   "einstein",
+   "husserl",
+   "bohr"
+  ],
+  "harding": [
+   "husserl",
+   "putnam_h",
+   "lasswell"
+  ],
+  "taleb": [
+   "holling",
+   "lorenz",
+   "savage"
+  ],
+  "dussel": [
+   "fanon",
+   "cesaire",
+   "adorno"
+  ],
+  "benedict": [
+   "sapir",
+   "durkheim",
+   "morgan"
+  ],
+  "aguilargil": [
+   "cesaire",
+   "mignolo",
+   "fanon"
+  ],
+  "tarski": [
+   "godel",
+   "wjames",
+   "cantor"
+  ],
+  "haraway": [
+   "husserl",
+   "merleau",
+   "harding"
+  ],
+  "ricardo": [
+   "say",
+   "turgot",
+   "quesnay"
+  ],
+  "wodak": [
+   "foucault",
+   "gramsci",
+   "mouffe"
+  ],
+  "davidson": [
+   "gadamer",
+   "heidegger",
+   "benjamin"
+  ],
+  "hymes": [
+   "sapir",
+   "benedict",
+   "durkheim"
+  ],
+  "mariana": [
+   "laboetie",
+   "bodin",
+   "aristoteles"
+  ],
+  "bobbio": [
+   "hart",
+   "freud",
+   "aristoteles"
+  ],
+  "castrogomez": [
+   "mignolo",
+   "husserl",
+   "merleau"
+  ],
+  "said": [
+   "husserl",
+   "collingwood",
+   "kuhn"
+  ],
+  "narino": [
+   "miranda",
+   "kant",
+   "hamilton"
+  ],
+  "finetti": [
+   "heisenberg",
+   "born",
+   "savage"
+  ],
+  "bengio": [
+   "salton",
+   "turing",
+   "wiener"
+  ],
+  "laclau": [
+   "habermas",
+   "hall",
+   "foucault"
+  ],
+  "fukuyama": [
+   "rhodes",
+   "bgpeters",
+   "bull"
+  ],
+  "march": [
+   "austin",
+   "hart",
+   "gramsci"
+  ],
+  "esorensen": [
+   "lefort",
+   "pateman",
+   "foucault"
+  ],
+  "jpierre": [
+   "stoker",
+   "rhodes",
+   "bgpeters"
+  ],
+  "danaher": [
+   "habermas",
+   "foucault",
+   "platon"
+  ],
+  "bender": [
+   "labov",
+   "oneil",
+   "bengio"
+  ],
+  "lewis_a": [
+   "prebisch",
+   "marx",
+   "keynes"
+  ],
+  "wheeler": [
+   "everett",
+   "vonfoerster",
+   "heisenberg"
+  ],
+  "mgarciav": [
+   "hart",
+   "bello",
+   "mockus"
+  ],
+  "bgpeters": [
+   "vostrom",
+   "jpierre",
+   "rhodes"
+  ],
+  "medina": [
+   "wiener",
+   "foucault",
+   "rhodes"
+  ],
+  "collingwood": [
+   "husserl",
+   "bachelard",
+   "boas"
+  ],
+  "ngugi": [
+   "cesaire",
+   "camus",
+   "achebe"
+  ],
+  "badiou": [
+   "heidegger",
+   "gadamer",
+   "bergson"
+  ],
+  "minsky": [
+   "schumpeter",
+   "knight",
+   "akerlof"
+  ],
+  "rhodes": [
+   "vostrom",
+   "deleuze",
+   "foucault"
+  ],
+  "swanson": [
+   "vonfoerster",
+   "wiener",
+   "shannon"
+  ],
+  "lipsky": [
+   "wildavsky",
+   "lindblom",
+   "weber"
+  ],
+  "waltz": [
+   "morgenthau",
+   "maquiavelo",
+   "foucault"
+  ],
+  "fajardo": [
+   "mariategui",
+   "aulloa",
+   "escobar"
+  ],
+  "savage": [
+   "born",
+   "keynes",
+   "condorcet"
+  ],
+  "aguilarv": [
+   "oszlak",
+   "rhodes",
+   "jpierre"
+  ],
+  "hajer": [
+   "gramsci",
+   "habermas",
+   "fairclough"
+  ],
+  "amolano": [
+   "falsborda",
+   "lefebvre",
+   "hall"
+  ],
+  "ansell": [
+   "ostrom",
+   "putnam_r",
+   "rhardin"
+  ],
+  "shackle": [
+   "sartre",
+   "heisenberg",
+   "marx"
+  ],
+  "celsofurtado": [
+   "lewis_a",
+   "keynes",
+   "marx"
+  ],
+  "kimmerer": [
+   "leopold",
+   "foucault",
+   "hardin"
+  ],
+  "varela": [
+   "husserl",
+   "bohr",
+   "wigner"
+  ],
+  "kuhn": [
+   "husserl",
+   "dewey",
+   "marx"
+  ],
+  "biermann": [
+   "rhodes",
+   "latour",
+   "foucault"
+  ],
+  "lugones": [
+   "fanon",
+   "cesaire",
+   "foucault"
+  ],
+  "vaswani": [
+   "salton",
+   "hinton",
+   "firth"
+  ],
+  "mudimbe": [
+   "husserl",
+   "derrida",
+   "aristoteles"
+  ],
+  "mikolov": [
+   "hinton",
+   "salton",
+   "turing"
+  ],
+  "chang": [
+   "rostow",
+   "marx",
+   "keynes"
+  ],
+  "eanderson": [
+   "foucault",
+   "byungchul",
+   "pettit"
+  ],
+  "pufendorf": [
+   "suarez",
+   "vitoria",
+   "tomas"
+  ],
+  "dworkin": [
+   "fuller",
+   "freud",
+   "kelsen"
+  ],
+  "merton": [
+   "weber",
+   "spencer",
+   "einstein"
+  ],
+  "maturana": [
+   "everett",
+   "wigner",
+   "bohr"
+  ],
+  "bertalanffy": [
+   "ashby",
+   "spencer",
+   "wiener"
+  ],
+  "bresser": [
+   "oszlak",
+   "celsofurtado",
+   "weber"
+  ],
+  "levinas": [
+   "sartre",
+   "weil",
+   "kojeve"
+  ],
+  "kripke": [
+   "wjames",
+   "heidegger",
+   "peirce"
+  ],
+  "mhmoore": [
+   "weber",
+   "marx",
+   "simon"
+  ],
+  "cwalsh": [
+   "foucault",
+   "fanon",
+   "mignolo"
+  ],
+  "nbostrom": [
+   "stengers",
+   "foucault",
+   "ravetz"
+  ],
+  "svampa": [
+   "latour",
+   "quijano",
+   "falsborda"
+  ],
+  "akerlof": [
+   "hayek",
+   "shannon",
+   "keynes"
+  ],
+  "bello": [
+   "santander",
+   "alfonsox",
+   "beccaria"
+  ],
+  "torfing": [
+   "kooiman",
+   "stoker",
+   "hooghe"
+  ],
+  "dahl": [
+   "arendt",
+   "arnstein",
+   "rousseau"
+  ],
+  "busemeyer": [
+   "kahneman",
+   "wheeler",
+   "savage"
+  ],
+  "mann": [
+   "foucault",
+   "elias",
+   "crozier"
+  ],
+  "gilligan": [
+   "levinas",
+   "marx",
+   "freud"
+  ],
+  "greimas": [
+   "saussure",
+   "jakobson",
+   "firth"
+  ],
+  "tito_livio": [
+   "salustio",
+   "tucidides",
+   "ciceron"
+  ],
+  "ranciere": [
+   "foucault",
+   "habermas",
+   "kojeve"
+  ],
+  "simmel": [
+   "spencer",
+   "marx",
+   "addams"
+  ],
+  "fairclough": [
+   "habermas",
+   "popper",
+   "saussure"
+  ],
+  "deutsch_d": [
+   "wheeler",
+   "foucault",
+   "zeilinger"
+  ],
+  "segato": [
+   "cesaire",
+   "foucault",
+   "illich"
+  ],
+  "bcaceres": [
+   "aulloa",
+   "kopenawa",
+   "falsborda"
+  ],
+  "balibar": [
+   "foucault",
+   "beauvoir",
+   "hegel"
+  ],
+  "nunez": [
+   "bolivar",
+   "narino",
+   "miranda"
+  ],
+  "quijano": [
+   "cesaire",
+   "weber",
+   "foucault"
+  ],
+  "zuboff": [
+   "foucault",
+   "weber",
+   "castells"
+  ],
+  "firth": [
+   "saussure",
+   "hjelmslev",
+   "whorf"
+  ],
+  "falsborda": [
+   "kuhn",
+   "fleck",
+   "mariategui"
+  ],
+  "pearl": [
+   "shannon",
+   "bengio",
+   "wiener"
+  ],
+  "tamale": [
+   "cesaire",
+   "lugones",
+   "fanon"
+  ],
+  "barabasi": [
+   "prigogine",
+   "kauffman",
+   "holland"
+  ],
+  "whorf": [
+   "husserl",
+   "bohr",
+   "frege"
+  ],
+  "lakatos": [
+   "husserl",
+   "bachelard",
+   "horkheimer"
+  ],
+  "descola": [
+   "foucault",
+   "heidegger",
+   "husserl"
+  ],
+  "marshall": [
+   "marx",
+   "walras",
+   "say"
+  ],
+  "feynman": [
+   "vonneumann",
+   "heisenberg",
+   "savage"
+  ],
+  "tversky": [
+   "vonneumann",
+   "ramsey",
+   "finetti"
+  ],
+  "mamdani": [
+   "foucault",
+   "rousseau",
+   "platon"
+  ],
+  "mises": [
+   "walras",
+   "marx",
+   "marshall"
+  ],
+  "wiredu": [
+   "habermas",
+   "derrida",
+   "wittgenstein"
+  ],
+  "mignolo": [
+   "falsborda",
+   "cesaire",
+   "fanon"
+  ],
+  "salton": [
+   "turing",
+   "shannon",
+   "wiener"
+  ],
+  "meadows": [
+   "wiener",
+   "vonfoerster",
+   "ashby"
+  ],
+  "jjacobs": [
+   "spencer",
+   "addams",
+   "weber"
+  ],
+  "fung": [
+   "dahl",
+   "foucault",
+   "hobbes"
+  ],
+  "hinton": [
+   "wiener",
+   "salton",
+   "kuhn"
+  ],
+  "walras": [
+   "menger",
+   "ricardo",
+   "quesnay"
+  ],
+  "acosta": [
+   "fajardo",
+   "leff",
+   "georgescu"
+  ],
+  "martinbarbero": [
+   "jaramillouribe",
+   "falsborda",
+   "saussure"
+  ],
+  "stoker": [
+   "weber",
+   "easton",
+   "foucault"
+  ],
+  "austin": [
+   "wittgenstein",
+   "aristoteles",
+   "platon"
+  ],
+  "menger": [
+   "smith",
+   "ricardo",
+   "say"
+  ],
+  "aulloa": [
+   "habermas",
+   "falsborda",
+   "fairclough"
+  ],
+  "searle": [
+   "wittgenstein",
+   "rawls",
+   "habermas"
+  ],
+  "derrida": [
+   "husserl",
+   "herder",
+   "platon"
+  ],
+  "fgonzalez": [
+   "foucault",
+   "marx",
+   "jaramillouribe"
+  ],
+  "lessig": [
+   "fuller",
+   "dworkin",
+   "bentham"
+  ],
+  "rhardin": [
+   "putnam_r",
+   "ostrom",
+   "levi"
+  ],
+  "fricker": [
+   "foucault",
+   "platon",
+   "levinas"
+  ],
+  "dirac": [
+   "cantor",
+   "einstein",
+   "hilbert"
+  ],
+  "benveniste": [
+   "austin",
+   "wittgenstein",
+   "hjelmslev"
+  ],
+  "gauss": [
+   "bayes",
+   "condorcet",
+   "huygens"
+  ],
+  "esposito": [
+   "habermas",
+   "weil",
+   "levinas"
+  ],
+  "avritzer": [
+   "dahl",
+   "manin",
+   "odonnell"
+  ],
+  "hwhite": [
+   "benjamin",
+   "heidegger",
+   "wjames"
+  ],
+  "born": [
+   "laplace",
+   "poincare",
+   "boole"
+  ],
+  "vonhippel": [
+   "schumpeter",
+   "foucault",
+   "olson"
+  ],
+  "pettit": [
+   "foucault",
+   "habermas",
+   "heidegger"
+  ],
+  "labov": [
+   "zharris",
+   "saussure",
+   "chomsky"
+  ],
+  "uprimny": [
+   "kelsen",
+   "bobbio",
+   "alberdi"
+  ],
+  "ramose": [
+   "nancy",
+   "foucault",
+   "whitehead"
+  ],
+  "kingdon": [
+   "lindblom",
+   "bergson",
+   "gramsci"
+  ],
+  "ffischer": [
+   "foucault",
+   "gramsci",
+   "lasswell"
+  ],
+  "castells": [
+   "mann",
+   "crozier",
+   "wiener"
+  ],
+  "north": [
+   "rostow",
+   "rawls",
+   "popper"
+  ],
+  "foucault": [
+   "platon",
+   "russell",
+   "aristoteles"
+  ],
+  "georgescu": [
+   "marx",
+   "samuelson",
+   "jevons"
+  ],
+  "bohr": [
+   "wjames",
+   "cantor",
+   "poincare"
+  ],
+  "garcilaso": [
+   "sahagun",
+   "guicciardini",
+   "almasudi"
+  ],
+  "jasanoff": [
+   "foucault",
+   "harding",
+   "weber"
+  ],
+  "aghosh": [
+   "latour",
+   "foucault",
+   "aroy"
+  ],
+  "kauffman": [
+   "prigogine",
+   "holland",
+   "wheeler"
+  ],
+  "ospinaw": [
+   "cesaire",
+   "gramsci",
+   "dpecaut"
+  ],
+  "grice": [
+   "wittgenstein",
+   "heidegger",
+   "benveniste"
+  ],
+  "schelling_t": [
+   "marx",
+   "spencer",
+   "jjacobs"
+  ],
+  "stengers": [
+   "habermas",
+   "dewey",
+   "ravetz"
+  ],
+  "raworth": [
+   "marx",
+   "georgescu",
+   "schumacher"
+  ],
+  "cheikhanta": [
+   "husserl",
+   "kojeve",
+   "collingwood"
+  ],
+  "agamben": [
+   "habermas",
+   "heidegger",
+   "russell"
+  ],
+  "lorenz": [
+   "einstein",
+   "savage",
+   "heisenberg"
+  ],
+  "mitchell_m": [
+   "ashby",
+   "luhmann",
+   "wolfram"
+  ],
+  "stiglitz": [
+   "marx",
+   "foucault",
+   "rawls"
+  ],
+  "marx": [
+   "say",
+   "smith",
+   "jevons"
+  ],
+  "sambper": [
+   "tocqueville",
+   "sarmiento",
+   "montesquieu"
+  ],
+  "polanyi_m": [
+   "husserl",
+   "merleau",
+   "horkheimer"
+  ],
+  "aspect": [
+   "bohm",
+   "heidegger",
+   "hilbert"
+  ],
+  "yukhui": [
+   "foucault",
+   "wjames",
+   "feyerabend"
+  ],
+  "mandelbrot": [
+   "vonneumann",
+   "holling",
+   "born"
+  ],
+  "noble": [
+   "simon",
+   "bengio",
+   "oneil"
+  ],
+  "zeilinger": [
+   "bohr",
+   "bohm",
+   "schrodinger"
+  ],
+  "vostrom": [
+   "wiener",
+   "deutsch_k",
+   "huntington"
+  ],
+  "bourdieu": [
+   "bernstein_b",
+   "engels",
+   "aron"
+  ],
+  "ravetz": [
+   "habermas",
+   "foucault",
+   "feyerabend"
+  ],
+  "zharris": [
+   "carnap",
+   "bachelard",
+   "hjelmslev"
+  ],
+  "kojinkaratani": [
+   "foucault",
+   "habermas",
+   "hume"
+  ],
+  "sousasantos": [
+   "bourdieu",
+   "weber",
+   "marx"
+  ],
+  "harvey": [
+   "foucault",
+   "weber",
+   "sassen"
+  ],
+  "perrier": [
+   "lessig",
+   "floridi",
+   "hart"
+  ],
+  "adorno": [
+   "sartre",
+   "russell",
+   "marx"
+  ],
+  "bovens": [
+   "foucault",
+   "lefort",
+   "platon"
+  ],
+  "ricoeur": [
+   "nietzsche",
+   "heidegger",
+   "husserl"
+  ],
+  "braidotti": [
+   "whitehead",
+   "heidegger",
+   "foucault"
+  ],
+  "sandel": [
+   "foucault",
+   "habermas",
+   "dewey"
+  ],
+  "planck": [
+   "boole",
+   "darwin",
+   "laplace"
+  ],
+  "habermas": [
+   "heidegger",
+   "dewey",
+   "wittgenstein"
+  ],
+  "botero": [
+   "bodin",
+   "platon",
+   "aristoteles"
+  ],
+  "leff": [
+   "weber",
+   "falsborda",
+   "foucault"
+  ],
+  "rovelli": [
+   "bohm",
+   "bell_j",
+   "zeilinger"
+  ],
+  "maimonides": [
+   "averroes",
+   "platon",
+   "ibntufail"
+  ],
+  "antgarcia": [
+   "mariategui",
+   "luxemburgo",
+   "cjames"
+  ],
+  "granovetter": [
+   "wiener",
+   "hayek",
+   "akerlof"
+  ],
+  "latour": [
+   "beck",
+   "weber",
+   "mann"
+  ],
+  "everett": [
+   "schrodinger",
+   "einstein",
+   "dirac"
+  ],
+  "cabral": [
+   "heidegger",
+   "gandhi",
+   "husserl"
+  ],
+  "maathai": [
+   "gandhi",
+   "cabral",
+   "nyerere"
+  ],
+  "gadamer": [
+   "husserl",
+   "frege",
+   "herder"
+  ],
+  "macaro": [
+   "rjcuervo",
+   "narino",
+   "bolivar"
+  ],
+  "mturibe": [
+   "weber",
+   "rousseau",
+   "dpecaut"
+  ],
+  "fuller": [
+   "bentham",
+   "kelsen",
+   "wiener"
+  ],
+  "maxwell": [
+   "humboldt",
+   "boole",
+   "darwin"
+  ],
+  "odonnell": [
+   "pateman",
+   "montesquieu",
+   "rousseau"
+  ],
+  "locke": [
+   "mariana",
+   "winstanley",
+   "lilburne"
+  ],
+  "lebon": [
+   "spencer",
+   "tocqueville",
+   "darwin"
+  ],
+  "arrow": [
+   "dewey",
+   "marx",
+   "ricardo"
+  ],
+  "stilgoe": [
+   "schumpeter",
+   "foucault",
+   "weber"
+  ],
+  "keynes": [
+   "marx",
+   "smith",
+   "knight"
+  ],
+  "prigogine": [
+   "spencer",
+   "darwin",
+   "jjacobs"
+  ],
+  "honneth": [
+   "kojeve",
+   "marx",
+   "sartre"
+  ],
+  "heisenberg": [
+   "husserl",
+   "schrodinger",
+   "einstein"
+  ],
+  "elias": [
+   "spencer",
+   "engels",
+   "simmel"
+  ],
+  "sabatier": [
+   "huntington",
+   "waltz",
+   "kuhn"
+  ],
+  "couldry": [
+   "weber",
+   "granovetter",
+   "castells"
+  ],
+  "luhmann": [
+   "spencer",
+   "ashby",
+   "morin"
+  ],
+  "morgenthau": [
+   "follett",
+   "maquiavelo",
+   "hobbes"
+  ],
+  "manin": [
+   "dahl",
+   "habermas",
+   "foucault"
+  ],
+  "hayek": [
+   "smith",
+   "marx",
+   "walras"
+  ],
+  "oneillo": [
+   "foucault",
+   "habermas",
+   "heidegger"
+  ],
+  "cohen_g": [
+   "foucault",
+   "rawls",
+   "platon"
+  ],
+  "lakoff": [
+   "whorf",
+   "saussure",
+   "jakobson"
+  ],
+  "srussell": [
+   "wiener",
+   "bengio",
+   "weizenbaum"
+  ],
+  "senghor": [
+   "buber",
+   "marx",
+   "leibniz"
+  ],
+  "jakobson": [
+   "hjelmslev",
+   "barthes",
+   "zharris"
+  ],
+  "bauman": [
+   "bourdieu",
+   "weber",
+   "marx"
+  ],
+  "einstein": [
+   "laplace",
+   "planck",
+   "copernico"
+  ],
+  "cardoso": [
+   "camilotorres",
+   "aron",
+   "celsofurtado"
+  ],
+  "rcusicanqui": [
+   "quijano",
+   "glissant",
+   "fanon"
+  ],
+  "floridi": [
+   "foucault",
+   "aristoteles",
+   "heidegger"
+  ],
+  "aron": [
+   "keynes",
+   "marx",
+   "aristoteles"
+  ],
+  "oneil": [
+   "simon",
+   "wiener",
+   "shannon"
+  ],
+  "rodrik": [
+   "coase",
+   "marx",
+   "williamson"
+  ],
+  "nussbaum": [
+   "rawls",
+   "foucault",
+   "taylor_c"
+  ],
+  "glissant": [
+   "fanon",
+   "maturana",
+   "saussure"
+  ],
+  "mbembe": [
+   "agamben",
+   "habermas",
+   "hobbes"
+  ],
+  "aroy": [
+   "camus",
+   "mlk",
+   "greimas"
+  ],
+  "nancy": [
+   "levinas",
+   "buber",
+   "sartre"
+  ],
+  "miranda": [
+   "paine",
+   "jefferson",
+   "rousseau"
+  ],
+  "husserl": [
+   "aristoteles",
+   "mannheim",
+   "einstein"
+  ],
+  "camilotorres": [
+   "antgarcia",
+   "marx",
+   "weber"
+  ],
+  "mazzucato": [
+   "chang",
+   "foucault",
+   "marx"
+  ],
+  "bolivar": [
+   "narino",
+   "paine",
+   "rousseau"
+  ],
+  "cassirer": [
+   "russell",
+   "husserl",
+   "frege"
+  ],
+  "alhazen": [
+   "alrazi",
+   "juarismi",
+   "platon"
+  ],
+  "weyl": [
+   "thaler",
+   "friedman",
+   "mccloskey"
+  ],
+  "poincare": [
+   "spencer",
+   "gauss",
+   "cantor"
+  ],
+  "downs": [
+   "lippmann",
+   "vonneumann",
+   "morgenstern"
+  ],
+  "fgsanin": [
+   "laclau",
+   "mturibe",
+   "avritzer"
+  ],
+  "turgot": [
+   "cantillon",
+   "mandeville",
+   "pacioli"
+  ],
+  "fraser": [
+   "foucault",
+   "rawls",
+   "levinas"
+  ],
+  "landemore": [
+   "fung",
+   "dewey",
+   "foucault"
+  ],
+  "prebisch": [
+   "marx",
+   "turgot",
+   "marshall"
+  ],
+  "wittgenstein": [
+   "husserl",
+   "herder",
+   "marx"
+  ],
+  "gudynas": [
+   "foucault",
+   "fanon",
+   "leff"
+  ],
+  "giddens": [
+   "austin",
+   "weber",
+   "popper"
+  ],
+  "pareto": [
+   "veblen",
+   "edgeworth",
+   "jevons"
+  ],
+  "tilly": [
+   "morgenthau",
+   "skocpol",
+   "waltz"
+  ],
+  "adavis": [
+   "rawls",
+   "marx",
+   "heidegger"
+  ],
+  "sieyes": [
+   "montesquieu",
+   "hobbes",
+   "platon"
+  ],
+  "macintyre": [
+   "wittgenstein",
+   "heidegger",
+   "strauss_l"
+  ],
+  "bastiat": [
+   "smith",
+   "list",
+   "ricardo"
+  ],
+  "bajtin": [
+   "wjames",
+   "gorgias",
+   "quintiliano"
+  ],
+  "list": [
+   "ricardo",
+   "turgot",
+   "say"
+  ],
+  "cantor": [
+   "boole",
+   "demorgan",
+   "frege"
+  ],
+  "brandom": [
+   "russell",
+   "lacan",
+   "austin"
+  ],
+  "dryzek": [
+   "foucault",
+   "gramsci",
+   "dewey"
+  ],
+  "barad": [
+   "everett",
+   "schrodinger",
+   "aspect"
+  ],
+  "bhabha": [
+   "saussure",
+   "benjamin",
+   "heidegger"
+  ],
+  "vandijck": [
+   "coase",
+   "rhodes",
+   "weber"
+  ],
+  "koselleck": [
+   "skinner_q",
+   "collingwood",
+   "heidegger"
+  ],
+  "anzaldua": [
+   "jakobson",
+   "bajtin",
+   "saussure"
+  ],
+  "zizek": [
+   "gramsci",
+   "aristoteles",
+   "heidegger"
+  ],
+  "mouffe": [
+   "lenin",
+   "foucault",
+   "marx"
+  ],
+  "alkindi": [
+   "parmenides",
+   "platon",
+   "juarismi"
+  ],
+  "samuelson": [
+   "ricardo",
+   "marx",
+   "george"
+  ],
+  "alfonsin": [
+   "bolivar",
+   "arnstein",
+   "nunez"
+  ],
+  "kojeve": [
+   "buber",
+   "marx",
+   "husserl"
+  ],
+  "chess": [
+   "vonhippel",
+   "wiener",
+   "foucault"
+  ],
+  "chomsky": [
+   "russell",
+   "tarski",
+   "carnap"
+  ],
+  "srnicek": [
+   "foucault",
+   "schumpeter",
+   "hayek"
+  ],
+  "khrennikov": [
+   "simon",
+   "savage",
+   "bell_j"
+  ],
+  "holland": [
+   "prigogine",
+   "jjacobs",
+   "vonfoerster"
+  ],
+  "putnam_r": [
+   "levi",
+   "almond",
+   "popper"
+  ],
+  "huntington": [
+   "popper",
+   "spencer",
+   "hegel"
+  ],
+  "kooiman": [
+   "rhodes",
+   "deleuze",
+   "foucault"
+  ],
+  "rosanvallon": [
+   "foucault",
+   "habermas",
+   "gramsci"
+  ],
+  "tutu": [
+   "agustin",
+   "levinas",
+   "durkheim"
+  ],
+  "kemerson": [
+   "putnam_r",
+   "levi",
+   "rhardin"
+  ],
+  "babbage": [
+   "fourier",
+   "say",
+   "owen"
+  ],
+  "pasquale": [
+   "foucault",
+   "rouvroy",
+   "bovens"
+  ],
+  "gyekye": [
+   "freire",
+   "habermas",
+   "herder"
+  ],
+  "benjamin_r": [
+   "weber",
+   "rawls",
+   "foucault"
+  ],
+  "bateson": [
+   "whitehead",
+   "shannon",
+   "heidegger"
+  ],
+  "cjames": [
+   "lenin",
+   "luxemburgo",
+   "sambper"
+  ],
+  "frege": [
+   "boole",
+   "demorgan",
+   "descartes"
+  ],
+  "godel": [
+   "wjames",
+   "cantor",
+   "euclides"
+  ],
+  "byungchul": [
+   "austin",
+   "butler",
+   "habermas"
+  ],
+  "mao": [
+   "follett",
+   "luxemburgo",
+   "maquiavelo"
+  ],
+  "say": [
+   "quesnay",
+   "turgot",
+   "cantillon"
+  ],
+  "bayle": [
+   "descartes",
+   "spinoza",
+   "aristoteles"
+  ],
+  "skinner_q": [
+   "keynes",
+   "husserl",
+   "hwhite"
+  ],
+  "yeung": [
+   "hart",
+   "bobbio",
+   "rouvroy"
+  ],
+  "benkler": [
+   "wiener",
+   "foucault",
+   "vostrom"
+  ],
+  "margulis": [
+   "vonneumann",
+   "nash",
+   "zurek"
+  ],
+  "sosborne": [
+   "foucault",
+   "deleuze",
+   "mhmoore"
+  ],
+  "pateman": [
+   "mosca",
+   "weber",
+   "lefort"
+  ],
+  "feyerabend": [
+   "bohr",
+   "polanyi_m",
+   "aristoteles"
+  ],
+  "hilbert": [
+   "frege",
+   "demorgan",
+   "boole"
+  ],
+  "tang": [
+   "ansell",
+   "habermas",
+   "foucault"
+  ],
+  "santander": [
+   "montesquieu",
+   "miranda",
+   "burke"
+  ],
+  "kahneman": [
+   "vonneumann",
+   "mandelbrot",
+   "foucault"
+  ],
+  "oszlak": [
+   "weber",
+   "lenin",
+   "montesquieu"
+  ],
+  "bohm": [
+   "schrodinger",
+   "jung",
+   "noether"
+  ],
+  "biruni": [
+   "almasudi",
+   "herodoto",
+   "platon"
+  ],
+  "boole": [
+   "condorcet",
+   "laplace",
+   "demorgan"
+  ],
+  "jbennett": [
+   "rhodes",
+   "whitehead",
+   "foucault"
+  ],
+  "jevons": [
+   "malthus",
+   "say",
+   "quesnay"
+  ],
+  "wiener": [
+   "babbage",
+   "lovelace",
+   "marx"
+  ],
+  "butler": [
+   "benveniste",
+   "wittgenstein",
+   "grice"
+  ],
+  "cesaire": [
+   "sorjuana",
+   "marti",
+   "sartre"
+  ],
+  "godwin": [
+   "rousseau",
+   "locke",
+   "burke"
+  ],
+  "sloterdijk": [
+   "foucault",
+   "habermas",
+   "wittgenstein"
+  ],
+  "owen": [
+   "fourier",
+   "smith",
+   "say"
+  ],
+  "chatterjee": [
+   "weber",
+   "lenin",
+   "mamdani"
+  ],
+  "castoriadis": [
+   "austin",
+   "sartre",
+   "popper"
+  ],
+  "beer": [
+   "bertalanffy",
+   "babbage",
+   "deutsch_k"
+  ],
+  "wolfram": [
+   "holland",
+   "vonfoerster",
+   "foucault"
+  ],
+  "bmoore": [
+   "weber",
+   "lenin",
+   "luxemburgo"
+  ],
+  "marti": [
+   "sarmiento",
+   "garcilaso",
+   "montaigne"
+  ],
+  "olson": [
+   "vonneumann",
+   "marx",
+   "keynes"
+  ],
+  "oyewumi": [
+   "weber",
+   "bourdieu",
+   "freyre"
+  ],
+  "durkheim": [
+   "marx",
+   "saintsimon",
+   "tonnies"
+  ],
+  "lefebvre": [
+   "weber",
+   "simmel",
+   "spencer"
+  ],
+  "zapataolivella": [
+   "fanon",
+   "kojeve",
+   "senghor"
+  ],
+  "quetelet": [
+   "gauss",
+   "bayes",
+   "saintsimon"
+  ],
+  "tmillh": [
+   "aristoteles",
+   "tristan",
+   "platon"
+  ],
+  "pauli": [
+   "einstein",
+   "noether",
+   "planck"
+  ],
+  "coase": [
+   "marx",
+   "keynes",
+   "marshall"
+  ],
+  "maruyama": [
+   "arendt",
+   "rousseau",
+   "heidegger"
+  ],
+  "pascal": [
+   "fermat",
+   "aristoteles",
+   "molina"
+  ],
+  "simondon": [
+   "husserl",
+   "marx",
+   "russell"
+  ],
+  "evaking": [
+   "kingdon",
+   "foucault",
+   "wendt"
+  ],
+  "constant": [
+   "olympe",
+   "sieyes",
+   "platon"
+  ],
+  "marcuse": [
+   "lenin",
+   "sartre",
+   "gramsci"
+  ],
+  "sapir": [
+   "herder",
+   "morgan",
+   "saussure"
+  ],
+  "turing": [
+   "lovelace",
+   "carnap",
+   "boole"
+  ],
+  "fberkes": [
+   "foucault",
+   "holling",
+   "wigner"
+  ],
+  "rostow": [
+   "marx",
+   "turgot",
+   "marshall"
+  ],
+  "heidegger": [
+   "frege",
+   "whitehead",
+   "jaspers"
+  ],
+  "suarez": [
+   "bodin",
+   "shakespeare",
+   "sepulveda"
+  ],
+  "hart": [
+   "wittgenstein",
+   "russell",
+   "freud"
+  ],
+  "zurek": [
+   "wigner",
+   "bohr",
+   "everett"
+  ],
+  "lechner": [
+   "jaramillouribe",
+   "jaspers",
+   "heidegger"
+  ],
+  "jaspers": [
+   "husserl",
+   "hegel",
+   "whitehead"
+  ],
+  "guston": [
+   "ostrom",
+   "shackle",
+   "schumpeter"
+  ],
+  "vonneumann": [
+   "condorcet",
+   "planck",
+   "ramsey"
+  ],
+  "acemoglu": [
+   "foucault",
+   "rostow",
+   "rawls"
+  ],
+  "douglas": [
+   "austin",
+   "mauss",
+   "hymes"
+  ],
+  "hooks": [
+   "hegel",
+   "foucault",
+   "kuhn"
+  ],
+  "estzuleta": [
+   "freire",
+   "dewey",
+   "russell"
+  ],
+  "ggutierrez": [
+   "cjames",
+   "camilotorres",
+   "fanon"
+  ],
+  "tocqueville": [
+   "burke",
+   "rousseau",
+   "constant"
+  ],
+  "wendt": [
+   "foucault",
+   "rhodes",
+   "ostrom"
+  ],
+  "putnam_h": [
+   "polanyi_m",
+   "dewey",
+   "kuhn"
+  ],
+  "mccloskey": [
+   "luxemburgo",
+   "lakoff",
+   "marx"
+  ],
+  "weizenbaum": [
+   "wiener",
+   "salton",
+   "simon"
+  ],
+  "bell_j": [
+   "vonneumann",
+   "schrodinger",
+   "born"
+  ],
+  "lhtsmith": [
+   "cesaire",
+   "zharris",
+   "weber"
+  ],
+  "beauvoir": [
+   "platon",
+   "aristoteles",
+   "dubois"
+  ],
+  "gillespie": [
+   "weber",
+   "castells",
+   "foucault"
+  ],
+  "aristoteles": [
+   "socrates",
+   "diogenes",
+   "antistenes"
+  ],
+  "friedman": [
+   "vonneumann",
+   "marx",
+   "mises"
+  ],
+  "tronto": [
+   "dahl",
+   "habermas",
+   "almond"
+  ],
+  "cunill": [
+   "gaitan",
+   "kant",
+   "foucault"
+  ],
+  "paine": [
+   "jefferson",
+   "sieyes",
+   "hobbes"
+  ],
+  "bull": [
+   "huntington",
+   "gramsci",
+   "hart"
+  ],
+  "bachelard": [
+   "horkheimer",
+   "husserl",
+   "carnap"
+  ],
+  "scott": [
+   "foucault",
+   "ostrom",
+   "kuhn"
+  ],
+  "garay": [
+   "marx",
+   "weber",
+   "coase"
+  ],
+  "goffman": [
+   "marx",
+   "benedict",
+   "weber"
+  ],
+  "pigou": [
+   "ricardo",
+   "george",
+   "walras"
+  ],
+  "montesquieu": [
+   "harrington",
+   "aristoteles",
+   "platon"
+  ],
+  "mosca": [
+   "locke",
+   "bagehot",
+   "laboetie"
+  ],
+  "carnap": [
+   "descartes",
+   "tarski",
+   "hilbert"
+  ],
+  "alberdi": [
+   "bolivar",
+   "caldas",
+   "miranda"
+  ],
+  "morgan": [
+   "tocqueville",
+   "locke",
+   "burke"
+  ],
+  "klijn": [
+   "ostrom",
+   "jpierre",
+   "stoker"
+  ],
+  "schmitt": [
+   "jelinek",
+   "rousseau",
+   "mosca"
+  ],
+  "schumacher": [
+   "marx",
+   "keynes",
+   "myrdal"
+  ],
+  "gomezdavila": [
+   "heidegger",
+   "descartes",
+   "husserl"
+  ],
+  "ashby": [
+   "spencer",
+   "babbage",
+   "turing"
+  ],
+  "wallerstein": [
+   "weber",
+   "rostow",
+   "schumpeter"
+  ],
+  "myrdal": [
+   "marx",
+   "kalecki",
+   "schumpeter"
+  ],
+  "rjcuervo": [
+   "grimm",
+   "whumboldt",
+   "sibawayh"
+  ],
+  "epicuro": [
+   "aristoteles",
+   "teofrasto",
+   "diogenes"
+  ],
+  "averroes": [
+   "parmenides",
+   "ibntufail",
+   "avicena"
+  ],
+  "shiva": [
+   "hardin",
+   "locke",
+   "lovelock"
+  ],
+  "torres": [
+   "miranda",
+   "rousseau",
+   "locke"
+  ],
+  "freire": [
+   "dewey",
+   "husserl",
+   "sartre"
+  ],
+  "lyotard": [
+   "platon",
+   "aristoteles",
+   "benjamin"
+  ],
+  "whitehead": [
+   "aristoteles",
+   "hegel",
+   "planck"
+  ],
+  "jaramillouribe": [
+   "heidegger",
+   "kojeve",
+   "marx"
+  ],
+  "comte": [
+   "quetelet",
+   "bacon",
+   "aristoteles"
+  ],
+  "rittel": [
+   "clausewitz",
+   "keynes",
+   "marx"
+  ],
+  "morin": [
+   "weber",
+   "bertalanffy",
+   "ashby"
+  ],
+  "ortega": [
+   "aristoteles",
+   "platon",
+   "lippmann"
+  ],
+  "hushi": [
+   "descartes",
+   "wangchong",
+   "bayle"
+  ],
+  "taylor_c": [
+   "dewey",
+   "weil",
+   "sartre"
+  ],
+  "piketty": [
+   "coase",
+   "myrdal",
+   "keynes"
+  ],
+  "hood": [
+   "weber",
+   "ashby",
+   "simondon"
+  ],
+  "polanyi_k": [
+   "marx",
+   "pigou",
+   "luxemburgo"
+  ],
+  "wildavsky": [
+   "wilson",
+   "weber",
+   "easton"
+  ],
+  "bernstein_b": [
+   "weber",
+   "hart",
+   "veblen"
+  ],
+  "umehta": [
+   "foucault",
+   "pateman",
+   "weber"
+  ],
+  "maxneef": [
+   "prebisch",
+   "marx",
+   "celsofurtado"
+  ],
+  "rizal": [
+   "mill",
+   "gournay",
+   "pizan"
+  ],
+  "hall": [
+   "lenin",
+   "weber",
+   "marx"
+  ],
+  "michels": [
+   "spencer",
+   "platon",
+   "lebon"
+  ],
+  "sassen": [
+   "bmoore",
+   "foucault",
+   "lefebvre"
+  ],
+  "vonfoerster": [
+   "bohr",
+   "ashby",
+   "everett"
+  ],
+  "carson": [
+   "humboldt",
+   "maxwell",
+   "leopold"
+  ],
+  "weber": [
+   "lenin",
+   "engels",
+   "spencer"
+  ],
+  "banerjee": [
+   "marx",
+   "einstein",
+   "foucault"
+  ],
+  "webb": [
+   "marx",
+   "spencer",
+   "fourier"
+  ],
+  "buchanan": [
+   "marx",
+   "keynes",
+   "vonneumann"
+  ],
+  "horkheimer": [
+   "husserl",
+   "frege",
+   "carnap"
+  ],
+  "guattari": [
+   "jung",
+   "bohm",
+   "schrodinger"
+  ],
+  "ellul": [
+   "weber",
+   "lebon",
+   "spencer"
+  ],
+  "crozier": [
+   "keynes",
+   "marx",
+   "michels"
+  ],
+  "tonnies": [
+   "spencer",
+   "hegel",
+   "grimm"
+  ],
+  "clastres": [
+   "weber",
+   "lenin",
+   "keynes"
+  ],
+  "bakunin": [
+   "locke",
+   "godwin",
+   "rousseau"
+  ],
+  "chakrabarty": [
+   "latour",
+   "rockstrom",
+   "heidegger"
+  ],
+  "crawford": [
+   "agrawal",
+   "latour",
+   "durkheim"
+  ],
+  "kant": [
+   "wollstonecraft",
+   "platon",
+   "descartes"
+  ],
+  "deutsch_k": [
+   "easton",
+   "lippmann",
+   "morgenthau"
+  ],
+  "dstone": [
+   "nietzsche",
+   "gramsci",
+   "mccloskey"
+  ],
+  "morgenstern": [
+   "descartes",
+   "simon",
+   "marx"
+  ],
+  "truth": [
+   "olympe",
+   "wollstonecraft",
+   "rousseau"
+  ],
+  "mariategui": [
+   "sambper",
+   "winstanley",
+   "locke"
+  ],
+  "eubanks": [
+   "rawls",
+   "weber",
+   "ostrom"
+  ],
+  "drucker": [
+   "keynes",
+   "dewey",
+   "taylor_f"
+  ],
+  "ibntufail": [
+   "parmenides",
+   "platon",
+   "tales"
+  ],
+  "weil": [
+   "buber",
+   "husserl",
+   "dewey"
+  ],
+  "beda": [
+   "herodoto",
+   "polibio",
+   "platon"
+  ],
+  "douglass": [
+   "truth",
+   "olympe",
+   "rousseau"
+  ],
+  "spivak": [
+   "saussure",
+   "foucault",
+   "chomsky"
+  ],
+  "sibawayh": [
+   "panini",
+   "patanjali",
+   "dionisiotracio"
+  ],
+  "rawls": [
+   "veblen",
+   "bernstein_b",
+   "heidegger"
+  ],
+  "teofrasto": [
+   "socrates",
+   "antistenes",
+   "tales"
+  ],
+  "lefort": [
+   "maquiavelo",
+   "almond",
+   "weber"
+  ],
+  "viveiros": [
+   "bohr",
+   "aulloa",
+   "descola"
+  ],
+  "robledo": [
+   "foucault",
+   "marx",
+   "mockus"
+  ],
+  "deleuze": [
+   "heidegger",
+   "sartre",
+   "popper"
+  ],
+  "crenshaw": [
+   "hart",
+   "rawls",
+   "kelsen"
+  ],
+  "sen": [
+   "young",
+   "marx",
+   "habermas"
+  ],
+  "walker_b": [
+   "folke",
+   "foucault",
+   "fberkes"
+  ],
+  "gaitan": [
+   "rousseau",
+   "narino",
+   "bolivar"
+  ],
+  "lovelock": [
+   "heidegger",
+   "einstein",
+   "pauli"
+  ],
+  "mandela": [
+   "senghor",
+   "marx",
+   "platon"
+  ],
+  "beck": [
+   "weber",
+   "durkheim",
+   "aron"
+  ],
+  "hjelmslev": [
+   "peirce",
+   "bajtin",
+   "russell"
+  ],
+  "mills": [
+   "lasswell",
+   "lebon",
+   "marx"
+  ],
+  "levistrauss": [
+   "polanyi_k",
+   "sapir",
+   "hjelmslev"
+  ],
+  "thaler": [
+   "olson",
+   "marx",
+   "vonneumann"
+  ],
+  "tristan": [
+   "olympe",
+   "rousseau",
+   "smith"
+  ],
+  "kopenawa": [
+   "foucault",
+   "austin",
+   "heidegger"
+  ],
+  "leopold": [
+   "dewey",
+   "einstein",
+   "planck"
+  ],
+  "axelrod": [
+   "wildavsky",
+   "vonneumann",
+   "kropotkin"
+  ],
+  "barthes": [
+   "hjelmslev",
+   "lenin",
+   "gramsci"
+  ],
+  "nash": [
+   "follett",
+   "sartre",
+   "dewey"
+  ],
+  "edgeworth": [
+   "jevons",
+   "marx",
+   "owen"
+  ],
+  "wright": [
+   "foucault",
+   "weber",
+   "ostrom"
+  ],
+  "young": [
+   "walzer",
+   "dewey",
+   "dahl"
+  ],
+  "hardin": [
+   "vonneumann",
+   "einstein",
+   "leopold"
+  ],
+  "agrawal": [
+   "said",
+   "dewey",
+   "kuhn"
+  ],
+  "folke": [
+   "foucault",
+   "prigogine",
+   "fberkes"
+  ],
+  "walzer": [
+   "wjames",
+   "bohr",
+   "nozick"
+  ],
+  "quine": [
+   "descartes",
+   "russell",
+   "wjames"
+  ],
+  "rockstrom": [
+   "folke",
+   "lovelock",
+   "foucault"
+  ],
+  "williamson": [
+   "veblen",
+   "smith",
+   "marx"
+  ],
+  "duflo": [
+   "marx",
+   "hirschman",
+   "acemoglu"
+  ],
+  "astell": [
+   "descartes",
+   "spinoza",
+   "platon"
+  ],
+  "hirschman": [
+   "keynes",
+   "marx",
+   "rostow"
+  ],
+  "wollstonecraft": [
+   "astell",
+   "platon",
+   "aristoteles"
+  ],
+  "easton": [
+   "weber",
+   "lippmann",
+   "morgenthau"
+  ],
+  "cavendish": [
+   "aristoteles",
+   "platon",
+   "campanella"
+  ],
+  "juarismi": [
+   "euclides",
+   "parmenides",
+   "platon"
+  ],
+  "garciacanclini": [
+   "freyre",
+   "heidegger",
+   "jaspers"
+  ],
+  "humboldt": [
+   "laplace",
+   "condorcet",
+   "aristoteles"
+  ],
+  "derderian": [
+   "ostrom",
+   "foucault",
+   "sabatier"
+  ],
+  "braudel": [
+   "polibio",
+   "marshall",
+   "schumpeter"
+  ],
+  "fanon": [
+   "cjames",
+   "lenin",
+   "marx"
+  ],
+  "wanghui": [
+   "koselleck",
+   "skinner_q",
+   "foucault"
+  ],
+  "holling": [
+   "vonneumann",
+   "lorenz",
+   "poincare"
+  ],
+  "popper": [
+   "husserl",
+   "whitehead",
+   "horkheimer"
+  ],
+  "fukuzawa": [
+   "rousseau",
+   "tmillh",
+   "douglass"
+  ],
+  "jelinek": [
+   "grocio",
+   "rousseau",
+   "hobbes"
+  ],
+  "galileo": [
+   "bacon",
+   "ptolomeo",
+   "diofanto"
+  ],
+  "fishkin": [
+   "habermas",
+   "gramsci",
+   "foucault"
+  ],
+  "demostenes": [
+   "gorgias",
+   "socrates",
+   "diogenes"
+  ],
+  "camus": [
+   "rizal",
+   "platon",
+   "marx"
+  ],
+  "laboetie": [
+   "maquiavelo",
+   "lutero",
+   "calvino"
+  ],
+  "luxemburgo": [
+   "marshall",
+   "smith",
+   "walras"
+  ],
+  "merleau": [
+   "bachelard",
+   "marx",
+   "mannheim"
+  ],
+  "huangzongxi": [
+   "harrington",
+   "marsilio",
+   "bodin"
+  ],
+  "schrodinger": [
+   "maxwell",
+   "hilbert",
+   "planck"
+  ],
+  "malthus": [
+   "rousseau",
+   "quesnay",
+   "turgot"
+  ],
+  "grimm": [
+   "burke",
+   "aristoteles",
+   "platon"
+  ],
+  "freyre": [
+   "sapir",
+   "spencer",
+   "herder"
+  ],
+  "moynihan": [
+   "foucault",
+   "mhmoore",
+   "taylor_c"
+  ],
+  "arendt": [
+   "mosca",
+   "sartre",
+   "russell"
+  ],
+  "escobar": [
+   "sarmiento",
+   "schumacher",
+   "cesaire"
+  ],
+  "lindblom": [
+   "weber",
+   "marx",
+   "wilson"
+  ],
+  "varron": [
+   "dionisiotracio",
+   "lucrecio",
+   "platon"
+  ],
+  "descartes": [
+   "aristoteles",
+   "bacon",
+   "platon"
+  ],
+  "liangqichao": [
+   "rousseau",
+   "bakunin",
+   "spencer"
+  ],
+  "galeno": [
+   "ptolomeo",
+   "pitagoras",
+   "euclides"
+  ],
+  "rousseau": [
+   "bodin",
+   "locke",
+   "bossuet"
+  ],
+  "ostrom": [
+   "rawls",
+   "tocqueville",
+   "levi"
+  ],
+  "avicena": [
+   "tales",
+   "platon",
+   "parmenides"
+  ],
+  "nozick": [
+   "marx",
+   "heidegger",
+   "hegel"
+  ],
+  "darwin": [
+   "smith",
+   "laplace",
+   "copernico"
+  ],
+  "bernoulli_j": [
+   "fermat",
+   "pascal",
+   "galileo"
+  ],
+  "mbiti": [
+   "durkheim",
+   "marx",
+   "whitehead"
+  ],
+  "arnstein": [
+   "arendt",
+   "dewey",
+   "russell"
+  ],
+  "berlin": [
+   "wjames",
+   "bohr",
+   "marx"
+  ],
+  "noether": [
+   "pitagoras",
+   "boole",
+   "darwin"
+  ],
+  "mockus": [
+   "gaitan",
+   "fuller",
+   "santander"
+  ],
+  "simon": [
+   "weber",
+   "marx",
+   "ramsey"
+  ],
+  "petty": [
+   "montchrestien",
+   "platon",
+   "aristoteles"
+  ],
+  "hooghe": [
+   "deleuze",
+   "gramsci",
+   "foucault"
+  ],
+  "hamilton": [
+   "turgot",
+   "franklin",
+   "jefferson"
+  ],
+  "bookchin": [
+   "carson",
+   "heidegger",
+   "weber"
+  ],
+  "sabel": [
+   "habermas",
+   "ravetz",
+   "foucault"
+  ],
+  "bossuet": [
+   "hobbes",
+   "locke",
+   "suarez"
+  ],
+  "ambedkar": [
+   "kelsen",
+   "marx",
+   "kant"
+  ],
+  "quintiliano": [
+   "seneca",
+   "gorgias",
+   "isocrates"
+  ],
+  "almond": [
+   "dewey",
+   "sapir",
+   "marx"
+  ],
+  "amadiume": [
+   "cesaire",
+   "ngugi",
+   "weber"
+  ],
+  "george": [
+   "proudhon",
+   "malthus",
+   "rousseau"
+  ],
+  "vitruvio": [
+   "hipodamo",
+   "ciceron",
+   "pitagoras"
+  ],
+  "guha": [
+   "said",
+   "heidegger",
+   "gandhi"
+  ],
+  "shankara": [
+   "buda",
+   "vasubandhu",
+   "bhartrhari"
+  ],
+  "levi": [
+   "lefort",
+   "hobbes",
+   "gramsci"
+  ],
+  "sepulveda": [
+   "platon",
+   "vitoria",
+   "tomas"
+  ],
+  "alrazi": [
+   "juarismi",
+   "hipocrates",
+   "euclides"
+  ],
+  "laplace": [
+   "hume",
+   "condorcet",
+   "bernoulli_j"
+  ],
+  "russell": [
+   "platon",
+   "hilbert",
+   "descartes"
+  ],
+  "smith": [
+   "cantillon",
+   "turgot",
+   "ferguson"
+  ],
+  "certeau": [
+   "austin",
+   "wittgenstein",
+   "marx"
+  ],
+  "mannheim": [
+   "bergson",
+   "spencer",
+   "wjames"
+  ],
+  "nishida": [
+   "shankara",
+   "nagarjuna",
+   "aristoteles"
+  ],
+  "lippmann": [
+   "wilson",
+   "rousseau",
+   "comte"
+  ],
+  "pirron": [
+   "parmenides",
+   "jenofanes",
+   "platon"
+  ],
+  "jonas": [
+   "levinas",
+   "rawls",
+   "keynes"
+  ],
+  "galbraith": [
+   "marx",
+   "myrdal",
+   "pareto"
+  ],
+  "dubois": [
+   "engels",
+   "spencer",
+   "rousseau"
+  ],
+  "valla": [
+   "platon",
+   "aristoteles",
+   "parmenides"
+  ],
+  "harrington": [
+   "platon",
+   "lilburne",
+   "polibio"
+  ],
+  "zhaotingyang": [
+   "foucault",
+   "rhodes",
+   "rawls"
+  ],
+  "socrates": [
+   "parmenides",
+   "democrito",
+   "anaxagoras"
+  ],
+  "mill": [
+   "aristoteles",
+   "wollstonecraft",
+   "kant"
+  ],
+  "montaigne": [
+   "erasmo",
+   "cusa",
+   "platon"
+  ],
+  "schumpeter": [
+   "luxemburgo",
+   "tonnies",
+   "knight"
+  ],
+  "rouvroy": [
+   "mikolov",
+   "fairclough",
+   "hinton"
+  ],
+  "gournay": [
+   "pizan",
+   "vitoria",
+   "shakespeare"
+  ],
+  "shakespeare": [
+   "laboetie",
+   "montaigne",
+   "mariana"
+  ],
+  "knight": [
+   "marshall",
+   "smith",
+   "marx"
+  ],
+  "christensen": [
+   "rostow",
+   "marx",
+   "popper"
+  ],
+  "tagore": [
+   "leibniz",
+   "grimm",
+   "hegel"
+  ],
+  "olympe": [
+   "beccaria",
+   "locke",
+   "hobbes"
+  ],
+  "shafii": [
+   "sibawayh",
+   "panini",
+   "justiniano"
+  ],
+  "neurath": [
+   "mannheim",
+   "spencer",
+   "webb"
+  ],
+  "leibniz": [
+   "cavendish",
+   "descartes",
+   "aristoteles"
+  ],
+  "wangyangming": [
+   "confucio",
+   "socrates",
+   "shankara"
+  ],
+  "bayes": [
+   "pascal",
+   "cantillon",
+   "huygens"
+  ],
+  "lascasas": [
+   "tomas",
+   "lutero",
+   "tertuliano"
+  ],
+  "kalecki": [
+   "keynes",
+   "malthus",
+   "smith"
+  ],
+  "simaguang": [
+   "confucio",
+   "ferdousi",
+   "platon"
+  ],
+  "bagehot": [
+   "sieyes",
+   "locke",
+   "paine"
+  ],
+  "srodriguez": [
+   "cavendish",
+   "torres",
+   "wollstonecraft"
+  ],
+  "dongzhongshu": [
+   "laozi",
+   "mencio",
+   "pitagoras"
+  ],
+  "benjamin": [
+   "husserl",
+   "wjames",
+   "platon"
+  ],
+  "nyerere": [
+   "senghor",
+   "marx",
+   "platon"
+  ],
+  "lacan": [
+   "benveniste",
+   "hart",
+   "vygotski"
+  ],
+  "federici": [
+   "habermas",
+   "keynes",
+   "coase"
+  ],
+  "hobbes": [
+   "althusius",
+   "suarez",
+   "botero"
+  ],
+  "demorgan": [
+   "descartes",
+   "gauss",
+   "condorcet"
+  ],
+  "polibio": [
+   "herodoto",
+   "solon",
+   "platon"
+  ],
+  "brundtland": [
+   "nyerere",
+   "aristoteles",
+   "platon"
+  ],
+  "saintsimon": [
+   "fourier",
+   "smith",
+   "platon"
+  ],
+  "bartolo": [
+   "platon",
+   "marsilio",
+   "aristoteles"
+  ],
+  "addams": [
+   "tocqueville",
+   "durkheim",
+   "tonnies"
+  ],
+  "strauss_l": [
+   "husserl",
+   "rousseau",
+   "freud"
+  ],
+  "euclides": [
+   "parmenides",
+   "teofrasto",
+   "tales"
+  ],
+  "beccaria": [
+   "tomas",
+   "pufendorf",
+   "aristoteles"
+  ],
+  "lutero": [
+   "savonarola",
+   "platon",
+   "erasmo"
+  ],
+  "grocio": [
+   "tomas",
+   "sepulveda",
+   "aristoteles"
+  ],
+  "condorcet": [
+   "bernoulli_j",
+   "bayes",
+   "pascal"
+  ],
+  "diofanto": [
+   "sextoempirico",
+   "parmenides",
+   "galeno"
+  ],
+  "gramsci": [
+   "rousseau",
+   "hobbes",
+   "mosca"
+  ],
+  "nkrumah": [
+   "marx",
+   "miranda",
+   "schmitt"
+  ],
+  "llull": [
+   "bacon_r",
+   "parmenides",
+   "aristoteles"
+  ],
+  "pizan": [
+   "aristoteles",
+   "platon",
+   "bartolo"
+  ],
+  "illich": [
+   "heidegger",
+   "wittgenstein",
+   "marx"
+  ],
+  "sartre": [
+   "marx",
+   "buber",
+   "bergson"
+  ],
+  "saussure": [
+   "whumboldt",
+   "peirce",
+   "montaigne"
+  ],
+  "jung": [
+   "vygotski",
+   "whitehead",
+   "leibniz"
+  ],
+  "hume": [
+   "bayle",
+   "aristoteles",
+   "leibniz"
+  ],
+  "thoreau": [
+   "locke",
+   "rousseau",
+   "laboetie"
+  ],
+  "nietzsche": [
+   "aristoteles",
+   "marx",
+   "hobbes"
+  ],
+  "voltaire": [
+   "spinoza",
+   "platon",
+   "aristoteles"
+  ],
+  "newton": [
+   "descartes",
+   "fermat",
+   "huygens"
+  ],
+  "buber": [
+   "aristoteles",
+   "durkheim",
+   "platon"
+  ],
+  "pico": [
+   "aristoteles",
+   "cusa",
+   "abelardo"
+  ],
+  "kropotkin": [
+   "rousseau",
+   "proudhon",
+   "tristan"
+  ],
+  "achebe": [
+   "platon",
+   "cesaire",
+   "aristoteles"
+  ],
+  "shannon": [
+   "turing",
+   "planck",
+   "peirce"
+  ],
+  "seneca": [
+   "platon",
+   "confucio",
+   "antistenes"
+  ],
+  "lilburne": [
+   "mariana",
+   "botero",
+   "bodin"
+  ],
+  "ockham": [
+   "llull",
+   "bacon_r",
+   "anselmo"
+  ],
+  "guamanpoma": [
+   "garcilaso",
+   "laboetie",
+   "mariana"
+  ],
+  "vico": [
+   "hobbes",
+   "simaqian",
+   "beda"
+  ],
+  "ibnarabi": [
+   "biruni",
+   "filon",
+   "platon"
+  ],
+  "spencer": [
+   "menger",
+   "smith",
+   "hegel"
+  ],
+  "sorjuana": [
+   "gournay",
+   "milton",
+   "lascasas"
+  ],
+  "lenin": [
+   "bakunin",
+   "mosca",
+   "rousseau"
+  ],
+  "dante": [
+   "platon",
+   "agustin",
+   "ferdousi"
+  ],
+  "madison": [
+   "hobbes",
+   "maquiavelo",
+   "locke"
+  ],
+  "abulfazl": [
+   "ashoka",
+   "erasmo",
+   "kautilya"
+  ],
+  "proudhon": [
+   "smith",
+   "owen",
+   "malthus"
+  ],
+  "ramsey": [
+   "peirce",
+   "wjames",
+   "edgeworth"
+  ],
+  "boecio": [
+   "parmenides",
+   "heraclito",
+   "pitagoras"
+  ],
+  "mauss": [
+   "kropotkin",
+   "marx",
+   "spencer"
+  ],
+  "algazel": [
+   "alhazen",
+   "platon",
+   "tales"
+  ],
+  "kelsen": [
+   "aristoteles",
+   "bentham",
+   "platon"
+  ],
+  "taylor_f": [
+   "marx",
+   "comte",
+   "smith"
+  ],
+  "diderot": [
+   "bayle",
+   "petty",
+   "aristoteles"
+  ],
+  "veblen": [
+   "george",
+   "marx",
+   "rousseau"
+  ],
+  "hegel": [
+   "platon",
+   "hume",
+   "burke"
+  ],
+  "iqbal": [
+   "freud",
+   "spencer",
+   "rammohunroy"
+  ],
+  "alberti": [
+   "hipodamo",
+   "aristoteles",
+   "bartolo"
+  ],
+  "wilson": [
+   "tocqueville",
+   "montesquieu",
+   "rousseau"
+  ],
+  "erasmo": [
+   "platon",
+   "aristoteles",
+   "savonarola"
+  ],
+  "vygotski": [
+   "jung",
+   "bergson",
+   "dewey"
+  ],
+  "spinoza": [
+   "aristoteles",
+   "arnauld",
+   "platon"
+  ],
+  "fourier": [
+   "smith",
+   "say",
+   "rousseau"
+  ],
+  "follett": [
+   "marx",
+   "maquiavelo",
+   "schmitt"
+  ],
+  "tacito": [
+   "seneca",
+   "plutarco",
+   "quintiliano"
+  ],
+  "anselmo": [
+   "parmenides",
+   "platon",
+   "euclides"
+  ],
+  "campanella": [
+   "aristoteles",
+   "bacon",
+   "botero"
+  ],
+  "aurobindo": [
+   "kant",
+   "bakunin",
+   "tonnies"
+  ],
+  "wjames": [
+   "frege",
+   "leibniz",
+   "pico"
+  ],
+  "bacon": [
+   "platon",
+   "sepulveda",
+   "parmenides"
+  ],
+  "boas": [
+   "montaigne",
+   "morgan",
+   "whumboldt"
+  ],
+  "sunyatsen": [
+   "hamilton",
+   "wanganshi",
+   "santander"
+  ],
+  "tomas": [
+   "alfonsox",
+   "graciano",
+   "ciceron"
+  ],
+  "rammohunroy": [
+   "tomas",
+   "olympe",
+   "buda"
+  ],
+  "engels": [
+   "proudhon",
+   "spencer",
+   "locke"
+  ],
+  "freud": [
+   "marx",
+   "montesquieu",
+   "platon"
+  ],
+  "kepler": [
+   "erasmo",
+   "ptolomeo",
+   "galeno"
+  ],
+  "burke": [
+   "hobbes",
+   "locke",
+   "herder"
+  ],
+  "clausewitz": [
+   "rousseau",
+   "cantillon",
+   "bayes"
+  ],
+  "mlk": [
+   "merleau",
+   "agustin",
+   "dewey"
+  ],
+  "gayo": [
+   "ciceron",
+   "platon",
+   "parmenides"
+  ],
+  "montchrestien": [
+   "pacioli",
+   "azpilcueta",
+   "vives"
+  ],
+  "ferguson": [
+   "mandeville",
+   "quesnay",
+   "aristoteles"
+  ],
+  "nizam": [
+   "platon",
+   "solon",
+   "ferdousi"
+  ],
+  "zhuxi": [
+   "ibntufail",
+   "tales",
+   "anaxagoras"
+  ],
+  "marsilio": [
+   "tomas",
+   "dante",
+   "alfonsox"
+  ],
+  "huygens": [
+   "galileo",
+   "kepler",
+   "diofanto"
+  ],
+  "caldas": [
+   "montesquieu",
+   "bayes",
+   "condorcet"
+  ],
+  "capella": [
+   "vasubandhu",
+   "hipatia",
+   "parmenides"
+  ],
+  "epicteto": [
+   "antistenes",
+   "seneca",
+   "aristoteles"
+  ],
+  "jenofonte": [
+   "platon",
+   "antistenes",
+   "herodoto"
+  ],
+  "fermat": [
+   "galileo",
+   "kepler",
+   "bacon"
+  ],
+  "diogenes": [
+   "protagoras",
+   "socrates",
+   "democrito"
+  ],
+  "mawardi": [
+   "ferdousi",
+   "platon",
+   "confucio"
+  ],
+  "buridan": [
+   "llull",
+   "aristoteles",
+   "platon"
+  ],
+  "antistenes": [
+   "democrito",
+   "parmenides",
+   "protagoras"
+  ],
+  "ferdousi": [
+   "platon",
+   "anaximandro",
+   "aristoteles"
+  ],
+  "herder": [
+   "leibniz",
+   "aristoteles",
+   "platon"
+  ],
+  "maquiavelo": [
+   "platon",
+   "aristoteles",
+   "moro"
+  ],
+  "guicciardini": [
+   "plutarco",
+   "tucidides",
+   "platon"
+  ],
+  "bergson": [
+   "darwin",
+   "aristoteles",
+   "cavendish"
+  ],
+  "shenkuo": [
+   "ptolomeo",
+   "brahmagupta",
+   "teofrasto"
+  ],
+  "abelardo": [
+   "platon",
+   "aristoteles",
+   "parmenides"
+  ],
+  "winstanley": [
+   "campanella",
+   "althusius",
+   "aristoteles"
+  ],
+  "sarmiento": [
+   "caldas",
+   "montesquieu",
+   "bolivar"
+  ],
+  "cantillon": [
+   "mandeville",
+   "azpilcueta",
+   "aristoteles"
+  ],
+  "zenoncitio": [
+   "platon",
+   "parmenides",
+   "protagoras"
+  ],
+  "nebrija": [
+   "valla",
+   "aristoteles",
+   "platon"
+  ],
+  "milton": [
+   "montaigne",
+   "aristoteles",
+   "galileo"
+  ],
+  "hildegarda": [
+   "platon",
+   "plotino",
+   "hipocrates"
+  ],
+  "bodin": [
+   "aristoteles",
+   "vitoria",
+   "maquiavelo"
+  ],
+  "bacon_r": [
+   "platon",
+   "aristoteles",
+   "sextoempirico"
+  ],
+  "vasubandhu": [
+   "buda",
+   "protagoras",
+   "tales"
+  ],
+  "lovelace": [
+   "leibniz",
+   "fourier",
+   "quetelet"
+  ],
+  "cusa": [
+   "platon",
+   "aristoteles",
+   "abelardo"
+  ],
+  "sextoempirico": [
+   "parmenides",
+   "jenofanes",
+   "wangchong"
+  ],
+  "hipatia": [
+   "euclides",
+   "parmenides",
+   "galeno"
+  ],
+  "dewey": [
+   "herder",
+   "mill",
+   "kant"
+  ],
+  "vives": [
+   "aristoteles",
+   "pacioli",
+   "platon"
+  ],
+  "fazang": [
+   "confucio",
+   "laozi",
+   "platon"
+  ],
+  "tertuliano": [
+   "antistenes",
+   "epicteto",
+   "diogenes"
+  ],
+  "wanganshi": [
+   "kautilya",
+   "abuyusuf",
+   "confucio"
+  ],
+  "bentham": [
+   "rousseau",
+   "montesquieu",
+   "platon"
+  ],
+  "nezahualcoyotl": [
+   "bartolo",
+   "pizan",
+   "marsilio"
+  ],
+  "ibnjaldun": [
+   "polibio",
+   "beda",
+   "aristoteles"
+  ],
+  "pacioli": [
+   "oresme",
+   "platon",
+   "abuyusuf"
+  ],
+  "calvino": [
+   "platon",
+   "tomas",
+   "savonarola"
+  ],
+  "jefferson": [
+   "rousseau",
+   "franklin",
+   "montesquieu"
+  ],
+  "azpilcueta": [
+   "aristoteles",
+   "platon",
+   "oresme"
+  ],
+  "molina": [
+   "vitoria",
+   "aristoteles",
+   "agustin"
+  ],
+  "abuyusuf": [
+   "platon",
+   "solon",
+   "aristoteles"
+  ],
+  "plutarco": [
+   "epicteto",
+   "seneca",
+   "tucidides"
+  ],
+  "wycliffe": [
+   "marsilio",
+   "aristoteles",
+   "platon"
+  ],
+  "rumi": [
+   "aristoteles",
+   "almasudi",
+   "platon"
+  ],
+  "arquimedes": [
+   "hipocrates",
+   "teofrasto",
+   "pitagoras"
+  ],
+  "gandhi": [
+   "bakunin",
+   "locke",
+   "rousseau"
+  ],
+  "moro": [
+   "pico",
+   "aristoteles",
+   "pacioli"
+  ],
+  "arnauld": [
+   "aristoteles",
+   "platon",
+   "parmenides"
+  ],
+  "wangchong": [
+   "confucio",
+   "tales",
+   "laozi"
+  ],
+  "plotino": [
+   "heraclito",
+   "parmenides",
+   "tales"
+  ],
+  "juansalisbury": [
+   "platon",
+   "graciano",
+   "aristoteles"
+  ],
+  "alfarabi": [
+   "confucio",
+   "alkindi",
+   "socrates"
+  ],
+  "xunzi": [
+   "zhuangzi",
+   "mozi",
+   "aristoteles"
+  ],
+  "dogen": [
+   "ibnarabi",
+   "confucio",
+   "nagarjuna"
+  ],
+  "tucidides": [
+   "sunzi",
+   "heraclito",
+   "gorgias"
+  ],
+  "quesnay": [
+   "mandeville",
+   "petty",
+   "azpilcueta"
+  ],
+  "filon": [
+   "parmenides",
+   "ciceron",
+   "zenoncitio"
+  ],
+  "platon": [
+   "antistenes",
+   "tales",
+   "anaxagoras"
+  ],
+  "mandeville": [
+   "aristoteles",
+   "petty",
+   "platon"
+  ],
+  "hanfei": [
+   "mencio",
+   "confucio",
+   "zhuangzi"
+  ],
+  "justiniano": [
+   "ciceron",
+   "platon",
+   "boecio"
+  ],
+  "almasudi": [
+   "platon",
+   "aristoteles",
+   "hipodamo"
+  ],
+  "althusius": [
+   "vitoria",
+   "aristoteles",
+   "maquiavelo"
+  ],
+  "ulpiano": [
+   "ciceron",
+   "platon",
+   "seneca"
+  ],
+  "ptolomeo": [
+   "arquimedes",
+   "hipocrates",
+   "teofrasto"
+  ],
+  "peirce": [
+   "alkindi",
+   "rousseau",
+   "hume"
+  ],
+  "marcoaurelio": [
+   "quintiliano",
+   "plutarco",
+   "seneca"
+  ],
+  "salustio": [
+   "polibio",
+   "simaqian",
+   "herodoto"
+  ],
+  "vitoria": [
+   "aristoteles",
+   "graciano",
+   "platon"
+  ],
+  "alfonsox": [
+   "gayo",
+   "ulpiano",
+   "maimonides"
+  ],
+  "savonarola": [
+   "aristoteles",
+   "socrates",
+   "platon"
+  ],
+  "isidoro": [
+   "capella",
+   "parmenides",
+   "platon"
+  ],
+  "ashoka": [
+   "mencio",
+   "kautilya",
+   "teofrasto"
+  ],
+  "laozi": [
+   "confucio",
+   "pitagoras",
+   "mozi"
+  ],
+  "oresme": [
+   "marsilio",
+   "platon",
+   "dante"
+  ],
+  "graciano": [
+   "shafii",
+   "ciceron",
+   "gayo"
+  ],
+  "simaqian": [
+   "herodoto",
+   "dongzhongshu",
+   "polibio"
+  ],
+  "mencio": [
+   "antistenes",
+   "aristoteles",
+   "zhuangzi"
+  ],
+  "isocrates": [
+   "socrates",
+   "pericles",
+   "protagoras"
+  ],
+  "brahmagupta": [
+   "euclides",
+   "diofanto",
+   "ptolomeo"
+  ],
+  "fibonacci": [
+   "euclides",
+   "diofanto",
+   "ptolomeo"
+  ],
+  "murasaki": [
+   "confucio",
+   "platon",
+   "alfarabi"
+  ],
+  "zhuangzi": [
+   "mencio",
+   "mozi",
+   "parmenides"
+  ],
+  "kautilya": [
+   "shangyang",
+   "jenofonte",
+   "platon"
+  ],
+  "dionisiotracio": [
+   "patanjali",
+   "gorgias",
+   "isocrates"
+  ],
+  "gorgias": [
+   "sofocles",
+   "esquilo",
+   "parmenides"
+  ],
+  "hipocrates": [
+   "democrito",
+   "anaxagoras",
+   "pitagoras"
+  ],
+  "copernico": [
+   "shenkuo",
+   "aristoteles",
+   "platon"
+  ],
+  "ciceron": [
+   "sofocles",
+   "confucio",
+   "aristoteles"
+  ],
+  "sahagun": [
+   "erasmo",
+   "xuanzang",
+   "lascasas"
+  ],
+  "shangyang": [
+   "mozi",
+   "sunzi",
+   "solon"
+  ],
+  "panini": [
+   "esquilo",
+   "sofocles",
+   "buda"
+  ],
+  "franklin": [
+   "locke",
+   "althusius",
+   "descartes"
+  ],
+  "agustin": [
+   "parmenides",
+   "tertuliano",
+   "confucio"
+  ],
+  "xuanzang": [
+   "confucio",
+   "platon",
+   "parmenides"
+  ],
+  "bhartrhari": [
+   "vasubandhu",
+   "platon",
+   "nagarjuna"
+  ],
+  "shotoku": [
+   "shangyang",
+   "ashoka",
+   "heraclito"
+  ],
+  "lucrecio": [
+   "platon",
+   "dionisiotracio",
+   "heraclito"
+  ],
+  "mozi": [
+   "laozi",
+   "buda",
+   "hipocrates"
+  ],
+  "benito": [
+   "platon",
+   "agustin",
+   "confucio"
+  ],
+  "patanjali": [
+   "gorgias",
+   "mahavira",
+   "isocrates"
+  ],
+  "nagarjuna": [
+   "mahavira",
+   "sextoempirico",
+   "platon"
+  ]
+ }
+}

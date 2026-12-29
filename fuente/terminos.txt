@@ -1,0 +1,79 @@
+ley|laws?|legal|legislation|legality|ley|leyes|legal(es)?
+natural|natural (law|rights?)|human rights?|derechos? humanos?|derecho natural
+soberania|sovereign(ty)?|soberan[ií]a
+estado|states?|statehood|estado|estatal
+ciudadania|citizens?|citizenship|participation|participatory|ciudadan[ií]a|ciudadan[oa]s|participaci[oó]n
+lenguaje|languages?|linguistics?|multilingual\w*|lenguajes?|lenguas?
+gramatica|grammar|grammatical|syntax|syntactic|gram[aá]tica
+signo|semiotics?|signs?|semiosis|symbolic|semi[oó]tica
+traduccion|translations?|translating|traducci[oó]n
+interpretacion|interpretations?|interpretive|interpreting|hermeneutics?|interpretaci[oó]n
+propiedad|property|ownership|propiedad
+constitucion|constitutions?|constitutional\w*|constituci[oó]n|constitucional
+razon|reasons?|reasoning|rationality|raz[oó]n
+conocimiento|knowledge|epistemic|epistemolog\w+|conocimientos?|saberes
+metodo|methods?|methodolog\w+|m[eé]todos?|metodolog\w+
+causalidad|causal|causation|causality|causes?
+escepticismo|scepticism|skepticism|doubt
+verdad|truths?|post-truth|misinformation|disinformation|verdad|desinformaci[oó]n
+informacion|information|data|datafication|informaci[oó]n|datos
+expertos|experts?|expertise|expertos?
+complementariedad|complementarity|complementarities|pluralism|plurality|pluralismo
+algoritmo|algorithms?|algorithmic\w*|artificial intelligence|ai|machine learning|chatgpt|generative ai|llms?|large language models?|inteligencia artificial|algoritmos?
+deliberacion|deliberation|deliberative|deliberaci[oó]n
+poder|powers?|power relations|poder
+legitimidad|legitimacy|legitimation|legitimidad
+conflicto|conflicts?|contestation|polari[sz]ation|wars?|conflictos?|polarizaci[oó]n|guerra
+hegemonia|hegemon\w+|populis\w+|ideolog\w+|hegemon[ií]a|populismo
+revolucion|revolutions?|revolutionary|revoluci[oó]n
+opinion|public opinion|media|news|social media|opini[oó]n|medios
+reconocimiento|recognition|identit(y|ies)|reconocimiento|identidad(es)?
+resistencia|resistance|activis[mt]s?|protests?|social movements?|resistencia|protestas?
+discurso|discourses?|discursive|discursos?
+acto|speech acts?|performativ\w+|actos? de habla
+metafora|metaphors?|metaphorical|met[aá]foras?
+narrativa|narratives?|storytelling|stories|narrativas?|relatos?
+decolonialidad|decoloni\w+|postcolonial\w*|coloniality|colonial\w*|decolonial\w*|descoloni\w+
+justicia|justice|fair(ness)?|equity|justicia|equidad
+valor|values?|valuation|valor(es)?
+mercado|markets?|trade|mercados?
+trabajo|labou?r|work(ers?)?|employment|trabajo|trabajador\w+
+desigualdad|inequalit(y|ies)|poverty|desigualdad(es)?|pobreza
+desarrollo|development|desarrollo
+eleccion|choices?|preferences?|behaviou?ral|nudg\w+
+probabilidad|probabilit\w+|bayesian|statistical
+hacienda|tax(es|ation)?|fiscal|budget\w*|impuestos?|presupuesto\w*
+instituciones|institutions?|institutional\w*|instituciones|institucional\w*
+burocracia|bureaucra\w+|street-level|public service|administrative|burocracia|administraci[oó]n p[uú]blica
+jerarquia|hierarch\w+|elites?|jerarqu[ií]a|[eé]lites
+red|networks?|networked|redes
+poderes|separation of powers|checks and balances|accountability of power|judicial review
+federalismo|federal\w*|multilevel|multi-level|polycentric\w*|decentrali[sz]\w+|descentralizaci[oó]n
+territorio|territor\w+|land|rural|territori\w+|tierras?
+ciudad|cit(y|ies)|urban|ciudad(es)?|urban[oa]s?
+diseno|design\w*|dise[ñn]o
+plataforma|platforms?|platformi[sz]ation|digital platforms?|plataformas?
+innovacion|innovations?|innovative|innovaci[oó]n
+transparencia|transparency|accountab\w+|transparencia|rendici[oó]n de cuentas
+armonia|harmon\w+|integration
+virtud|virtues?|ethics|ethical|moral\w*|[eé]tica
+amistad|friendship|amistad
+comunidad|communit\w+|comunidad(es)?|comunitari\w+
+cuidado|care|caring|cuidados?
+cooperacion|cooperation|cooperative|collaborat\w+|coordination|cooperaci[oó]n|colabora\w+
+reciprocidad|reciproc\w+|gifts?|reciprocidad
+ritual|rituals?|ceremon\w+|rito\w*
+dignidad|dignity|dignidad
+confianza|trust\w*|distrust|confianza
+cambio|change|transitions?|transformations?|transformative|cambios?|transici[oó]n|transformaci[oó]n
+ciclo|cycles?|cyclical|ciclos?
+incertidumbre|uncertaint(y|ies)|risks?|incertidumbre|riesgos?
+complejidad|complexit(y|ies)|complex|systems? thinking|complejidad
+emergencia|emergen(t|ce)|self-organi[sz]\w+
+observador|standpoint|reflexiv\w+|observers?|situated|positionality
+entrelazamiento|entangle\w+|relational\w*|assemblages?|quantum
+posibilidad|possibilit(y|ies)|futures?|anticipat\w+|imaginar\w+|futuros?
+naturaleza|nature|ecolog\w+|biodiversity|environment\w*|ecosystems?|more-than-human|naturaleza|ambiental\w*
+resiliencia|resilien\w+|resiliencia
+sostenibilidad|sustainab\w+|sostenib\w+|sustentab\w+
+clima|climate|carbon|decarboni[sz]\w+|net zero|clim[aá]tic\w+

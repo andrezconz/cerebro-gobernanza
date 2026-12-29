@@ -7,6 +7,9 @@ from sklearn.decomposition import TruncatedSVD
 from sklearn.preprocessing import normalize
 warnings.filterwarnings('ignore')
 A=[l.rstrip('\n').split('|') for f in sorted(glob.glob('a*.txt')) for l in open(f)]
+EX={l.split('|')[0]:l.strip().split('|')[1] for l in open('extras.txt')}
+for r in A:
+  if r[0] in EX: r[9]+=','+EX[r[0]]
 I={r[0]:i for i,r in enumerate(A)};n=len(A)
 con=[l.split('|')[0] for l in open('conceptos.txt') if l.count('|')==2]
 art={};k=-1

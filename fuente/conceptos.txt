@@ -8,6 +8,9 @@ lenguaje|Lenguaje|Las palabras que hacen posible el acuerdo
 interpretacion|Interpretación|Leer un texto, una costumbre o un mundo ajeno
 propiedad|Propiedad|Lo mío, lo tuyo y lo nuestro
 constitucion|Constitución|Las reglas sobre cómo se hacen las reglas
+gramatica|Gramática de la lengua|Las reglas con que se arma una frase
+signo|Signo|Algo que está en lugar de otra cosa
+traduccion|Traducción|Llevar un sentido de un mundo a otro
 Lógica|Razonar y conocer
 razon|Razón|Pensar con argumentos que otro pueda seguir
 conocimiento|Conocimiento|Qué sabemos y cómo llegamos a saberlo
@@ -18,6 +21,7 @@ verdad|Verdad|Lo que sostiene una afirmación
 informacion|Información|La diferencia que permite decidir
 expertos|Saber experto|Cuándo confiar en quien sabe
 complementariedad|Complementariedad|Descripciones opuestas que se necesitan
+algoritmo|Algoritmo e IA|Una regla que decide por pasos
 Retórica|Persuadir y disputar
 deliberacion|Deliberación|Decidir hablando
 poder|Poder|Lograr que algo ocurra con otros o sobre otros
@@ -28,6 +32,11 @@ revolucion|Revolución|Cuando cambia el orden entero
 opinion|Opinión pública|Lo que se dice y se cree en común
 reconocimiento|Reconocimiento|Ser visto como alguien que cuenta
 resistencia|Resistencia|Negarse a obedecer con razones
+discurso|Discurso|Hablar desde un lugar y con efectos
+acto|Acto de habla|Decir algo que hace algo
+metafora|Metáfora|Pensar una cosa con otra
+narrativa|Narrativa|Contar para dar sentido
+decolonialidad|Decolonialidad|Pensar fuera del molde colonial
 Aritmética|Contar y repartir
 justicia|Justicia|Dar a cada quien lo que le corresponde
 valor|Valor|Cuánto vale algo y para quién
@@ -48,6 +57,9 @@ federalismo|Federalismo|Unirse sin fundirse
 territorio|Territorio|El lugar que también decide
 ciudad|Ciudad|Vivir juntos entre extraños
 diseno|Diseño|Dar forma a las reglas y a las cosas
+plataforma|Plataforma digital|El intermediario que pone las reglas
+innovacion|Innovación|Hacer algo que no se hacía así
+transparencia|Rendición de cuentas|Mostrar y responder por lo que se hace
 Música|Armonizar relaciones
 armonia|Armonía|Diferencias que suenan bien juntas
 virtud|Virtud|El carácter que hace buena una decisión
@@ -58,6 +70,7 @@ cooperacion|Cooperación|Hacer juntos lo que nadie puede solo
 reciprocidad|Reciprocidad|Dar, recibir y devolver
 ritual|Ritual|Gestos repetidos que unen
 dignidad|Dignidad|Lo que ninguna decisión puede quitar
+confianza|Confianza|Contar con el otro sin garantía
 Astronomía|Leer el tiempo y el cambio
 cambio|Cambio|Nada permanece igual
 ciclo|Ciclo|Lo que vuelve de otra manera
@@ -68,3 +81,6 @@ observador|Observador|Quien mira también cuenta
 entrelazamiento|Entrelazamiento|Lo que no puede describirse por separado
 posibilidad|Posibilidad|Lo que todavía puede ser
 naturaleza|Naturaleza|El mundo del que somos parte
+resiliencia|Resiliencia|Aguantar, adaptarse y cambiar
+sostenibilidad|Sostenibilidad|Que lo de hoy no agote lo de mañana
+clima|Cambio climático|El planeta que responde a lo que hacemos

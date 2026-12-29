@@ -4,6 +4,9 @@ from sklearn.metrics import roc_auc_score
 A=[]
 for f in sorted(glob.glob('a*.txt')):
   for l in open(f): A.append(l.rstrip('\n').split('|'))
+EX={l.split('|')[0]:l.strip().split('|')[1] for l in open('extras.txt')}
+for r in A:
+  if r[0] in EX: r[9]+=','+EX[r[0]]
 I={r[0]:i for i,r in enumerate(A)}
 artes=[];con=[]
 for l in open('conceptos.txt'):
@@ -50,6 +53,8 @@ from sklearn.manifold import TSNE
 F=K.feat(1);km=K.KMeans(10,n_init=300,random_state=7).fit(F);lab=km.labels_;dist=km.transform(F)
 GR=[l.strip().split('|') for l in open('grupos.txt')];pos_={lab[I[g[0]]]:k for k,g in enumerate(GR)}
 assert len(pos_)==10,'dos anclas cayeron en el mismo grupo: revisar grupos.txt'
+from sklearn.metrics import silhouette_score,adjusted_rand_score
+firm=[round(float(silhouette_score(F,lab)),2),round(float(np.mean([adjusted_rand_score(lab,K.KMeans(10,n_init=30,random_state=s).fit_predict(F)) for s in range(20,26)])),2)]
 ordd=np.argsort(dist,1);g1=[pos_[l] for l in lab];g2=[pos_[o[1]] if dist[i,o[0]]/dist[i,o[1]]>.85 else -1 for i,o in enumerate(ordd)]
 SS=.6*(K.X@K.X.T)+.4*(F@F.T);nn=[]
 for i in range(n):
@@ -57,7 +62,11 @@ for i in range(n):
 P2=TSNE(2,perplexity=28,random_state=4,metric='cosine',init='pca').fit_transform(F);P2=(P2-P2.min(0))/(P2.max(0)-P2.min(0))
 ar=[r[5] for r in A];m2=2*len(E);dg=collections.Counter()
 for a,b,_ in E: dg[ar[a]]+=1;dg[ar[b]]+=1
-D=dict(a=[[r[0],r[1],int(r[2]) if r[2] else None,int(r[3]) if r[3] else None,r[4],r[5],r[6],int(r[7]),r[8],r[9].split(','),r[10],g1[i],g2[i],nn[i],round(float(P2[i][0]),3),round(float(P2[i][1]),3)] for i,r in enumerate(A)],g=[g[1:] for g in GR],dg=dg,e=E,artes=artes,con=con,x=top,v=voces,auc=round(auc,2),nc=len(cand))
+US=json.load(open('uso.json'));MO=json.load(open('modelo.json'))
+UB=dict(t=US['titulos'],r=US['revistas'],f=US['fecha'],c={k:[v[0],v[1],v[2] if v[3]>=15 else 'pocos',v[3],US['lecturas'][k]] for k,v in US['conceptos'].items()})
+MO['prop']={k:[I[x] for x in v] for k,v in MO['prop'].items()}
+for q in('omis','areas'): MO[q]=[[I[a],I[b],s] for a,b,s in MO[q]]
+D=dict(a=[[r[0],r[1],int(r[2]) if r[2] else None,int(r[3]) if r[3] else None,r[4],r[5],r[6],int(r[7]),r[8],r[9].split(','),r[10],g1[i],g2[i],nn[i],round(float(P2[i][0]),3),round(float(P2[i][1]),3)] for i,r in enumerate(A)],g=[g[1:] for g in GR],firm=firm,uso=UB,mod=MO,dg=dg,e=E,artes=artes,con=con,x=top,v=voces,auc=round(auc,2),nc=len(cand))
 os.makedirs('../datos',exist_ok=True)
 json.dump(D,open('red.min.json','w'),ensure_ascii=False,separators=(',',':'))
 pub=dict(estado='Fichas redactadas de memoria por un modelo de lenguaje; pendientes de cotejo con las fuentes',autores=[dict(id=r[0],nombre=r[1],nacimiento=r[2],muerte=r[3],region=r[4],disciplina=r[5],obra=r[6],anio=r[7],pregunta=r[8],conceptos=r[9],postura=r[10],grupo=GR[r[11]][1],grupo_vecino=GR[r[12]][1] if r[12]>=0 else '',cotejado=False) for r in D['a']],relaciones=[dict(desde=A[a][0],hacia=A[b][0],tipo='retoma' if t else 'discute',cotejado=False) for a,b,t in E],conceptos=[dict(id=c[0],nombre=c[1],definicion=c[2],arte=artes[c[3]][0]) for c in con],cruces=[dict(a=A[i][0],b=A[j][0],comparten=c,estado='por leer') for i,j,c in top],voces=[dict(zip('id nombre pueblo region disciplina pregunta conceptos postura registro'.split(),v)) for v in voces])
@@ -66,6 +75,7 @@ def w(f,k):
   o=csv.DictWriter(open('../datos/'+f,'w',newline='',encoding='utf-8-sig'),pub[k][0].keys());o.writeheader()
   for d in pub[k]: o.writerow({a:(';'.join(b) if isinstance(b,list) else b) for a,b in d.items()})
 w('autores.csv','autores');w('relaciones.csv','relaciones');w('conceptos.csv','conceptos');w('cruces.csv','cruces')
+pub['uso']=[dict(concepto=k,titulos_por_mil_2014_2017=v[0],titulos_por_mil_2023_2026=v[1],tendencia=v[2],titulos_recientes=v[3]) for k,v in UB['c'].items()];w('uso-academico.csv','uso')
 ds=sum(A[a][8]!=A[b][8] for a,b,_ in E)
 print(n,len(E),len(cand),len(top),'auc',auc,'comp',len(max(nx.connected_components(G),key=len)))
 for i,j,c in top[:14]+top[-6:]: print(A[i][1],Y[i],'|',A[j][1],Y[j],c)

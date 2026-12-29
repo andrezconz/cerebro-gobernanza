@@ -1,0 +1,130 @@
+panini|Pāṇini|-520|-460|In|L|Ashtadhyayi|-400|norma|gramatica,metodo,ley|Unas pocas reglas bien ordenadas generan una lengua entera.|
+dionisiotracio|Dionisio Tracio|-170|-90|Gr|L|Arte gramatical|-100|saber|gramatica,lenguaje,interpretacion|La gramática es un saber práctico sobre cómo usan la lengua sus autores.|+aristoteles
+patanjali|Patañjali|-200|-120|In|L|Mahabhashya|-150|norma|gramatica,interpretacion,lenguaje|La regla describe el uso de la gente formada, no lo inventa.|+panini
+bhartrhari|Bhartrihari|450|510|In|F|Vakyapadiya|500|vinculo|lenguaje,signo,conocimiento|El sentido llega entero en la frase, no palabra por palabra.|+patanjali
+sibawayh|Sibawayh|760|796|Is|L|Al-Kitab|790|norma|gramatica,lenguaje,metodo|La lengua se ordena escuchando a quienes la hablan.|
+nebrija|Antonio de Nebrija|1444|1522|Eu|L|Gramática de la lengua castellana|1492|mando|gramatica,estado,poder|Vio la lengua como compañera del imperio.|+quintiliano
+arnauld|Antoine Arnauld|1612|1694|Eu|F|Gramática general y razonada|1660|saber|gramatica,razon,signo|Bajo las lenguas hay operaciones comunes del pensamiento.|+descartes
+whumboldt|Wilhelm von Humboldt|1767|1835|Eu|L|Sobre la diversidad de la estructura del lenguaje humano|1836|vinculo|lenguaje,interpretacion,gramatica|Cada lengua es una visión del mundo.|+herder,+kant
+grimm|Jacob Grimm|1785|1863|Eu|L|Gramática alemana|1819|vinculo|gramatica,cambio,comunidad|Las lenguas cambian con regularidad y guardan la historia de un pueblo.|+herder
+rjcuervo|Rufino José Cuervo|1844|1911|AL|L|Apuntaciones críticas sobre el lenguaje bogotano|1872|norma|lenguaje,cambio,gramatica|El habla de la gente cambia la norma, y conviene estudiarla.|+bello
+macaro|Miguel Antonio Caro|1843|1909|AL|G|Del uso en sus relaciones con el lenguaje|1881|norma|gramatica,estado,jerarquia|Unió gramática, religión y autoridad en su idea de nación.|+bello,+nunez
+sapir|Edward Sapir|1884|1939|NA|A|El lenguaje|1921|vinculo|lenguaje,interpretacion,comunidad|El mundo real se construye en parte sobre los hábitos de lengua del grupo.|+boas,+whumboldt
+whorf|Benjamin Lee Whorf|1897|1941|NA|L|Lenguaje, pensamiento y realidad|1956|saber|lenguaje,observador,interpretacion|La lengua que hablamos orienta lo que notamos.|+sapir,+einstein
+jakobson|Roman Jakobson|1896|1982|NA|L|Lingüística y poética|1960|desacuerdo|signo,lenguaje,informacion|Un mensaje cumple varias funciones a la vez.|+saussure,+shannon
+hjelmslev|Louis Hjelmslev|1899|1965|Eu|L|Prolegómenos a una teoría del lenguaje|1943|saber|signo,lenguaje,red|La lengua es forma antes que sustancia.|+saussure
+benveniste|Émile Benveniste|1902|1976|Eu|L|Problemas de lingüística general|1966|persona|lenguaje,acto,reconocimiento|Quien dice «yo» se hace sujeto al decirlo.|+saussure
+barthes|Roland Barthes|1915|1980|Eu|L|Mitologías|1957|desacuerdo|signo,hegemonia,opinion|El mito vuelve natural lo que es histórico.|+saussure
+greimas|Algirdas Julien Greimas|1917|1992|Eu|L|Semántica estructural|1966|orden|signo,narrativa,red|Los relatos comparten una estructura de papeles.|+hjelmslev,+levistrauss
+eco|Umberto Eco|1932|2016|Eu|L|Tratado de semiótica general|1975|saber|signo,interpretacion,opinion|Estudiar los signos es estudiar también cómo se engaña con ellos.|+peirce,+jakobson
+kristeva|Julia Kristeva|1941||Eu|L|Semiótica|1969|vinculo|signo,red,interpretacion|Todo texto es un mosaico de otros textos.|+bajtin,+barthes
+lotman|Yuri Lotman|1922|1993|Eu|L|La semiosfera|1984|orden|signo,red,emergencia|El sentido se produce en las fronteras entre culturas.|+bajtin,+jakobson
+carnap|Rudolf Carnap|1891|1970|Eu|F|La sintaxis lógica del lenguaje|1934|saber|lenguaje,razon,metodo|Muchos problemas filosóficos se disuelven al aclarar el lenguaje.|+frege,+russell
+tarski|Alfred Tarski|1901|1983|NA|C|El concepto de verdad en los lenguajes formalizados|1933|saber|verdad,lenguaje,razon|Ningún lenguaje rico puede definir su propia verdad.|+hilbert
+quine|W. V. O. Quine|1908|2000|NA|F|Palabra y objeto|1960|saber|traduccion,lenguaje,escepticismo|Puede haber traducciones distintas e igual de correctas.|-carnap,+tarski
+grice|Paul Grice|1913|1988|Eu|F|Lógica y conversación|1975|desacuerdo|acto,cooperacion,lenguaje|Conversar supone cooperar: decimos más de lo que decimos.|+austin
+davidson|Donald Davidson|1917|2003|NA|F|De la verdad y de la interpretación|1984|desacuerdo|interpretacion,verdad,traduccion|Entender a otro exige suponer que acierta en casi todo.|+quine,+tarski
+searle|John Searle|1932|2025|NA|F|La construcción de la realidad social|1995|norma|acto,instituciones,lenguaje|El dinero y los gobiernos existen porque los declaramos juntos.|+austin
+kripke|Saul Kripke|1940|2022|NA|F|El nombrar y la necesidad|1980|saber|lenguaje,posibilidad,verdad|Un nombre señala lo mismo en todos los mundos posibles.|-russell
+putnam_h|Hilary Putnam|1926|2016|NA|F|El significado de «significado»|1975|saber|lenguaje,expertos,comunidad|El significado no está solo en la cabeza: hay división del trabajo lingüístico.|+quine
+brandom|Robert Brandom|1950||NA|F|Hacerlo explícito|1994|norma|lenguaje,razon,reconocimiento|Afirmar es comprometerse a dar razones.|+hegel,+wittgenstein
+ricoeur|Paul Ricoeur|1913|2005|Eu|F|Tiempo y narración|1983|persona|narrativa,interpretacion,metafora|Nos comprendemos contando historias.|+gadamer,+aristoteles
+chomsky|Noam Chomsky|1928||NA|L|Estructuras sintácticas|1957|saber|gramatica,razon,lenguaje|Con medios finitos el hablante crea infinitas frases.|+arnauld,+whumboldt
+zharris|Zellig Harris|1909|1992|NA|L|Distributional Structure|1954|saber|lenguaje,metodo,informacion|Palabras que aparecen en contextos parecidos significan cosas parecidas.|
+firth|J. R. Firth|1890|1960|Eu|L|A Synopsis of Linguistic Theory|1957|saber|lenguaje,interpretacion,red|A una palabra se la conoce por las compañías que tiene.|
+halliday|M. A. K. Halliday|1925|2018|Oc|L|El lenguaje como semiótica social|1978|vinculo|lenguaje,signo,comunidad|La gramática es un recurso para hacer sentido en sociedad.|+firth
+hymes|Dell Hymes|1927|2009|NA|A|On Communicative Competence|1972|vinculo|lenguaje,comunidad,ritual|Saber una lengua es saber cuándo hablar y cuándo callar.|+jakobson,-chomsky
+labov|William Labov|1927|2024|NA|L|Modelos sociolingüísticos|1972|persona|lenguaje,desigualdad,metodo|No hay hablas deficientes: hay prejuicios sobre quienes hablan.|
+bernstein_b|Basil Bernstein|1924|2000|Eu|S|Clases, códigos y control|1971|reparto|lenguaje,desigualdad,instituciones|La escuela premia un modo de hablar que no todos traen de casa.|+durkheim
+lakoff|George Lakoff|1941||NA|L|Metáforas de la vida cotidiana|1980|saber|metafora,lenguaje,opinion|Pensamos y votamos con metáforas.|-chomsky
+hwhite|Hayden White|1928|2018|NA|H|Metahistoria|1973|saber|narrativa,interpretacion,verdad|Escribir historia es elegir una forma de contar.|+vico
+vandijk|Teun A. van Dijk|1943||Eu|L|Ideología|1998|mando|discurso,poder,hegemonia|El poder controla mentes por medio del discurso público.|
+fairclough|Norman Fairclough|1941||Eu|L|Discourse and Social Change|1992|mando|discurso,poder,cambio|Cambiar la forma de hablar también cambia las instituciones.|+foucault,+halliday,+gramsci
+wodak|Ruth Wodak|1950||Eu|L|The Politics of Fear|2015|desacuerdo|discurso,opinion,conflicto|El miedo se normaliza palabra a palabra.|+habermas
+mccloskey|Deirdre McCloskey|1942||NA|E|La retórica de la economía|1985|desacuerdo|metafora,mercado,opinion|Los economistas también persuaden con metáforas.|+smith
+fricker|Miranda Fricker|1966||Eu|F|Injusticia epistémica|2007|persona|conocimiento,justicia,reconocimiento|No creerle a alguien por quien es también es una injusticia.|
+ngugi|Ngũgĩ wa Thiong'o|1938|2025|Af|L|Descolonizar la mente|1986|persona|lenguaje,decolonialidad,resistencia|Recuperar la lengua propia es recuperar la medida del mundo.|+fanon
+glissant|Édouard Glissant|1928|2011|AL|L|Poética de la relación|1990|vinculo|traduccion,entrelazamiento,decolonialidad|Todos tienen derecho a no ser del todo transparentes.|+cesaire,+deleuze
+aguilargil|Yásnaya Elena Aguilar Gil|1981||AL|L|Ää: manifiestos sobre la diversidad lingüística|2020|persona|lenguaje,estado,decolonialidad|Las lenguas no mueren solas: los Estados las matan.|
+mignolo|Walter Mignolo|1941||AL|L|Historias locales / diseños globales|2000|saber|decolonialidad,conocimiento,territorio|Se puede pensar desde la frontera y no solo desde el centro.|+quijano,+anzaldua
+cwalsh|Catherine Walsh|1964||AL|F|Interculturalidad, Estado, sociedad|2009|vinculo|decolonialidad,estado,conocimiento|La interculturalidad no describe el país: es un proyecto por hacer.|+quijano,+freire
+castrogomez|Santiago Castro-Gómez|1958||AL|F|La hybris del punto cero|2005|saber|decolonialidad,observador,conocimiento|La Ilustración neogranadina creyó mirar desde ningún lugar.|+foucault,+quijano
+bhabha|Homi Bhabha|1949||In|L|El lugar de la cultura|1994|vinculo|traduccion,decolonialidad,interpretacion|En el espacio entre culturas nace algo que no estaba en ninguna.|+said,+derrida
+lhtsmith|Linda Tuhiwai Smith|1950||Oc|A|A descolonizar las metodologías|1999|saber|decolonialidad,metodo,resistencia|Investigar ha sido una mala palabra para los pueblos indígenas.|+ngugi,+fanon
+salton|Gerard Salton|1927|1995|NA|I|A Vector Space Model for Automatic Indexing|1975|saber|informacion,lenguaje,algoritmo|Un texto puede tratarse como un punto en un espacio de palabras.|+zharris
+weizenbaum|Joseph Weizenbaum|1923|2008|NA|I|La frontera entre el ordenador y la mente|1976|persona|algoritmo,lenguaje,dignidad|Hay decisiones que una máquina no debe tomar aunque pueda.|-turing
+hinton|Geoffrey Hinton|1947||NA|I|Learning Representations by Back-propagating Errors|1986|saber|algoritmo,red,conocimiento|Una red aprende sus propias representaciones corrigiendo errores.|
+bengio|Yoshua Bengio|1964||NA|I|A Neural Probabilistic Language Model|2003|saber|algoritmo,lenguaje,probabilidad|Las palabras parecidas quedan cerca cuando la red aprende a predecirlas.|+hinton,+shannon
+mikolov|Tomas Mikolov|1982||Eu|I|Efficient Estimation of Word Representations in Vector Space|2013|saber|algoritmo,lenguaje,informacion|El significado puede aproximarse con distancias entre vectores.|+bengio,+zharris
+vaswani|Ashish Vaswani|1986||NA|I|Attention Is All You Need|2017|saber|algoritmo,red,lenguaje|Cada palabra se entiende atendiendo a todas las demás.|+bengio
+bender|Emily M. Bender|1973||NA|L|On the Dangers of Stochastic Parrots|2021|persona|algoritmo,lenguaje,desigualdad|Un modelo puede imitar la forma sin acceder al sentido.|-vaswani,+weizenbaum
+swanson|Don R. Swanson|1924|2012|NA|I|Undiscovered Public Knowledge|1986|saber|conocimiento,informacion,posibilidad|Dos literaturas que no se citan pueden guardar juntas un hallazgo.|+popper
+pasquale|Frank Pasquale|1974||NA|D|The Black Box Society|2015|mando|algoritmo,transparencia,poder|Nos vigilan con modelos que no podemos examinar.|
+rouvroy|Antoinette Rouvroy|1974||Eu|D|Gubernamentalidad algorítmica y perspectivas de emancipación|2013|mando|algoritmo,poder,posibilidad|Gobernar por correlaciones evita hablar con las personas.|+foucault,+deleuze
+yeung|Karen Yeung|1970||Eu|D|Algorithmic Regulation: A Critical Interrogation|2018|norma|algoritmo,ley,legitimidad|Regular con algoritmos exige preguntar quién rinde cuentas.|+lessig
+danaher|John Danaher|1984||Eu|F|The Threat of Algocracy|2016|mando|algoritmo,legitimidad,deliberacion|Un gobierno por algoritmos puede acertar y aun así no ser legítimo.|
+benjamin_r|Ruha Benjamin|1978||NA|S|Race After Technology|2019|persona|algoritmo,desigualdad,diseno|Un diseño que parece neutral puede codificar viejas exclusiones.|+noble
+eubanks|Virginia Eubanks|1972||NA|P|La automatización de la desigualdad|2018|reparto|algoritmo,desigualdad,burocracia|Los sistemas automáticos se prueban primero con los pobres.|
+couldry|Nick Couldry|1958||Eu|S|The Costs of Connection|2019|mando|decolonialidad,informacion,mercado|Extraer datos prolonga la lógica colonial.|+quijano,+marx
+gillespie|Tarleton Gillespie|1973||NA|S|Custodians of the Internet|2018|norma|plataforma,opinion,ley|Moderar no es un detalle de las plataformas: es lo que ofrecen.|
+srnicek|Nick Srnicek|1982||Eu|E|Capitalismo de plataformas|2017|reparto|plataforma,mercado,informacion|La plataforma es una empresa hecha para capturar datos.|+marx
+vandijck|José van Dijck|1960||Eu|S|La sociedad de las plataformas|2018|comunes|plataforma,instituciones,mercado|Las plataformas ya organizan bienes públicos con reglas privadas.|+castells
+ansell|Chris Ansell|1957||NA|P|Collaborative Governance in Theory and Practice|2008|desacuerdo|deliberacion,confianza,cooperacion|La colaboración funciona cuando hay confianza y victorias tempranas.|+dewey
+kemerson|Kirk Emerson|1949||NA|P|An Integrative Framework for Collaborative Governance|2012|orden|cooperacion,confianza,deliberacion|Colaborar es un ciclo que se alimenta de motivación y capacidad.|+ansell,+ostrom
+klijn|Erik-Hans Klijn|1958||Eu|P|Governance Networks in the Public Sector|2016|orden|red,confianza,incertidumbre|En una red nadie manda del todo, pero alguien debe tejerla.|+rhodes
+torfing|Jacob Torfing|1960||Eu|P|Interactive Governance|2012|orden|red,innovacion,cooperacion|Problemas enredados piden soluciones hechas entre muchos.|+rhodes,+laclau
+esorensen|Eva Sørensen|1961||Eu|P|Theories of Democratic Network Governance|2007|mando|red,legitimidad,ciudadania|Las redes pueden fortalecer la democracia si alguien las cuida.|+rhodes
+bgpeters|B. Guy Peters|1944||NA|P|Governance, Politics and the State|2000|orden|estado,instituciones,red|El Estado no se retira: cambia la manera de dirigir.|+march
+jpierre|Jon Pierre|1953||Eu|P|Debating Governance|2000|orden|estado,red,legitimidad|La gobernanza pregunta cómo dirigir cuando el mando ya no basta.|
+march|James G. March|1928|2018|NA|P|Redescubriendo las instituciones|1989|norma|instituciones,eleccion,ritual|Actuamos preguntando qué es apropiado para alguien como yo.|+simon
+bovens|Mark Bovens|1957||Eu|P|Analysing and Assessing Accountability|2007|mando|transparencia,poder,instituciones|Rendir cuentas es explicarse ante quien puede juzgar.|
+sosborne|Stephen P. Osborne|1953||Eu|G|The New Public Governance?|2006|orden|red,burocracia,confianza|El servicio público se produce con otros, no se entrega.|
+moynihan|Donald Moynihan|1974||NA|G|Administrative Burden|2018|persona|burocracia,desigualdad,dignidad|Las filas y los formularios también son política.|
+lipsky|Michael Lipsky|1940||NA|P|Street-Level Bureaucracy|1980|orden|burocracia,poder,incertidumbre|La política pública la termina de hacer quien atiende la ventanilla.|
+rittel|Rittel y Webber|||NA|G|Dilemmas in a General Theory of Planning|1973|incierto|incertidumbre,conflicto,diseno|Hay problemas que no se resuelven: se vuelven a resolver.|
+kingdon|John W. Kingdon|1940||NA|P|Agendas, Alternatives, and Public Policies|1984|incierto|opinion,posibilidad,cambio|Una idea avanza cuando se abre una ventana y alguien está listo.|
+sabatier|Paul Sabatier|1944|2013|NA|P|Policy Change and Learning|1993|desacuerdo|conflicto,conocimiento,cambio|Las políticas cambian cuando compiten coaliciones con creencias.|
+dstone|Deborah Stone|1946||NA|P|Policy Paradox|1988|desacuerdo|narrativa,metafora,opinion|Toda política cuenta una historia de causas y culpables.|
+hajer|Maarten Hajer|1962||Eu|P|The Politics of Environmental Discourse|1995|desacuerdo|discurso,naturaleza,opinion|Las coaliciones se arman alrededor de relatos compartidos.|+foucault
+ffischer|Frank Fischer|1942||NA|P|Reframing Public Policy|2003|saber|discurso,deliberacion,expertos|El dato necesita un marco, y ese marco se discute.|+habermas
+dryzek|John Dryzek|1953||Oc|P|Discursive Democracy|1990|desacuerdo|discurso,deliberacion,sostenibilidad|La democracia se juega en el choque de discursos, no solo en el voto.|+habermas
+fishkin|James Fishkin|1948||NA|P|When the People Speak|2009|saber|deliberacion,opinion,probabilidad|Un grupo al azar bien informado muestra lo que la gente pensaría.|
+arnstein|Sherry Arnstein|1930|1997|NA|G|A Ladder of Citizen Participation|1969|mando|ciudadania,poder,deliberacion|Participar sin poder es un ritual vacío.|
+avritzer|Leonardo Avritzer|1959||AL|P|Los desafíos de la participación en América Latina|2014|mando|ciudadania,instituciones,deliberacion|La participación depende de cómo se diseña y dónde se instala.|+habermas
+cunill|Nuria Cunill Grau|1950||AL|G|Repensando lo público a través de la sociedad|1997|comunes|ciudadania,transparencia,estado|Lo público no se agota en lo estatal.|
+oszlak|Oscar Oszlak|1936||AL|P|La formación del Estado argentino|1982|orden|estado,burocracia,territorio|El Estado se forma penetrando territorios y resolviendo cuestiones.|+odonnell
+bresser|Luiz Carlos Bresser-Pereira|1934||AL|E|La reforma del Estado de los años noventa|1997|orden|estado,burocracia,desarrollo|Reformar el Estado es reconstruirlo, no desmontarlo.|
+ospinaw|William Ospina|1954||AL|L|¿Dónde está la franja amarilla?|1997|desacuerdo|opinion,reconocimiento,conflicto|Colombia necesita una franja que no quepa en los bandos heredados.|+gaitan
+garay|Luis Jorge Garay|1951||AL|E|Construcción de una nueva sociedad|1999|norma|legitimidad,instituciones,confianza|Sin lo público como valor, la legalidad no se sostiene.|
+fajardo|Darío Fajardo|1942||AL|A|Territorios de la agricultura colombiana|2009|comunes|territorio,propiedad,sostenibilidad|La tierra concentrada empuja al campesino hacia el páramo y la selva.|+falsborda
+aulloa|Astrid Ulloa|1964||AL|A|La construcción del nativo ecológico|2004|comunes|naturaleza,territorio,discurso|La imagen del indígena guardián también puede volverse una jaula.|+foucault,+escobar
+bcaceres|Berta Cáceres|1971|2016|AL|G|Discurso del Premio Goldman|2015|comunes|naturaleza,resistencia,territorio|Defendió los ríos como parte de la vida de los pueblos que los habitan.|
+leff|Enrique Leff|1946||AL|S|Racionalidad ambiental|2004|comunes|sostenibilidad,razon,conocimiento|La crisis ambiental es ante todo una crisis del conocimiento.|+marx,+morin
+gudynas|Eduardo Gudynas|1960||AL|P|Derechos de la naturaleza|2014|comunes|naturaleza,ley,sostenibilidad|La naturaleza puede ser sujeto y no solo recurso.|
+acosta|Alberto Acosta|1948||AL|E|El buen vivir|2013|comunes|sostenibilidad,comunidad,desarrollo|Salir del extractivismo pide otra idea de bienestar.|
+brundtland|Gro Harlem Brundtland|1939||Eu|G|Nuestro futuro común|1987|comunes|sostenibilidad,desarrollo,justicia|Desarrollarse sin quitarles a otros la posibilidad de hacerlo.|
+rockstrom|Johan Rockström|1965||Eu|C|A Safe Operating Space for Humanity|2009|comunes|sostenibilidad,clima,complejidad|El planeta tiene límites que conviene no cruzar.|+holling
+folke|Carl Folke|1955||Eu|C|Resilience: The Emergence of a Perspective|2006|incierto|resiliencia,complejidad,sostenibilidad|Resistir también es saber transformarse.|+holling
+walker_b|Brian Walker|1940||Oc|C|Resilience Thinking|2006|incierto|resiliencia,cambio,diseno|Optimizar para lo previsto vuelve frágil a un sistema.|+holling
+biermann|Frank Biermann|1967||Eu|P|Earth System Governance|2014|orden|clima,instituciones,sostenibilidad|El planeta como sistema necesita instituciones a su escala.|
+chakrabarty|Dipesh Chakrabarty|1948||In|H|El clima de la historia|2009|comunes|clima,interpretacion,naturaleza|La historia humana y la historia del planeta ya no pueden contarse por separado.|+marx,+guha
+aghosh|Amitav Ghosh|1956||In|L|El gran delirio|2016|comunes|clima,narrativa,decolonialidad|La crisis climática también es una crisis de imaginación.|
+agrawal|Arun Agrawal|1962||NA|P|Environmentality|2005|comunes|naturaleza,comunidad,poder|Quien cuida el bosque con otros cambia su idea de sí mismo.|+foucault,+ostrom
+fberkes|Fikret Berkes|1945||NA|C|Sacred Ecology|1999|saber|conocimiento,naturaleza,resiliencia|El saber local también se adapta y aprende.|+ostrom
+chess|Charlotte Hess|1950||NA|I|Los bienes comunes del conocimiento|2007|comunes|conocimiento,informacion,cooperacion|El conocimiento también es un bien común que hay que gobernar.|+ostrom
+rhardin|Russell Hardin|1940|2017|NA|P|Trust and Trustworthiness|2002|vinculo|confianza,cooperacion,eleccion|Confío en ti si creo que te importa lo que a mí me importa.|+hume
+oneillo|Onora O'Neill|1941||Eu|F|A Question of Trust|2002|vinculo|confianza,transparencia,dignidad|Más transparencia no siempre produce más confianza.|+kant
+fgsanin|Francisco Gutiérrez Sanín|1957||AL|P|El orangután con sacoleva|2014|desacuerdo|conflicto,ciudadania,instituciones|En Colombia convivieron cien años de democracia y represión.|
+christensen|Clayton Christensen|1952|2020|NA|G|El dilema de los innovadores|1997|incierto|innovacion,mercado,cambio|Escuchar solo a los mejores clientes puede hundir a una empresa.|+schumpeter
+vonhippel|Eric von Hippel|1941||NA|E|Democratizing Innovation|2005|comunes|innovacion,cooperacion,conocimiento|Quien usa algo suele inventar cómo mejorarlo.|
+guston|David H. Guston|1965||NA|P|Understanding «Anticipatory Governance»|2014|incierto|innovacion,posibilidad,incertidumbre|Anticipar no es adivinar: es prepararse para varios futuros.|+jasanoff
+stilgoe|Jack Stilgoe|1978||Eu|S|Developing a Framework for Responsible Innovation|2013|incierto|innovacion,deliberacion,cuidado|Innovar con responsabilidad es cuidar el futuro desde ahora.|+jonas
+achebe|Chinua Achebe|1930|2013|Af|L|Todo se desmorona|1958|vinculo|narrativa,decolonialidad,comunidad|Quien no cuenta su historia la recibe contada por otros.|
+gyekye|Kwame Gyekye|1939|2019|Af|F|Tradition and Modernity|1997|vinculo|comunidad,dignidad,deliberacion|La comunidad forma a la persona, pero no la agota.|+wiredu
+amadiume|Ifi Amadiume|1947||Af|A|Male Daughters, Female Husbands|1987|persona|jerarquia,decolonialidad,interpretacion|El género no ordenaba todo antes de la colonia.|
+tamale|Sylvia Tamale|1962||Af|D|Decolonization and Afro-Feminism|2020|persona|decolonialidad,ley,reconocimiento|Descolonizar la ley exige escuchar a las mujeres.|+oyewumi
+maruyama|Maruyama Masao|1914|1996|As|P|Pensamiento y comportamiento en la política japonesa moderna|1963|mando|poder,interpretacion,ciudadania|La democracia es una revolución que nunca termina.|+fukuzawa
+kojinkaratani|Kojin Karatani|1941||As|F|La estructura de la historia mundial|2010|orden|reciprocidad,mercado,estado|La historia se entiende por modos de intercambio, no solo de producción.|+marx,+mauss,+kant
+wanghui|Wang Hui|1959||Ch|H|El surgimiento del pensamiento chino moderno|2004|mando|estado,interpretacion,cambio|China no cabe en la oposición entre imperio y nación.|
+umehta|Uday Singh Mehta|1953||In|P|Liberalism and Empire|1999|mando|jerarquia,decolonialidad,razon|El liberalismo justificó gobernar a quienes llamó inmaduros.|-mill,-locke
+aroy|Arundhati Roy|1961||In|L|El álgebra de la justicia infinita|2001|persona|resistencia,narrativa,justicia|A quienes llaman «sin voz» se les ha callado o no se les ha querido oír.|+gandhi

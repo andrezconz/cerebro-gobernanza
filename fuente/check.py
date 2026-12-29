@@ -1,17 +1,18 @@
 import glob,collections
-C="ley natural soberania estado ciudadania lenguaje interpretacion propiedad constitucion razon conocimiento metodo causalidad escepticismo verdad informacion expertos complementariedad deliberacion poder legitimidad conflicto hegemonia revolucion opinion reconocimiento resistencia justicia valor mercado trabajo desigualdad desarrollo eleccion probabilidad hacienda instituciones burocracia jerarquia red poderes federalismo territorio ciudad diseno armonia virtud amistad comunidad cuidado cooperacion reciprocidad ritual dignidad cambio ciclo incertidumbre complejidad emergencia observador entrelazamiento posibilidad naturaleza".split()
+C=[l.split("|")[0] for l in open("conceptos.txt") if l.count("|")==2]
 P="mando norma reparto comunes saber incierto desacuerdo orden persona vinculo".split()
+EX={l.split('|')[0]:l.strip().split('|')[1].split(',') for l in open('extras.txt')}
 A={};n=0
 for f in sorted(glob.glob('a*.txt')):
   for i,l in enumerate(open(f),1):
     r=l.rstrip('\n').split('|')
     if len(r)!=12: print(f,i,len(r),r[0]);continue
     if r[0] in A: print('dup',r[0])
-    A[r[0]]=r
+    r[9]=','.join([r[9]]+EX.get(r[0],[]));A[r[0]]=r
     if r[8] not in P: print('prob',r[0],r[8])
     for c in r[9].split(','):
       if c not in C: print('con',r[0],c)
-    if len(set(r[9].split(',')))!=3: print('3?',r[0])
+    if len(set(r[9].split(',')))<3: print('3?',r[0])
 E=0;deg=collections.Counter()
 for k,r in A.items():
   for x in filter(None,r[11].split(',')):
