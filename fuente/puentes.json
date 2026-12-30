@@ -1,0 +1,593 @@
+{
+ "prueba": {
+  "todas ocultas": {
+   "puentes menos fama": [
+    -0.265,
+    -0.175,
+    -0.34,
+    -0.177
+   ],
+   "puentes": [
+    0.554,
+    0.114,
+    0.53,
+    0.581,
+    0.067,
+    0.165
+   ],
+   "fama": [
+    0.774,
+    0.375,
+    0.73,
+    0.817,
+    0.304,
+    0.446
+   ],
+   "conceptos": [
+    0.607,
+    0.142,
+    0.57,
+    0.651,
+    0.094,
+    0.2
+   ],
+   "con_intermediario": [
+    0.119,
+    0.0,
+    0.071,
+    0.177,
+    0.0,
+    0.0
+   ],
+   "azar_con_intermediario": [
+    0.012,
+    0.0,
+    0.009,
+    0.016,
+    0.0,
+    0.0
+   ]
+  },
+  "una oculta": {
+   "puentes menos fama": [
+    -0.06,
+    0.026,
+    -0.012,
+    0.224
+   ],
+   "puentes": [
+    0.862,
+    0.597,
+    0.822,
+    0.895,
+    0.503,
+    0.678
+   ],
+   "fama": [
+    0.877,
+    0.489,
+    0.842,
+    0.91,
+    0.401,
+    0.576
+   ],
+   "conceptos": [
+    0.607,
+    0.142,
+    0.57,
+    0.651,
+    0.094,
+    0.2
+   ],
+   "con_intermediario": [
+    0.761,
+    0.0,
+    0.68,
+    0.827,
+    0.0,
+    0.0
+   ],
+   "azar_con_intermediario": [
+    0.073,
+    0.0,
+    0.055,
+    0.091,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "posibles": 6526,
+ "lejanos": 1911,
+ "puentes": [
+  {
+   "a": "cesaire",
+   "c": "foucault",
+   "por": [
+    "nietzsche"
+   ],
+   "fuentes": 2,
+   "tipo": "comun"
+  },
+  {
+   "a": "arendt",
+   "c": "martinbarbero",
+   "por": [
+    "benjamin"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "lugones",
+   "c": "couldry",
+   "por": [
+    "quijano"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "levistrauss",
+   "c": "kojinkaratani",
+   "por": [
+    "mauss"
+   ],
+   "fuentes": 0,
+   "tipo": "comun"
+  },
+  {
+   "a": "butler",
+   "c": "aulloa",
+   "por": [
+    "foucault"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "mignolo",
+   "c": "couldry",
+   "por": [
+    "quijano"
+   ],
+   "fuentes": 0,
+   "tipo": "comun"
+  },
+  {
+   "a": "iqbal",
+   "c": "prigogine",
+   "por": [
+    "bergson"
+   ],
+   "fuentes": 0,
+   "tipo": "comun"
+  },
+  {
+   "a": "said",
+   "c": "chatterjee",
+   "por": [
+    "foucault"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "lacan",
+   "c": "dussel",
+   "por": [
+    "hegel"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "habermas",
+   "c": "aguilarv",
+   "por": [
+    "weber"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "putnam_h",
+   "c": "avritzer",
+   "por": [
+    "habermas"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "butler",
+   "c": "chatterjee",
+   "por": [
+    "foucault"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "bohr",
+   "c": "whorf",
+   "por": [
+    "einstein"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "bello",
+   "c": "jevons",
+   "por": [
+    "bentham"
+   ],
+   "fuentes": 0,
+   "tipo": "comun"
+  },
+  {
+   "a": "bello",
+   "c": "edgeworth",
+   "por": [
+    "bentham"
+   ],
+   "fuentes": 0,
+   "tipo": "comun"
+  },
+  {
+   "a": "morgenthau",
+   "c": "habermas",
+   "por": [
+    "weber"
+   ],
+   "fuentes": 2,
+   "tipo": "comun"
+  },
+  {
+   "a": "jung",
+   "c": "estzuleta",
+   "por": [
+    "freud"
+   ],
+   "fuentes": 0,
+   "tipo": "comun"
+  },
+  {
+   "a": "lacan",
+   "c": "estzuleta",
+   "por": [
+    "freud"
+   ],
+   "fuentes": 0,
+   "tipo": "comun"
+  },
+  {
+   "a": "everett",
+   "c": "feyerabend",
+   "por": [
+    "bohr"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "feyerabend",
+   "c": "wheeler",
+   "por": [
+    "bohr"
+   ],
+   "fuentes": 1,
+   "tipo": "comun"
+  },
+  {
+   "a": "foucault",
+   "c": "spivak",
+   "por": [
+    "said"
+   ],
+   "fuentes": 2,
+   "tipo": "cadena"
+  },
+  {
+   "a": "wallerstein",
+   "c": "lugones",
+   "por": [
+    "quijano"
+   ],
+   "fuentes": 2,
+   "tipo": "cadena"
+  },
+  {
+   "a": "juarismi",
+   "c": "pacioli",
+   "por": [
+    "fibonacci"
+   ],
+   "fuentes": 0,
+   "tipo": "cadena"
+  },
+  {
+   "a": "braudel",
+   "c": "quijano",
+   "por": [
+    "wallerstein"
+   ],
+   "fuentes": 1,
+   "tipo": "cadena"
+  },
+  {
+   "a": "ptolomeo",
+   "c": "sorjuana",
+   "por": [
+    "hipatia"
+   ],
+   "fuentes": 0,
+   "tipo": "cadena"
+  },
+  {
+   "a": "diofanto",
+   "c": "sorjuana",
+   "por": [
+    "hipatia"
+   ],
+   "fuentes": 0,
+   "tipo": "cadena"
+  },
+  {
+   "a": "avicena",
+   "c": "marsilio",
+   "por": [
+    "averroes"
+   ],
+   "fuentes": 2,
+   "tipo": "cadena"
+  },
+  {
+   "a": "leibniz",
+   "c": "shannon",
+   "por": [
+    "boole",
+    "wiener"
+   ],
+   "fuentes": 0,
+   "tipo": "cadena"
+  },
+  {
+   "a": "bentham",
+   "c": "rjcuervo",
+   "por": [
+    "bello"
+   ],
+   "fuentes": 0,
+   "tipo": "cadena"
+  },
+  {
+   "a": "vico",
+   "c": "spivak",
+   "por": [
+    "said"
+   ],
+   "fuentes": 1,
+   "tipo": "cadena"
+  },
+  {
+   "a": "agustin",
+   "c": "azpilcueta",
+   "por": [
+    "tomas"
+   ],
+   "fuentes": 1,
+   "tipo": "cadena"
+  },
+  {
+   "a": "condorcet",
+   "c": "sen",
+   "por": [
+    "arrow"
+   ],
+   "fuentes": 0,
+   "tipo": "cadena"
+  },
+  {
+   "a": "vonneumann",
+   "c": "sen",
+   "por": [
+    "arrow"
+   ],
+   "fuentes": 0,
+   "tipo": "cadena"
+  },
+  {
+   "a": "avicena",
+   "c": "tomas",
+   "por": [
+    "averroes"
+   ],
+   "fuentes": 2,
+   "tipo": "cadena"
+  },
+  {
+   "a": "averroes",
+   "c": "molina",
+   "por": [
+    "tomas"
+   ],
+   "fuentes": 1,
+   "tipo": "cadena"
+  },
+  {
+   "a": "averroes",
+   "c": "azpilcueta",
+   "por": [
+    "tomas"
+   ],
+   "fuentes": 1,
+   "tipo": "cadena"
+  },
+  {
+   "a": "nietzsche",
+   "c": "fanon",
+   "por": [
+    "cesaire"
+   ],
+   "fuentes": 1,
+   "tipo": "cadena"
+  },
+  {
+   "a": "nietzsche",
+   "c": "zapataolivella",
+   "por": [
+    "cesaire"
+   ],
+   "fuentes": 1,
+   "tipo": "cadena"
+  },
+  {
+   "a": "gadamer",
+   "c": "bhabha",
+   "por": [
+    "derrida"
+   ],
+   "fuentes": 1,
+   "tipo": "cadena"
+  },
+  {
+   "a": "engels",
+   "c": "mao",
+   "por": [
+    "lenin"
+   ],
+   "fuentes": 0,
+   "tipo": "cadena"
+  },
+  {
+   "a": "derrida",
+   "c": "said",
+   "por": [
+    "spivak",
+    "bhabha"
+   ],
+   "fuentes": 1,
+   "tipo": "lee"
+  },
+  {
+   "a": "anzaldua",
+   "c": "quijano",
+   "por": [
+    "mignolo"
+   ],
+   "fuentes": 0,
+   "tipo": "lee"
+  },
+  {
+   "a": "rumi",
+   "c": "bergson",
+   "por": [
+    "iqbal"
+   ],
+   "fuentes": 0,
+   "tipo": "lee"
+  },
+  {
+   "a": "einstein",
+   "c": "sapir",
+   "por": [
+    "whorf"
+   ],
+   "fuentes": 0,
+   "tipo": "lee"
+  },
+  {
+   "a": "tarski",
+   "c": "gadamer",
+   "por": [
+    "davidson"
+   ],
+   "fuentes": 1,
+   "tipo": "lee"
+  },
+  {
+   "a": "waltz",
+   "c": "bohm",
+   "por": [
+    "wendt"
+   ],
+   "fuentes": 1,
+   "tipo": "lee"
+  },
+  {
+   "a": "gramsci",
+   "c": "derrida",
+   "por": [
+    "spivak"
+   ],
+   "fuentes": 0,
+   "tipo": "lee"
+  },
+  {
+   "a": "whumboldt",
+   "c": "boas",
+   "por": [
+    "sapir",
+    "herder"
+   ],
+   "fuentes": 0,
+   "tipo": "lee"
+  },
+  {
+   "a": "justiniano",
+   "c": "abelardo",
+   "por": [
+    "graciano"
+   ],
+   "fuentes": 0,
+   "tipo": "lee"
+  },
+  {
+   "a": "weber",
+   "c": "searle",
+   "por": [
+    "habermas"
+   ],
+   "fuentes": 2,
+   "tipo": "lee"
+  },
+  {
+   "a": "pateman",
+   "c": "taylor_c",
+   "por": [
+    "fraser"
+   ],
+   "fuentes": 1,
+   "tipo": "lee"
+  },
+  {
+   "a": "peirce",
+   "c": "weber",
+   "por": [
+    "habermas"
+   ],
+   "fuentes": 1,
+   "tipo": "lee"
+  },
+  {
+   "a": "turing",
+   "c": "everett",
+   "por": [
+    "deutsch_d"
+   ],
+   "fuentes": 0,
+   "tipo": "lee"
+  },
+  {
+   "a": "saussure",
+   "c": "shannon",
+   "por": [
+    "jakobson"
+   ],
+   "fuentes": 0,
+   "tipo": "lee"
+  }
+ ]
+}

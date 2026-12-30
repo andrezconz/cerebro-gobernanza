@@ -1,0 +1,55 @@
+autor_a,intermediarios,autor_c,tramos_con_fuente,tipo
+Aimé Césaire,Friedrich Nietzsche,Michel Foucault,2,comun
+Hannah Arendt,Walter Benjamin,Jesús Martín-Barbero,1,comun
+María Lugones,Aníbal Quijano,Nick Couldry,1,comun
+Claude Lévi-Strauss,Marcel Mauss,Kojin Karatani,0,comun
+Judith Butler,Michel Foucault,Astrid Ulloa,1,comun
+Walter Mignolo,Aníbal Quijano,Nick Couldry,0,comun
+Muhammad Iqbal,Henri Bergson,Ilya Prigogine,0,comun
+Edward Said,Michel Foucault,Partha Chatterjee,1,comun
+Jacques Lacan,G. W. F. Hegel,Enrique Dussel,1,comun
+Jürgen Habermas,Max Weber,Luis F. Aguilar Villanueva,1,comun
+Hilary Putnam,Jürgen Habermas,Leonardo Avritzer,1,comun
+Judith Butler,Michel Foucault,Partha Chatterjee,1,comun
+Niels Bohr,Albert Einstein,Benjamin Lee Whorf,1,comun
+Andrés Bello,Jeremy Bentham,William Stanley Jevons,0,comun
+Andrés Bello,Jeremy Bentham,Francis Ysidro Edgeworth,0,comun
+Hans Morgenthau,Max Weber,Jürgen Habermas,2,comun
+Carl Gustav Jung,Sigmund Freud,Estanislao Zuleta,0,comun
+Jacques Lacan,Sigmund Freud,Estanislao Zuleta,0,comun
+Hugh Everett III,Niels Bohr,Paul Feyerabend,1,comun
+Paul Feyerabend,Niels Bohr,John Archibald Wheeler,1,comun
+Michel Foucault,Edward Said,Gayatri Spivak,2,cadena
+Immanuel Wallerstein,Aníbal Quijano,María Lugones,2,cadena
+Al-Juarismi,Fibonacci,Luca Pacioli,0,cadena
+Fernand Braudel,Immanuel Wallerstein,Aníbal Quijano,1,cadena
+Claudio Ptolomeo,Hipatia,Sor Juana Inés de la Cruz,0,cadena
+Diofanto,Hipatia,Sor Juana Inés de la Cruz,0,cadena
+Avicena,Averroes,Marsilio de Padua,2,cadena
+Gottfried Wilhelm Leibniz,George Boole; Norbert Wiener,Claude Shannon,0,cadena
+Jeremy Bentham,Andrés Bello,Rufino José Cuervo,0,cadena
+Giambattista Vico,Edward Said,Gayatri Spivak,1,cadena
+Agustín de Hipona,Tomás de Aquino,Martín de Azpilcueta,1,cadena
+Condorcet,Kenneth Arrow,Amartya Sen,0,cadena
+John von Neumann,Kenneth Arrow,Amartya Sen,0,cadena
+Avicena,Averroes,Tomás de Aquino,2,cadena
+Averroes,Tomás de Aquino,Luis de Molina,1,cadena
+Averroes,Tomás de Aquino,Martín de Azpilcueta,1,cadena
+Friedrich Nietzsche,Aimé Césaire,Frantz Fanon,1,cadena
+Friedrich Nietzsche,Aimé Césaire,Manuel Zapata Olivella,1,cadena
+Hans-Georg Gadamer,Jacques Derrida,Homi Bhabha,1,cadena
+Friedrich Engels,Vladímir Lenin,Mao Zedong,0,cadena
+Jacques Derrida,Gayatri Spivak; Homi Bhabha,Edward Said,1,lee
+Gloria Anzaldúa,Walter Mignolo,Aníbal Quijano,0,lee
+Yalal ad-Din Rumi,Muhammad Iqbal,Henri Bergson,0,lee
+Albert Einstein,Benjamin Lee Whorf,Edward Sapir,0,lee
+Alfred Tarski,Donald Davidson,Hans-Georg Gadamer,1,lee
+Kenneth Waltz,Alexander Wendt,David Bohm,1,lee
+Antonio Gramsci,Gayatri Spivak,Jacques Derrida,0,lee
+Wilhelm von Humboldt,Edward Sapir; Johann Gottfried Herder,Franz Boas,0,lee
+Justiniano,Graciano,Pedro Abelardo,0,lee
+Max Weber,Jürgen Habermas,John Searle,2,lee
+Carole Pateman,Nancy Fraser,Charles Taylor,1,lee
+Charles Sanders Peirce,Jürgen Habermas,Max Weber,1,lee
+Alan Turing,David Deutsch,Hugh Everett III,0,lee
+Ferdinand de Saussure,Roman Jakobson,Claude Shannon,0,lee
