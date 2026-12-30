@@ -16848,15 +16848,15 @@
    "desde": "avicena",
    "hacia": "alfarabi",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/al-ghazali/"
   },
   {
    "desde": "avicena",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/al-ghazali/"
   },
   {
    "desde": "avicena",
@@ -16904,8 +16904,8 @@
    "desde": "algazel",
    "hacia": "avicena",
    "tipo": "discute",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/al-ghazali/"
   },
   {
    "desde": "abelardo",
@@ -16932,8 +16932,8 @@
    "desde": "juansalisbury",
    "hacia": "ciceron",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/fall2025/entries/medieval-political/"
   },
   {
    "desde": "ibntufail",
@@ -16960,15 +16960,15 @@
    "desde": "maimonides",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/fall2025/entries/medieval-political/"
   },
   {
    "desde": "maimonides",
    "hacia": "alfarabi",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/fall2025/entries/medieval-political/"
   },
   {
    "desde": "zhuxi",
@@ -17023,15 +17023,15 @@
    "desde": "tomas",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/fall2025/entries/medieval-political/"
   },
   {
    "desde": "tomas",
    "hacia": "agustin",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/fall2025/entries/medieval-political/"
   },
   {
    "desde": "tomas",
@@ -17051,8 +17051,8 @@
    "desde": "dante",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/fall2025/entries/medieval-political/"
   },
   {
    "desde": "dante",
@@ -17065,8 +17065,8 @@
    "desde": "marsilio",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/fall2025/entries/medieval-political/"
   },
   {
    "desde": "ockham",
@@ -17086,8 +17086,8 @@
    "desde": "oresme",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/fall2025/entries/medieval-political/"
   },
   {
    "desde": "oresme",
@@ -19235,8 +19235,8 @@
    "desde": "hayek",
    "hacia": "menger",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/"
   },
   {
    "desde": "hayek",
@@ -19284,8 +19284,8 @@
    "desde": "mises",
    "hacia": "menger",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/"
   },
   {
    "desde": "pauli",
@@ -20089,22 +20089,22 @@
    "desde": "ostrom",
    "hacia": "hardin",
    "tipo": "discute",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://mcginnis.pages.iu.edu/eoaspolsmaster.pdf"
   },
   {
    "desde": "ostrom",
    "hacia": "olson",
    "tipo": "discute",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://mcginnis.pages.iu.edu/eoaspolsmaster.pdf"
   },
   {
    "desde": "ostrom",
    "hacia": "vostrom",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://mcginnis.pages.iu.edu/eoaspolsmaster.pdf"
   },
   {
    "desde": "vostrom",
@@ -20117,8 +20117,8 @@
    "desde": "vostrom",
    "hacia": "wilson",
    "tipo": "discute",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://www.wikipedia.com/wiki/Vincent_Ostrom"
   },
   {
    "desde": "north",
@@ -20306,15 +20306,15 @@
    "desde": "lakatos",
    "hacia": "popper",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/win2024/entries/economics/"
   },
   {
    "desde": "lakatos",
    "hacia": "kuhn",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/archives/win2024/entries/economics/"
   },
   {
    "desde": "morin",
@@ -20593,36 +20593,36 @@
    "desde": "freire",
    "hacia": "fanon",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://iep.utm.edu/freire/"
   },
   {
    "desde": "freire",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://iep.utm.edu/freire/"
   },
   {
    "desde": "falsborda",
    "hacia": "freire",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://revistas.uis.edu.co/index.php/revistacyp/article/download/15692/13632/107661"
   },
   {
    "desde": "falsborda",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://revistas.uis.edu.co/index.php/revistacyp/article/download/15692/13632/107661"
   },
   {
    "desde": "camilotorres",
    "hacia": "falsborda",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://revistas.uis.edu.co/index.php/revistacyp/article/download/15692/13632/107661"
   },
   {
    "desde": "gomezdavila",
@@ -21202,8 +21202,8 @@
    "desde": "sen",
    "hacia": "rawls",
    "tipo": "discute",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/capability-approach/"
   },
   {
    "desde": "nussbaum",
@@ -21216,8 +21216,8 @@
    "desde": "nussbaum",
    "hacia": "sen",
    "tipo": "retoma",
-   "cotejado": false,
-   "fuente": ""
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/capability-approach/"
   },
   {
    "desde": "cohen_g",

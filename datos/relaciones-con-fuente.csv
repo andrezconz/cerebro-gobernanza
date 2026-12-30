@@ -1,118 +1,177 @@
-desde,hacia,tipo,fuente,seccion,nota
-foucault,nietzsche,retoma,https://plato.stanford.edu/entries/foucault/,3.3,Toma la genealogía de la moral
-foucault,heidegger,retoma,https://plato.stanford.edu/entries/foucault/,2,Fue uno de sus grandes intereses de formación
-foucault,kant,retoma y discute,https://plato.stanford.edu/entries/foucault/,3 y 3.2.4,Invierte la pregunta crítica de Kant
-foucault,marx,retoma y discute,https://plato.stanford.edu/entries/foucault/,2 y 3.2.4,Parte del marxismo y luego se aparta
-butler,foucault,retoma,https://plato.stanford.edu/entries/foucault/,3.5,Lleva al género la idea del sexo como norma
-marx,hegel,retoma y discute,https://plato.stanford.edu/entries/marx/,2.2 y 2.4,Critica y rehace su idealismo
-engels,marx,retoma,https://plato.stanford.edu/entries/marx/,2.1,Escribieron juntos La ideología alemana
-cohen_g,marx,retoma,https://plato.stanford.edu/entries/marx/,2.4,Reconstruye el materialismo histórico
-weil,marx,discute,https://plato.stanford.edu/entries/marx/,2.4,Critica que la historia tenga un propósito
-weber,kant,retoma y discute,https://plato.stanford.edu/entries/weber/,2.2,Usa su ética del deber y duda de la razón universal
-weber,nietzsche,retoma y discute,https://plato.stanford.edu/entries/weber/,2.2,"Adopta su diagnóstico, no su salida"
-weber,marx,discute,https://plato.stanford.edu/entries/weber/,Introducción,Ofrece una explicación no marxista del capitalismo
-strauss_l,weber,retoma y discute,https://plato.stanford.edu/entries/weber/,6.1 y 7,Critica su teoría de la legitimidad
-habermas,weber,retoma y discute,https://plato.stanford.edu/entries/weber/,6.1 y 7,Discute su democracia de líderes
-horkheimer,weber,retoma,https://plato.stanford.edu/entries/weber/,7,Retoma las tensiones de la modernidad
-aron,weber,retoma y discute,https://plato.stanford.edu/entries/weber/,7,Se apropia de él con distancia crítica
-morgenthau,weber,retoma,https://plato.stanford.edu/entries/weber/,7,Toma sus ideas sobre política de poder
-schmitt,weber,retoma,https://plato.stanford.edu/entries/weber/,6.2 y 7,Se apropia de su democracia de líderes
-habermas,kant,retoma y discute,https://plato.stanford.edu/entries/habermas/,3.4 y 3.5,Vuelve diálogo su prueba de universalidad
-habermas,hegel,retoma y discute,https://plato.stanford.edu/entries/habermas/,1.3,Se inscribe en esa tradición crítica
-habermas,marx,retoma y discute,https://plato.stanford.edu/entries/habermas/,1.3 y 2.4.1,Reconstruye y critica su teoría social
-habermas,horkheimer,retoma y discute,https://plato.stanford.edu/entries/habermas/,1.1 y 2.4.3,Critica los fundamentos de la primera teoría crítica
-habermas,adorno,retoma y discute,https://plato.stanford.edu/entries/habermas/,1.1 y 2.4,Fue su asistente y rehace su idea de reificación
-habermas,luhmann,discute,https://plato.stanford.edu/entries/habermas/,1.4 y 2.3.2,Rechaza su idea de legitimidad
-habermas,rawls,discute,https://plato.stanford.edu/entries/habermas/,2.4.2 y 3.4,Marca distancia con su teoría de la justicia
-habermas,fraser,retoma,https://plato.stanford.edu/entries/habermas/,1.2,Acepta su crítica: hay varias esferas públicas
-honneth,habermas,retoma y discute,https://plato.stanford.edu/entries/habermas/,2.3.2 y 2.4.3,Discute su idea de sistemas
-dussel,habermas,retoma y discute,https://plato.stanford.edu/entries/habermas/,3.8,Critica su universalismo
-habermas,austin,retoma,https://plato.stanford.edu/entries/habermas/,2.1 y 2.2.2,Construye sobre los actos de habla
-habermas,searle,retoma,https://plato.stanford.edu/entries/habermas/,2.1,Usa su teoría de la fuerza ilocutiva
-putnam_h,habermas,discute,https://plato.stanford.edu/entries/habermas/,3.5,Niega que ética y moral se separen tan claro
-gadamer,heidegger,retoma,https://plato.stanford.edu/entries/gadamer/,2.2,Desarrolla su hermenéutica
-gadamer,aristoteles,retoma,https://plato.stanford.edu/entries/gadamer/,2.1,Toma la prudencia como modelo de comprensión
-gadamer,platon,retoma,https://plato.stanford.edu/entries/gadamer/,2.1,Aprende de él la forma del diálogo
-gadamer,hegel,discute,https://plato.stanford.edu/entries/gadamer/,4,Se opone a una reflexión que se completa
-gadamer,kant,discute,https://plato.stanford.edu/entries/gadamer/,2.3 y 6,Critica una estética reducida al gusto
-habermas,gadamer,discute,https://plato.stanford.edu/entries/gadamer/,3.4,Le discute la defensa de la tradición
-derrida,gadamer,discute,https://plato.stanford.edu/entries/gadamer/,3.5,Duda de que el acuerdo sea lo primero
-davidson,gadamer,retoma y discute,https://plato.stanford.edu/entries/gadamer/,2.3 y 3.3,Debaten si el lenguaje encierra la comprensión
-macintyre,gadamer,retoma,https://plato.stanford.edu/entries/gadamer/,Introducción,Retoma sus ideas
-brandom,gadamer,retoma,https://plato.stanford.edu/entries/gadamer/,Introducción,Retoma sus ideas
-arendt,aristoteles,retoma,https://plato.stanford.edu/entries/arendt/,2 y 4,Recupera la acción como praxis
-arendt,heidegger,retoma,https://plato.stanford.edu/entries/arendt/,1 y 2,Estudió con él y usa su método
-arendt,jaspers,retoma,https://plato.stanford.edu/entries/arendt/,1,Dirigió su tesis
-arendt,kant,retoma,https://plato.stanford.edu/entries/arendt/,6.3 y 6.4,Funda el juicio político en su tercera crítica
-arendt,agustin,retoma y discute,https://plato.stanford.edu/entries/arendt/,2,Le dedica su tesis y critica su olvido del mundo
-arendt,platon,discute,https://plato.stanford.edu/entries/arendt/,6.5,Defiende la opinión contra él
-arendt,benjamin,retoma,https://plato.stanford.edu/entries/arendt/,2,Toma su idea de una historia en fragmentos
-arendt,hobbes,discute,https://plato.stanford.edu/entries/arendt/,6.5,Le critica rebajar la opinión
-hume,locke,retoma y discute,https://plato.stanford.edu/entries/hume/,2.1 y 2.3,Parte de su empirismo y lo pone en duda
-hume,hobbes,retoma,https://plato.stanford.edu/entries/hume/,4.2,Coincide sobre la dureza del estado de naturaleza
-hume,mandeville,retoma,https://plato.stanford.edu/entries/hume/,3.1,Usa su distinción de las pasiones
-kant,hume,discute,https://plato.stanford.edu/entries/hume/,2.2,Responde a su división del conocimiento
-smith,hume,retoma y discute,https://plato.stanford.edu/entries/hume/,4.4,Lee su ética como utilitarismo
-bentham,hume,retoma,https://plato.stanford.edu/entries/hume/,4.4,Encuentra en él inspiración
-averroes,aristoteles,retoma,https://plato.stanford.edu/entries/ibn-rushd/,1.2 y 4,Comenta casi toda su obra
-averroes,galeno,retoma y discute,https://plato.stanford.edu/entries/ibn-rushd/,7,Lo comenta y cada vez lo critica más
-averroes,platon,retoma y discute,https://plato.stanford.edu/entries/ibn-rushd/,8,Comenta la República con reparos
-averroes,avicena,discute,https://plato.stanford.edu/entries/ibn-rushd/,2,Rechaza su idea de demostración
-averroes,alfarabi,retoma y discute,https://plato.stanford.edu/entries/ibn-rushd/,2,Toma su dialéctica y discute su lógica
-averroes,algazel,discute,https://plato.stanford.edu/entries/ibn-rushd/,6.2 y 4,Responde a su crítica de los filósofos
-averroes,ptolomeo,discute,https://plato.stanford.edu/entries/ibn-rushd/,4,Desconfía de su cosmología
-maimonides,averroes,retoma,https://plato.stanford.edu/entries/ibn-rushd/,9.2,Consiguió y elogió sus comentarios
-tomas,averroes,discute,https://plato.stanford.edu/entries/ibn-rushd/,9.3,Rechaza lecturas suyas de Aristóteles
-ibnjaldun,averroes,retoma,https://plato.stanford.edu/entries/ibn-rushd/,9.1,Lo estudió y lo usa en la Muqaddima
-habermas,arendt,discute,https://plato.stanford.edu/entries/feminist-power/,1,Dice que su idea de poder deja por fuera lo estratégico
-foucault,freud,discute,https://plato.stanford.edu/entries/feminist-power/,3.5,Niega que el poder sea ante todo represión
-butler,freud,retoma,https://plato.stanford.edu/entries/feminist-power/,3.5,Cruza la sujeción con la psique
-fraser,pateman,discute,https://plato.stanford.edu/entries/feminist-power/,3.2,Rechaza el modelo de amo y sometida
-fraser,foucault,discute,https://plato.stanford.edu/entries/feminist-power/,3.5,Le reclama no decir por qué resistir
-young,beauvoir,retoma y discute,https://plato.stanford.edu/entries/feminist-power/,3.1,Amplía su análisis y le critica descuidar el cuerpo
-young,merleau,retoma,https://plato.stanford.edu/entries/feminist-power/,3.1,Usa su cuerpo vivido
-young,foucault,retoma,https://plato.stanford.edu/entries/feminist-power/,2,Entiende el poder como acción
-young,marx,discute,https://plato.stanford.edu/entries/feminist-power/,3.3,Rechaza añadir el género como un apéndice
-lugones,quijano,retoma,https://plato.stanford.edu/entries/feminist-power/,3.6,Construye sobre la colonialidad del poder
-morgenthau,hobbes,retoma,https://plato.stanford.edu/entries/realism-intl-relations/,2.2,Adopta su visión de la naturaleza humana
-waltz,hobbes,retoma,https://plato.stanford.edu/entries/realism-intl-relations/,1.3,Pone la anarquía en el centro
-waltz,morgenthau,discute,https://plato.stanford.edu/entries/realism-intl-relations/,3.1,Presenta su teoría como remedio a la suya
-wendt,waltz,discute,https://plato.stanford.edu/entries/realism-intl-relations/,3.2,Dice que la anarquía se construye
-aron,morgenthau,discute,https://plato.stanford.edu/entries/realism-intl-relations/,2.2,Duda de que el poder explique toda política exterior
-hobbes,tucidides,retoma,https://plato.stanford.edu/entries/realism-intl-relations/,1.1,Su historia lo inspiró
-cesaire,sartre,discute,https://plato.stanford.edu/entries/negritude/,8,Rechaza un universal que lo diluya
-senghor,sartre,discute,https://plato.stanford.edu/entries/negritude/,4,Se define contra su lectura de la negritud
-sartre,marx,retoma,https://plato.stanford.edu/entries/negritude/,4,Mantiene al proletariado como clase revolucionaria
-senghor,bergson,retoma,https://plato.stanford.edu/entries/negritude/,7,Adopta la intuición y el impulso vital
-senghor,marx,retoma y discute,https://plato.stanford.edu/entries/negritude/,8,Relee al joven Marx contra el economicismo
-cesaire,nietzsche,retoma,https://plato.stanford.edu/entries/negritude/,6,Usa lo dionisíaco y lo apolíneo
-senghor,nietzsche,retoma,https://plato.stanford.edu/entries/negritude/,6,Usa lo dionisíaco y lo apolíneo
-einstein,planck,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,1,Usa el cuanto para explicar el efecto fotoeléctrico
-born,schrodinger,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,1,Da lectura estadística a su función de onda
-schrodinger,heisenberg,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,1,Formula de otro modo la mecánica cuántica
-heisenberg,bohr,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,3,Se guía por la correspondencia
-pauli,bohr,discute,https://plato.stanford.edu/entries/qm-copenhagen/,3,La exclusión tensiona su modelo atómico
-bohr,born,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,4,Acepta su lectura estadística
-bohr,schrodinger,discute,https://plato.stanford.edu/entries/qm-copenhagen/,6,Niega que la onda sea una cosa real
-bohr,einstein,discute,https://plato.stanford.edu/entries/qm-copenhagen/,4,Responde a su paradoja de 1935
-wigner,vonneumann,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,9,Sigue su sugerencia sobre el observador
-bohr,kant,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,2,Kant influyó en su pensamiento
-popper,heisenberg,discute,https://plato.stanford.edu/entries/qm-copenhagen/,8,Apunta a su versión de la complementariedad
-bohm,heisenberg,discute,https://plato.stanford.edu/entries/qm-copenhagen/,8,Apunta a su versión de la complementariedad
-feyerabend,bohr,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,8,Analiza la complementariedad y pide volver a él
-feyerabend,heisenberg,discute,https://plato.stanford.edu/entries/qm-copenhagen/,8,Lo usa como blanco de su crítica
-vitoria,tomas,retoma,https://plato.stanford.edu/entries/colonialism/,2,Aplica su derecho natural a la conquista
-lenin,marx,retoma,https://plato.stanford.edu/entries/colonialism/,4,Su análisis colonial sigue al de Marx
-said,foucault,retoma,https://plato.stanford.edu/entries/colonialism/,5,Aplica su análisis del discurso a Oriente
-spivak,said,retoma,https://plato.stanford.edu/entries/colonialism/,5,Amplía su problema de la representación
-lascasas,sepulveda,discute,https://plato.stanford.edu/entries/liberation/,1.1,Defiende la humanidad de los pueblos de América
-dussel,hegel,discute,https://plato.stanford.edu/entries/liberation/,3.2,Critica su totalidad
-dussel,marx,discute,https://plato.stanford.edu/entries/liberation/,3.2,Lo incluye en la misma crítica
-dussel,mignolo,retoma,https://plato.stanford.edu/entries/liberation/,3.2,Dialogan sobre el giro decolonial
-dussel,castrogomez,retoma,https://plato.stanford.edu/entries/liberation/,3.2,Dialogan sobre el giro decolonial
-mariategui,marx,retoma y discute,https://plato.stanford.edu/entries/latin-american-philosophy/,2.3,Se aparta del marxismo ortodoxo
-ggutierrez,lascasas,retoma,https://plato.stanford.edu/entries/latin-american-metaphilosophy/,1.1,El lascasianismo sigue vivo en su obra
-hanfei,shangyang,retoma y discute,https://plato.stanford.edu/entries/chinese-legalism/,1 y 4.2,Se presenta como quien mejora sus ideas
-hanfei,confucio,discute,https://plato.stanford.edu/entries/chinese-legalism/,6,Ataca a sus seguidores
-hanfei,mozi,discute,https://plato.stanford.edu/entries/chinese-legalism/,6,Ataca a sus seguidores
-hanfei,xunzi,retoma,https://plato.stanford.edu/entries/chinese-legalism/,Notas,Se le considera su discípulo
+desde,hacia,tipo,fuente,seccion,nota,frente,ronda
+foucault,nietzsche,retoma,https://plato.stanford.edu/entries/foucault/,3.3,Toma la genealogía de la moral,filosofia,1
+foucault,heidegger,retoma,https://plato.stanford.edu/entries/foucault/,2,Fue uno de sus grandes intereses de formación,filosofia,1
+foucault,kant,retoma y discute,https://plato.stanford.edu/entries/foucault/,3 y 3.2.4,Invierte la pregunta crítica de Kant,filosofia,1
+foucault,marx,retoma y discute,https://plato.stanford.edu/entries/foucault/,2 y 3.2.4,Parte del marxismo y luego se aparta,filosofia,1
+butler,foucault,retoma,https://plato.stanford.edu/entries/foucault/,3.5,Lleva al género la idea del sexo como norma,filosofia,1
+marx,hegel,retoma y discute,https://plato.stanford.edu/entries/marx/,2.2 y 2.4,Critica y rehace su idealismo,economia,1
+engels,marx,retoma,https://plato.stanford.edu/entries/marx/,2.1,Escribieron juntos La ideología alemana,filosofia,1
+cohen_g,marx,retoma,https://plato.stanford.edu/entries/marx/,2.4,Reconstruye el materialismo histórico,filosofia,1
+weil,marx,discute,https://plato.stanford.edu/entries/marx/,2.4,Critica que la historia tenga un propósito,filosofia,1
+weber,kant,retoma y discute,https://plato.stanford.edu/entries/weber/,2.2,Usa su ética del deber y duda de la razón universal,filosofia,1
+weber,nietzsche,retoma y discute,https://plato.stanford.edu/entries/weber/,2.2,"Adopta su diagnóstico, no su salida",filosofia,1
+weber,marx,discute,https://plato.stanford.edu/entries/weber/,Introducción,Ofrece una explicación no marxista del capitalismo,filosofia,1
+strauss_l,weber,retoma y discute,https://plato.stanford.edu/entries/weber/,6.1 y 7,Critica su teoría de la legitimidad,filosofia,1
+habermas,weber,retoma y discute,https://plato.stanford.edu/entries/weber/,6.1 y 7,Discute su democracia de líderes,filosofia,1
+horkheimer,weber,retoma,https://plato.stanford.edu/entries/weber/,7,Retoma las tensiones de la modernidad,filosofia,1
+aron,weber,retoma y discute,https://plato.stanford.edu/entries/weber/,7,Se apropia de él con distancia crítica,filosofia,1
+morgenthau,weber,retoma,https://plato.stanford.edu/entries/weber/,7,Toma sus ideas sobre política de poder,filosofia,1
+schmitt,weber,retoma,https://plato.stanford.edu/entries/weber/,6.2 y 7,Se apropia de su democracia de líderes,filosofia,1
+habermas,kant,retoma y discute,https://plato.stanford.edu/entries/habermas/,3.4 y 3.5,Vuelve diálogo su prueba de universalidad,filosofia,1
+habermas,hegel,retoma y discute,https://plato.stanford.edu/entries/habermas/,1.3,Se inscribe en esa tradición crítica,filosofia,1
+habermas,marx,retoma y discute,https://plato.stanford.edu/entries/habermas/,1.3 y 2.4.1,Reconstruye y critica su teoría social,filosofia,1
+habermas,horkheimer,retoma y discute,https://plato.stanford.edu/entries/habermas/,1.1 y 2.4.3,Critica los fundamentos de la primera teoría crítica,filosofia,1
+habermas,adorno,retoma y discute,https://plato.stanford.edu/entries/habermas/,1.1 y 2.4,Fue su asistente y rehace su idea de reificación,filosofia,1
+habermas,luhmann,discute,https://plato.stanford.edu/entries/habermas/,1.4 y 2.3.2,Rechaza su idea de legitimidad,filosofia,1
+habermas,rawls,discute,https://plato.stanford.edu/entries/habermas/,2.4.2 y 3.4,Marca distancia con su teoría de la justicia,filosofia,1
+habermas,fraser,retoma,https://plato.stanford.edu/entries/habermas/,1.2,Acepta su crítica: hay varias esferas públicas,filosofia,1
+honneth,habermas,retoma y discute,https://plato.stanford.edu/entries/habermas/,2.3.2 y 2.4.3,Discute su idea de sistemas,filosofia,1
+dussel,habermas,retoma y discute,https://plato.stanford.edu/entries/habermas/,3.8,Critica su universalismo,latam,1
+habermas,austin,retoma,https://plato.stanford.edu/entries/habermas/,2.1 y 2.2.2,Construye sobre los actos de habla,filosofia,1
+habermas,searle,retoma,https://plato.stanford.edu/entries/habermas/,2.1,Usa su teoría de la fuerza ilocutiva,filosofia,1
+putnam_h,habermas,discute,https://plato.stanford.edu/entries/habermas/,3.5,Niega que ética y moral se separen tan claro,filosofia,1
+gadamer,heidegger,retoma,https://plato.stanford.edu/entries/gadamer/,2.2,Desarrolla su hermenéutica,filosofia,1
+gadamer,aristoteles,retoma,https://plato.stanford.edu/entries/gadamer/,2.1,Toma la prudencia como modelo de comprensión,filosofia,1
+gadamer,platon,retoma,https://plato.stanford.edu/entries/gadamer/,2.1,Aprende de él la forma del diálogo,filosofia,1
+gadamer,hegel,discute,https://plato.stanford.edu/entries/gadamer/,4,Se opone a una reflexión que se completa,filosofia,1
+gadamer,kant,discute,https://plato.stanford.edu/entries/gadamer/,2.3 y 6,Critica una estética reducida al gusto,filosofia,1
+habermas,gadamer,discute,https://plato.stanford.edu/entries/gadamer/,3.4,Le discute la defensa de la tradición,filosofia,1
+derrida,gadamer,discute,https://plato.stanford.edu/entries/gadamer/,3.5,Duda de que el acuerdo sea lo primero,filosofia,1
+davidson,gadamer,retoma y discute,https://plato.stanford.edu/entries/gadamer/,2.3 y 3.3,Debaten si el lenguaje encierra la comprensión,filosofia,1
+macintyre,gadamer,retoma,https://plato.stanford.edu/entries/gadamer/,Introducción,Retoma sus ideas,filosofia,1
+brandom,gadamer,retoma,https://plato.stanford.edu/entries/gadamer/,Introducción,Retoma sus ideas,filosofia,1
+arendt,aristoteles,retoma,https://plato.stanford.edu/entries/arendt/,2 y 4,Recupera la acción como praxis,filosofia,1
+arendt,heidegger,retoma,https://plato.stanford.edu/entries/arendt/,1 y 2,Estudió con él y usa su método,filosofia,1
+arendt,jaspers,retoma,https://plato.stanford.edu/entries/arendt/,1,Dirigió su tesis,filosofia,1
+arendt,kant,retoma,https://plato.stanford.edu/entries/arendt/,6.3 y 6.4,Funda el juicio político en su tercera crítica,filosofia,1
+arendt,agustin,retoma y discute,https://plato.stanford.edu/entries/arendt/,2,Le dedica su tesis y critica su olvido del mundo,filosofia,1
+arendt,platon,discute,https://plato.stanford.edu/entries/arendt/,6.5,Defiende la opinión contra él,filosofia,1
+arendt,benjamin,retoma,https://plato.stanford.edu/entries/arendt/,2,Toma su idea de una historia en fragmentos,filosofia,1
+arendt,hobbes,discute,https://plato.stanford.edu/entries/arendt/,6.5,Le critica rebajar la opinión,filosofia,1
+hume,locke,retoma y discute,https://plato.stanford.edu/entries/hume/,2.1 y 2.3,Parte de su empirismo y lo pone en duda,filosofia,1
+hume,hobbes,retoma,https://plato.stanford.edu/entries/hume/,4.2,Coincide sobre la dureza del estado de naturaleza,filosofia,1
+hume,mandeville,retoma,https://plato.stanford.edu/entries/hume/,3.1,Usa su distinción de las pasiones,filosofia,1
+kant,hume,discute,https://plato.stanford.edu/entries/hume/,2.2,Responde a su división del conocimiento,filosofia,1
+smith,hume,retoma y discute,https://plato.stanford.edu/entries/hume/,4.4,Lee su ética como utilitarismo,economia,1
+bentham,hume,retoma,https://plato.stanford.edu/entries/hume/,4.4,Encuentra en él inspiración,filosofia,1
+averroes,aristoteles,retoma,https://plato.stanford.edu/entries/ibn-rushd/,1.2 y 4,Comenta casi toda su obra,islam,1
+averroes,galeno,retoma y discute,https://plato.stanford.edu/entries/ibn-rushd/,7,Lo comenta y cada vez lo critica más,islam,1
+averroes,platon,retoma y discute,https://plato.stanford.edu/entries/ibn-rushd/,8,Comenta la República con reparos,islam,1
+averroes,avicena,discute,https://plato.stanford.edu/entries/ibn-rushd/,2,Rechaza su idea de demostración,islam,1
+averroes,alfarabi,retoma y discute,https://plato.stanford.edu/entries/ibn-rushd/,2,Toma su dialéctica y discute su lógica,islam,1
+averroes,algazel,discute,https://plato.stanford.edu/entries/ibn-rushd/,6.2 y 4,Responde a su crítica de los filósofos,islam,1
+averroes,ptolomeo,discute,https://plato.stanford.edu/entries/ibn-rushd/,4,Desconfía de su cosmología,islam,1
+maimonides,averroes,retoma,https://plato.stanford.edu/entries/ibn-rushd/,9.2,Consiguió y elogió sus comentarios,islam,1
+tomas,averroes,discute,https://plato.stanford.edu/entries/ibn-rushd/,9.3,Rechaza lecturas suyas de Aristóteles,filosofia,1
+ibnjaldun,averroes,retoma,https://plato.stanford.edu/entries/ibn-rushd/,9.1,Lo estudió y lo usa en la Muqaddima,filosofia,1
+habermas,arendt,discute,https://plato.stanford.edu/entries/feminist-power/,1,Dice que su idea de poder deja por fuera lo estratégico,filosofia,1
+foucault,freud,discute,https://plato.stanford.edu/entries/feminist-power/,3.5,Niega que el poder sea ante todo represión,filosofia,1
+butler,freud,retoma,https://plato.stanford.edu/entries/feminist-power/,3.5,Cruza la sujeción con la psique,filosofia,1
+fraser,pateman,discute,https://plato.stanford.edu/entries/feminist-power/,3.2,Rechaza el modelo de amo y sometida,filosofia,1
+fraser,foucault,discute,https://plato.stanford.edu/entries/feminist-power/,3.5,Le reclama no decir por qué resistir,filosofia,1
+young,beauvoir,retoma y discute,https://plato.stanford.edu/entries/feminist-power/,3.1,Amplía su análisis y le critica descuidar el cuerpo,filosofia,1
+young,merleau,retoma,https://plato.stanford.edu/entries/feminist-power/,3.1,Usa su cuerpo vivido,filosofia,1
+young,foucault,retoma,https://plato.stanford.edu/entries/feminist-power/,2,Entiende el poder como acción,filosofia,1
+young,marx,discute,https://plato.stanford.edu/entries/feminist-power/,3.3,Rechaza añadir el género como un apéndice,filosofia,1
+lugones,quijano,retoma,https://plato.stanford.edu/entries/feminist-power/,3.6,Construye sobre la colonialidad del poder,latam,1
+morgenthau,hobbes,retoma,https://plato.stanford.edu/entries/realism-intl-relations/,2.2,Adopta su visión de la naturaleza humana,filosofia,1
+waltz,hobbes,retoma,https://plato.stanford.edu/entries/realism-intl-relations/,1.3,Pone la anarquía en el centro,filosofia,1
+waltz,morgenthau,discute,https://plato.stanford.edu/entries/realism-intl-relations/,3.1,Presenta su teoría como remedio a la suya,filosofia,1
+wendt,waltz,discute,https://plato.stanford.edu/entries/realism-intl-relations/,3.2,Dice que la anarquía se construye,filosofia,1
+aron,morgenthau,discute,https://plato.stanford.edu/entries/realism-intl-relations/,2.2,Duda de que el poder explique toda política exterior,filosofia,1
+hobbes,tucidides,retoma,https://plato.stanford.edu/entries/realism-intl-relations/,1.1,Su historia lo inspiró,filosofia,1
+cesaire,sartre,discute,https://plato.stanford.edu/entries/negritude/,8,Rechaza un universal que lo diluya,latam,1
+senghor,sartre,discute,https://plato.stanford.edu/entries/negritude/,4,Se define contra su lectura de la negritud,filosofia,1
+sartre,marx,retoma,https://plato.stanford.edu/entries/negritude/,4,Mantiene al proletariado como clase revolucionaria,filosofia,1
+senghor,bergson,retoma,https://plato.stanford.edu/entries/negritude/,7,Adopta la intuición y el impulso vital,filosofia,1
+senghor,marx,retoma y discute,https://plato.stanford.edu/entries/negritude/,8,Relee al joven Marx contra el economicismo,filosofia,1
+cesaire,nietzsche,retoma,https://plato.stanford.edu/entries/negritude/,6,Usa lo dionisíaco y lo apolíneo,latam,1
+senghor,nietzsche,retoma,https://plato.stanford.edu/entries/negritude/,6,Usa lo dionisíaco y lo apolíneo,filosofia,1
+einstein,planck,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,1,Usa el cuanto para explicar el efecto fotoeléctrico,filosofia,1
+born,schrodinger,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,1,Da lectura estadística a su función de onda,filosofia,1
+schrodinger,heisenberg,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,1,Formula de otro modo la mecánica cuántica,filosofia,1
+heisenberg,bohr,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,3,Se guía por la correspondencia,filosofia,1
+pauli,bohr,discute,https://plato.stanford.edu/entries/qm-copenhagen/,3,La exclusión tensiona su modelo atómico,filosofia,1
+bohr,born,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,4,Acepta su lectura estadística,filosofia,1
+bohr,schrodinger,discute,https://plato.stanford.edu/entries/qm-copenhagen/,6,Niega que la onda sea una cosa real,filosofia,1
+bohr,einstein,discute,https://plato.stanford.edu/entries/qm-copenhagen/,4,Responde a su paradoja de 1935,filosofia,1
+wigner,vonneumann,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,9,Sigue su sugerencia sobre el observador,filosofia,1
+bohr,kant,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,2,Kant influyó en su pensamiento,filosofia,1
+popper,heisenberg,discute,https://plato.stanford.edu/entries/qm-copenhagen/,8,Apunta a su versión de la complementariedad,filosofia,1
+bohm,heisenberg,discute,https://plato.stanford.edu/entries/qm-copenhagen/,8,Apunta a su versión de la complementariedad,filosofia,1
+feyerabend,bohr,retoma,https://plato.stanford.edu/entries/qm-copenhagen/,8,Analiza la complementariedad y pide volver a él,filosofia,1
+feyerabend,heisenberg,discute,https://plato.stanford.edu/entries/qm-copenhagen/,8,Lo usa como blanco de su crítica,filosofia,1
+vitoria,tomas,retoma,https://plato.stanford.edu/entries/colonialism/,2,Aplica su derecho natural a la conquista,filosofia,1
+lenin,marx,retoma,https://plato.stanford.edu/entries/colonialism/,4,Su análisis colonial sigue al de Marx,filosofia,1
+said,foucault,retoma,https://plato.stanford.edu/entries/colonialism/,5,Aplica su análisis del discurso a Oriente,filosofia,1
+spivak,said,retoma,https://plato.stanford.edu/entries/colonialism/,5,Amplía su problema de la representación,filosofia,1
+lascasas,sepulveda,discute,https://plato.stanford.edu/entries/liberation/,1.1,Defiende la humanidad de los pueblos de América,latam,1
+dussel,hegel,discute,https://plato.stanford.edu/entries/liberation/,3.2,Critica su totalidad,latam,1
+dussel,marx,discute,https://plato.stanford.edu/entries/liberation/,3.2,Lo incluye en la misma crítica,latam,1
+dussel,mignolo,retoma,https://plato.stanford.edu/entries/liberation/,3.2,Dialogan sobre el giro decolonial,latam,1
+dussel,castrogomez,retoma,https://plato.stanford.edu/entries/liberation/,3.2,Dialogan sobre el giro decolonial,latam,1
+mariategui,marx,retoma y discute,https://plato.stanford.edu/entries/latin-american-philosophy/,2.3,Se aparta del marxismo ortodoxo,latam,1
+ggutierrez,lascasas,retoma,https://plato.stanford.edu/entries/latin-american-metaphilosophy/,1.1,El lascasianismo sigue vivo en su obra,latam,1
+hanfei,shangyang,retoma y discute,https://plato.stanford.edu/entries/chinese-legalism/,1 y 4.2,Se presenta como quien mejora sus ideas,filosofia,1
+hanfei,confucio,discute,https://plato.stanford.edu/entries/chinese-legalism/,6,Ataca a sus seguidores,filosofia,1
+hanfei,mozi,discute,https://plato.stanford.edu/entries/chinese-legalism/,6,Ataca a sus seguidores,filosofia,1
+hanfei,xunzi,retoma,https://plato.stanford.edu/entries/chinese-legalism/,Notas,Se le considera su discípulo,filosofia,1
+maimonides,alfarabi,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,5,Une su neoplatonismo con la ley judía,medieval,2
+maimonides,aristoteles,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,5,La Guía parte de la filosofía aristotélica,medieval,2
+tomas,aristoteles,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,6,Concilia su enseñanza con la fe cristiana,medieval,2
+tomas,agustin,discute,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,6,El gobierno no nace solo como remedio del pecado,medieval,2
+juansalisbury,ciceron,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,3,Se declara seguidor de su escepticismo moderado,medieval,2
+juansalisbury,aristoteles,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,3,Toma del Organon ideas morales,medieval,2
+juansalisbury,platon,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,3,Lo conoce por una traducción parcial del Timeo,medieval,2
+marsilio,aristoteles,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,12,Explica con él el origen de la comunidad y del gobierno,medieval,2
+marsilio,averroes,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,4,Usa sus ideas contra las pretensiones del papa,medieval,2
+marsilio,ciceron,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,12,Fuente sobre el origen de la comunidad,medieval,2
+dante,averroes,retoma y discute,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,11,"Toma ideas suyas, pero rechaza el intelecto único",medieval,2
+dante,aristoteles,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,11,Apoya en él su razonamiento político,medieval,2
+dante,ciceron,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,11,Una de las fuentes de la Monarquía,medieval,2
+oresme,aristoteles,retoma y discute,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,14,Traduce la Política y rechaza su clasificación de los regímenes,medieval,2
+pizan,aristoteles,discute,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,16,Cuestiona que excluya a las mujeres de la vida pública,medieval,2
+pizan,juansalisbury,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,16,Adapta su imagen del cuerpo político,medieval,2
+ibnjaldun,aristoteles,retoma y discute,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,15,"Toma la idea del animal político, pero la juzga incompleta",islam,2
+ibnjaldun,avicena,retoma,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,15,Se formó leyéndolo,islam,2
+ibnjaldun,alfarabi,retoma y discute,https://plato.stanford.edu/archives/fall2025/entries/medieval-political/,15,Lo leyó y critica el Estado virtuoso ideal,islam,2
+algazel,avicena,retoma y discute,https://plato.stanford.edu/entries/al-ghazali/,3,Adopta su psicología y rechaza tres de sus tesis,islam,2
+algazel,alfarabi,discute,https://plato.stanford.edu/entries/al-ghazali/,3,Refuta la eternidad del mundo,islam,2
+algazel,aristoteles,retoma,https://plato.stanford.edu/entries/al-ghazali/,4,Adopta la demostración aristotélica,islam,2
+avicena,alfarabi,retoma,https://plato.stanford.edu/entries/al-ghazali/,2,Continúa su idea de filosofía y profecía,islam,2
+avicena,aristoteles,retoma,https://plato.stanford.edu/entries/al-ghazali/,5,Construye su psicología sobre sus textos,islam,2
+hayek,smith,retoma,https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/,4,Cita su crítica al hombre de sistema,economia,2
+hayek,kant,retoma,https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/,4,Usa la universalización para juzgar una regla,economia,2
+hayek,menger,retoma,https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/,6.2,Extiende su teoría de los precios,economia,2
+hayek,mises,retoma,https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/,6.1,Fue su mentor y parte de su subjetivismo,economia,2
+hayek,polanyi_m,retoma,https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/,6,Se inspiró en su trabajo,economia,2
+hayek,popper,retoma,https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/,6,Se inspiró en su trabajo,economia,2
+hayek,rawls,discute,https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/,5,Objeta un paso de su idea de lo justo,economia,2
+mises,menger,retoma,https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/,6.2,Extiende su teoría de los precios,economia,2
+sen,hayek,discute,https://plato.stanford.edu/archives/spr2026/entries/friedrich-hayek/,6.3,El resultado del mercado no es justo por sí mismo,economia,2
+lakatos,popper,retoma y discute,https://plato.stanford.edu/archives/win2024/entries/economics/,4.1,Lo sigue y modifica su idea de la prueba,economia,2
+lakatos,kuhn,retoma,https://plato.stanford.edu/archives/win2024/entries/economics/,4.1,Desarrolla el paradigma como programa de investigación,economia,2
+mill,ricardo,retoma,https://plato.stanford.edu/archives/win2024/entries/economics/,3.1,Busca conciliar su empirismo con la economía de Ricardo,economia,2
+friedman,mill,discute,https://plato.stanford.edu/archives/win2024/entries/economics/,3.2,Quiere reemplazar su método por uno moderno,economia,2
+sen,nussbaum,discute,https://plato.stanford.edu/entries/capability-approach/,3.3,Rechaza una lista fija de capacidades,economia,2
+nussbaum,rawls,retoma y discute,https://plato.stanford.edu/entries/capability-approach/,3.3,Toma el consenso superpuesto y se aparta de él sobre los animales,economia,2
+sen,rawls,discute,https://plato.stanford.edu/entries/capability-approach/,4,Los bienes primarios ignoran la diversidad humana,economia,2
+sen,dworkin,discute,https://plato.stanford.edu/entries/capability-approach/,4,Prefiere capacidades a recursos como medida,economia,2
+ostrom,simon,retoma,https://mcginnis.pages.iu.edu/eoaspolsmaster.pdf,p. 31,Reconoce una influencia profunda en su trabajo,gobernanza,2
+ostrom,hardin,discute,https://mcginnis.pages.iu.edu/eoaspolsmaster.pdf,p. 15,Su libro sobre los comunes le responde,gobernanza,2
+ostrom,olson,discute,https://mcginnis.pages.iu.edu/eoaspolsmaster.pdf,p. 7,La cooperación es posible pese a sus barreras formales,gobernanza,2
+ostrom,vostrom,retoma,https://mcginnis.pages.iu.edu/eoaspolsmaster.pdf,p. 10,Sus estudios de policía parten de la policentricidad,gobernanza,2
+vostrom,wilson,discute,https://www.wikipedia.com/wiki/Vincent_Ostrom,,Responde a su idea de administración pública,gobernanza,2
+falsborda,gramsci,retoma,https://revistas.uis.edu.co/index.php/revistacyp/article/download/15692/13632/107661,Elementos pedagógicos,Pasar del sentido común al buen sentido,latam,2
+falsborda,marx,retoma,https://revistas.uis.edu.co/index.php/revistacyp/article/download/15692/13632/107661,Caracterización de la IAP,Entiende la acción como praxis,latam,2
+falsborda,camilotorres,retoma,https://revistas.uis.edu.co/index.php/revistacyp/article/download/15692/13632/107661,Momentos de su praxis sociológica,Reorientó su sociología hacia la acción popular,latam,2
+falsborda,freire,retoma,https://revistas.uis.edu.co/index.php/revistacyp/article/download/15692/13632/107661,IAP y educación popular,Ve la educación popular como una forma de IAP,latam,2
+falsborda,mariategui,retoma,https://revistas.uis.edu.co/index.php/revistacyp/article/download/15692/13632/107661,"Tareas urgentes, punto 4",Lo nombra entre quienes inspiran la emancipación intelectual,latam,2
+freire,hegel,retoma,https://iep.utm.edu/freire/,3,Una de sus mayores influencias,latam,2
+freire,marx,retoma,https://iep.utm.edu/freire/,3,Una de sus mayores influencias,latam,2
+freire,dewey,retoma,https://iep.utm.edu/freire/,3,Una de sus mayores influencias,latam,2
+freire,fanon,retoma,https://iep.utm.edu/freire/,3,Una de sus mayores influencias,latam,2
+freire,gramsci,retoma,https://iep.utm.edu/freire/,3,Una de sus mayores influencias,latam,2
+quijano,wallerstein,retoma,https://laviedesidees.fr/The-decolonial-continent,Conceptual contributions,Dialoga con su idea de sistema-mundo,latam,2
+rcusicanqui,quijano,discute,https://laviedesidees.fr/The-decolonial-continent,Internal disagreement,Subestima la tradición anticolonial,latam,2
+rcusicanqui,fanon,retoma,https://laviedesidees.fr/The-decolonial-continent,Internal disagreement,Retoma su legado anticolonial,latam,2

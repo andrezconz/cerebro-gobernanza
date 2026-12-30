@@ -67,6 +67,7 @@ UB=dict(t=US['titulos'],r=US['revistas'],f=US['fecha'],c={k:[v[0],v[1],v[2] if v
 MO['prop']={k:[I[x] for x in v] for k,v in MO['prop'].items()}
 for q in('omis','areas'): MO[q]=[[I[a],I[b],s] for a,b,s in MO[q]]
 VR=list(csv.DictReader(open('verificadas.csv')));VF={frozenset((I[r['desde']],I[r['hacia']])):r['fuente'] for r in VR};EM=json.load(open('examen.json'))
+MO['prop']={k:[x for x in v if frozenset((I[k],x)) not in VF] for k,v in MO['prop'].items()};nn=[[j for j in v if frozenset((i,j)) not in VF] for i,v in enumerate(nn)]
 D=dict(a=[[r[0],r[1],int(r[2]) if r[2] else None,int(r[3]) if r[3] else None,r[4],r[5],r[6],int(r[7]),r[8],r[9].split(','),r[10],g1[i],g2[i],nn[i],round(float(P2[i][0]),3),round(float(P2[i][1]),3)] for i,r in enumerate(A)],g=[g[1:] for g in GR],firm=firm,ronda=[[I[x['a']],I[x['b']]] for x in json.load(open('ronda1.json'))],uso=UB,mod=MO,ex=EM,ver=[[I[r['desde']],I[r['hacia']],r['tipo'],r['fuente'],r['seccion'],r['nota']] for r in VR],dg=dg,e=E,artes=artes,con=con,x=top,v=voces,auc=round(auc,2),nc=len(cand))
 os.makedirs('../datos',exist_ok=True)
 json.dump(D,open('red.min.json','w'),ensure_ascii=False,separators=(',',':'))

@@ -3,7 +3,8 @@ import sys;sys.path.insert(0,'.')
 import csv,json
 import modelo as M
 from modelo import *
-V=[(K.I[r['desde']],K.I[r['hacia']]) for r in csv.DictReader(open('verificadas.csv'))]
+VR=list(csv.DictReader(open('verificadas.csv')));V=[(K.I[r['desde']],K.I[r['hacia']]) for r in VR]
+fr={frozenset(v):r['frente'] for v,r in zip(V,VR)};ro={frozenset(v):r['ronda'] for v,r in zip(V,VR)}
 VS={frozenset(v) for v in V};red={frozenset(e) for e in E}
 E2=[e for e in E if frozenset(e) not in VS]
 M.cit.clear();M.who.clear();M.EX=set(E2)
@@ -23,8 +24,8 @@ for rep in range(5):
         ng=s[len(p):]
         for u,j in enumerate(p): out.setdefault((k,int(i),j),[]).append(((ng<s[u]).mean()+.5*(ng==s[u]).mean(),(ng>s[u]).sum()+.5*(ng==s[u]).sum()<10))
 rng=np.random.default_rng(0);res={}
-for nm,cond in [('todas',lambda q:True),('ya estaban en la red',lambda q:q in red),('no estaban en la red',lambda q:q not in red)]:
-  L=[p for p in P if cond(frozenset(p))];res[nm]={'n':len(L)}
+for nm,cond in [('todas',lambda q:True),('ya estaban en la red',lambda q:q in red),('no estaban en la red',lambda q:q not in red),*[('ronda '+x,lambda q,x=x:ro[q]==x) for x in '12'],*[(x,lambda q,x=x:fr[q]==x) for x in ('filosofia','medieval','islam','economia','gobernanza','latam')]]:
+  L=[p for p in P if cond(frozenset(p))];res[nm]={'n':len(L),'autores':len({p[0] for p in L})}
   for k in ('XGBoost','simple','conceptos','fama'):
     v={p:np.mean(out[(k,*p)],0) for p in L};g=collections.defaultdict(list)
     for p in L:g[p[0]].append(v[p])
