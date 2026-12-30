@@ -103,7 +103,7 @@ beauvoir|Simone de Beauvoir|1908|1986|Eu|F|El segundo sexo|1949|persona|reconoci
 levistrauss|Claude Lévi-Strauss|1908|2009|Eu|A|Antropología estructural|1958|vinculo|lenguaje,red,reciprocidad|Mitos y parentescos tienen gramática.|+saussure,+mauss
 merleau|Maurice Merleau-Ponty|1908|1961|Eu|F|Fenomenología de la percepción|1945|saber|observador,conocimiento,entrelazamiento|Conocemos con el cuerpo, desde un lugar.|+husserl
 galbraith|John Kenneth Galbraith|1908|2006|NA|E|La sociedad opulenta|1958|reparto|poder,desigualdad,estado|Puede haber opulencia privada y miseria pública a la vez.|+keynes,+veblen
-weil|Simone Weil|1909|1943|Eu|F|Echar raíces|1949|persona|cuidado,dignidad,comunidad|El arraigo es una necesidad del alma.|+platon,+marx
+weil|Simone Weil|1909|1943|Eu|F|Echar raíces|1949|persona|cuidado,dignidad,comunidad|El arraigo es una necesidad del alma.|+platon,-marx
 berlin|Isaiah Berlin|1909|1997|Eu|F|Dos conceptos de libertad|1958|desacuerdo|complementariedad,dignidad,conflicto|Los fines valiosos chocan y no hay fórmula que los reconcilie.|+herder,+vico
 bobbio|Norberto Bobbio|1909|2004|Eu|D|El futuro de la democracia|1984|norma|constitucion,deliberacion,ley|La democracia es un conjunto de reglas para decidir juntos.|+kelsen,+hobbes
 drucker|Peter Drucker|1909|2005|NA|G|La práctica de la administración|1954|orden|conocimiento,trabajo,instituciones|La institución existe para resultados que están fuera de ella.|

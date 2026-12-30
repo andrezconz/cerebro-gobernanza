@@ -61,7 +61,7 @@ fibonacci|Fibonacci|1170|1240|Eu|C|Liber abaci|1202|reparto|mercado,metodo,valor
 dogen|Dōgen|1200|1253|As|R|Shobogenzo|1240|vinculo|ritual,cambio,entrelazamiento|Práctica y despertar son una sola cosa.|+buda
 rumi|Yalal ad-Din Rumi|1207|1273|Is|L|Masnavi|1270|vinculo|amistad,interpretacion,cambio|Cada quien palpa una parte y la llama el todo.|+ibnarabi
 bacon_r|Roger Bacon|1220|1292|Eu|F|Opus maius|1267|saber|metodo,lenguaje,expertos|Sin experiencia ni lenguas, el argumento no convence.|+alhazen
-tomas|Tomás de Aquino|1225|1274|Eu|R|Suma teológica|1270|norma|natural,ley,justicia|Una ley injusta es más violencia que ley.|+aristoteles,+agustin,+averroes
+tomas|Tomás de Aquino|1225|1274|Eu|R|Suma teológica|1270|norma|natural,ley,justicia|Una ley injusta es más violencia que ley.|+aristoteles,+agustin,-averroes
 alfonsox|Alfonso X el Sabio|1221|1284|Eu|D|Las siete partidas|1265|norma|ley,estado,lenguaje|La ley debe estar en la lengua que la gente habla.|+justiniano
 llull|Ramon Llull|1232|1316|Eu|F|Ars magna|1305|saber|razon,metodo,informacion|Combinar conceptos básicos puede generar todas las preguntas.|
 dante|Dante Alighieri|1265|1321|Eu|L|Monarquía|1313|mando|soberania,legitimidad,justicia|La paz universal requiere un poder civil distinto del religioso.|+aristoteles,+tomas

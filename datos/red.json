@@ -16113,6073 +16113,7085 @@
    "desde": "anaximandro",
    "hacia": "tales",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pitagoras",
    "hacia": "tales",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "heraclito",
    "hacia": "pitagoras",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "parmenides",
    "hacia": "jenofanes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "parmenides",
    "hacia": "heraclito",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "clistenes",
    "hacia": "solon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "esquilo",
    "hacia": "solon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "anaxagoras",
    "hacia": "tales",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "empedocles",
    "hacia": "parmenides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "empedocles",
    "hacia": "heraclito",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sofocles",
    "hacia": "esquilo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pericles",
    "hacia": "clistenes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pericles",
    "hacia": "anaxagoras",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "protagoras",
    "hacia": "parmenides",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "democrito",
    "hacia": "parmenides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "socrates",
    "hacia": "protagoras",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "socrates",
    "hacia": "gorgias",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tucidides",
    "hacia": "herodoto",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mozi",
    "hacia": "confucio",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "antistenes",
    "hacia": "socrates",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jenofonte",
    "hacia": "socrates",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "isocrates",
    "hacia": "gorgias",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "platon",
    "hacia": "socrates",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "platon",
    "hacia": "pitagoras",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "platon",
    "hacia": "parmenides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "platon",
    "hacia": "protagoras",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "diogenes",
    "hacia": "antistenes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "diogenes",
    "hacia": "platon",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aristoteles",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aristoteles",
    "hacia": "solon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aristoteles",
    "hacia": "protagoras",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "demostenes",
    "hacia": "isocrates",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "demostenes",
    "hacia": "pericles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "shangyang",
    "hacia": "confucio",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mencio",
    "hacia": "confucio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mencio",
    "hacia": "mozi",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zhuangzi",
    "hacia": "laozi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zhuangzi",
    "hacia": "confucio",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "teofrasto",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "epicuro",
    "hacia": "democrito",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "epicuro",
    "hacia": "platon",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zenoncitio",
    "hacia": "diogenes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zenoncitio",
    "hacia": "heraclito",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "euclides",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "xunzi",
    "hacia": "confucio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "xunzi",
    "hacia": "mencio",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hanfei",
    "hacia": "shangyang",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/chinese-legalism/"
   },
   {
    "desde": "hanfei",
    "hacia": "xunzi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/chinese-legalism/"
   },
   {
    "desde": "hanfei",
    "hacia": "laozi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ashoka",
    "hacia": "buda",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "arquimedes",
    "hacia": "euclides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dongzhongshu",
    "hacia": "confucio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "polibio",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "polibio",
    "hacia": "tucidides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "simaqian",
    "hacia": "confucio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ciceron",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ciceron",
    "hacia": "polibio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ciceron",
    "hacia": "zenoncitio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lucrecio",
    "hacia": "epicuro",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "salustio",
    "hacia": "tucidides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tito_livio",
    "hacia": "polibio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "filon",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "seneca",
    "hacia": "zenoncitio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "seneca",
    "hacia": "ciceron",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "quintiliano",
    "hacia": "ciceron",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "plutarco",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "epicteto",
    "hacia": "zenoncitio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tacito",
    "hacia": "salustio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nagarjuna",
    "hacia": "buda",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wangchong",
    "hacia": "dongzhongshu",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "marcoaurelio",
    "hacia": "epicteto",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "galeno",
    "hacia": "hipocrates",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sextoempirico",
    "hacia": "pirron",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ulpiano",
    "hacia": "gayo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "plotino",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "diofanto",
    "hacia": "euclides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hipatia",
    "hacia": "diofanto",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hipatia",
    "hacia": "ptolomeo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "agustin",
    "hacia": "ciceron",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "agustin",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "agustin",
    "hacia": "plotino",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "capella",
    "hacia": "varron",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "vasubandhu",
    "hacia": "nagarjuna",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "boecio",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "boecio",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "boecio",
    "hacia": "capella",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "justiniano",
    "hacia": "ulpiano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "justiniano",
    "hacia": "gayo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "isidoro",
    "hacia": "boecio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "isidoro",
    "hacia": "varron",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "xuanzang",
    "hacia": "vasubandhu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fazang",
    "hacia": "nagarjuna",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "shotoku",
    "hacia": "confucio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "shotoku",
    "hacia": "buda",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "beda",
    "hacia": "agustin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "juarismi",
    "hacia": "brahmagupta",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "juarismi",
    "hacia": "diofanto",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "shankara",
    "hacia": "nagarjuna",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "alkindi",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "alfarabi",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "alfarabi",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "alrazi",
    "hacia": "galeno",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "almasudi",
    "hacia": "herodoto",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "alhazen",
    "hacia": "ptolomeo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "alhazen",
    "hacia": "euclides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "avicena",
    "hacia": "alfarabi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "avicena",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "avicena",
    "hacia": "galeno",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mawardi",
    "hacia": "shafii",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wanganshi",
    "hacia": "mencio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "simaguang",
    "hacia": "wanganshi",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "simaguang",
    "hacia": "simaqian",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "anselmo",
    "hacia": "agustin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "algazel",
    "hacia": "avicena",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "abelardo",
    "hacia": "boecio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "graciano",
    "hacia": "abelardo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "graciano",
    "hacia": "justiniano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "juansalisbury",
    "hacia": "ciceron",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ibntufail",
    "hacia": "avicena",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "averroes",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/ibn-rushd/"
   },
   {
    "desde": "averroes",
    "hacia": "algazel",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/ibn-rushd/"
   },
   {
    "desde": "maimonides",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "maimonides",
    "hacia": "alfarabi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zhuxi",
    "hacia": "confucio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zhuxi",
    "hacia": "mencio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ibnarabi",
    "hacia": "plotino",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fibonacci",
    "hacia": "juarismi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dogen",
    "hacia": "buda",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rumi",
    "hacia": "ibnarabi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bacon_r",
    "hacia": "alhazen",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tomas",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tomas",
    "hacia": "agustin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tomas",
    "hacia": "averroes",
-   "tipo": "retoma",
-   "cotejado": false
+   "tipo": "discute",
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/ibn-rushd/"
   },
   {
    "desde": "alfonsox",
    "hacia": "justiniano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dante",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dante",
    "hacia": "tomas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "marsilio",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ockham",
    "hacia": "tomas",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "buridan",
    "hacia": "ockham",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "oresme",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "oresme",
    "hacia": "buridan",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bartolo",
    "hacia": "justiniano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ibnjaldun",
    "hacia": "averroes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/ibn-rushd/"
   },
   {
    "desde": "cusa",
    "hacia": "plotino",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "alberti",
    "hacia": "vitruvio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "valla",
    "hacia": "quintiliano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pico",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pacioli",
    "hacia": "fibonacci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "savonarola",
    "hacia": "tomas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "erasmo",
    "hacia": "valla",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "maquiavelo",
    "hacia": "tito_livio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "maquiavelo",
    "hacia": "polibio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "maquiavelo",
    "hacia": "ciceron",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "copernico",
    "hacia": "ptolomeo",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wangyangming",
    "hacia": "mencio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wangyangming",
    "hacia": "zhuxi",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "moro",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "moro",
    "hacia": "erasmo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "vitoria",
    "hacia": "tomas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/colonialism/"
   },
   {
    "desde": "guicciardini",
    "hacia": "maquiavelo",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lutero",
    "hacia": "agustin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lascasas",
    "hacia": "vitoria",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sepulveda",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sepulveda",
    "hacia": "lascasas",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/liberation/"
   },
   {
    "desde": "vives",
    "hacia": "erasmo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "azpilcueta",
    "hacia": "tomas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "calvino",
    "hacia": "agustin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "calvino",
    "hacia": "lutero",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bodin",
    "hacia": "polibio",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "montaigne",
    "hacia": "sextoempirico",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "montaigne",
    "hacia": "plutarco",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "montaigne",
    "hacia": "laboetie",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mariana",
    "hacia": "tomas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "guamanpoma",
    "hacia": "lascasas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "molina",
    "hacia": "tomas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "molina",
    "hacia": "azpilcueta",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "botero",
    "hacia": "maquiavelo",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "suarez",
    "hacia": "tomas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "suarez",
    "hacia": "vitoria",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "althusius",
    "hacia": "bodin",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bacon",
    "hacia": "aristoteles",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "galileo",
    "hacia": "copernico",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "galileo",
    "hacia": "aristoteles",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "shakespeare",
    "hacia": "plutarco",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "campanella",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "campanella",
    "hacia": "moro",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kepler",
    "hacia": "copernico",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kepler",
    "hacia": "pitagoras",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "grocio",
    "hacia": "suarez",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "grocio",
    "hacia": "vitoria",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hobbes",
    "hacia": "tucidides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/realism-intl-relations/"
   },
   {
    "desde": "hobbes",
    "hacia": "bodin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hobbes",
    "hacia": "aristoteles",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gournay",
    "hacia": "montaigne",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "descartes",
    "hacia": "montaigne",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "huangzongxi",
    "hacia": "mencio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "harrington",
    "hacia": "maquiavelo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "winstanley",
    "hacia": "harrington",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cavendish",
    "hacia": "hobbes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cavendish",
    "hacia": "descartes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pascal",
    "hacia": "montaigne",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pascal",
    "hacia": "descartes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "petty",
    "hacia": "bacon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "petty",
    "hacia": "hobbes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fermat",
    "hacia": "diofanto",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "huygens",
    "hacia": "pascal",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "huygens",
    "hacia": "fermat",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "spinoza",
    "hacia": "descartes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "spinoza",
    "hacia": "maquiavelo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "spinoza",
    "hacia": "hobbes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pufendorf",
    "hacia": "grocio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pufendorf",
    "hacia": "hobbes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "locke",
    "hacia": "grocio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "locke",
    "hacia": "hobbes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bossuet",
    "hacia": "bodin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "newton",
    "hacia": "galileo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "newton",
    "hacia": "kepler",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "leibniz",
    "hacia": "llull",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "leibniz",
    "hacia": "newton",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "leibniz",
    "hacia": "locke",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sorjuana",
    "hacia": "hipatia",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bayle",
    "hacia": "montaigne",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bernoulli_j",
    "hacia": "huygens",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "astell",
    "hacia": "locke",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mandeville",
    "hacia": "bayle",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "vico",
    "hacia": "descartes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cantillon",
    "hacia": "petty",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "montesquieu",
    "hacia": "polibio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "montesquieu",
    "hacia": "locke",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "voltaire",
    "hacia": "locke",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "voltaire",
    "hacia": "bayle",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "quesnay",
    "hacia": "cantillon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bayes",
    "hacia": "bernoulli_j",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hume",
    "hacia": "locke",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/hume/"
   },
   {
    "desde": "hume",
    "hacia": "descartes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rousseau",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rousseau",
    "hacia": "hobbes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rousseau",
    "hacia": "voltaire",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "diderot",
    "hacia": "bacon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "smith",
    "hacia": "hume",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/hume/"
   },
   {
    "desde": "smith",
    "hacia": "quesnay",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "smith",
    "hacia": "mandeville",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ferguson",
    "hacia": "montesquieu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "turgot",
    "hacia": "quesnay",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kant",
    "hacia": "rousseau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kant",
    "hacia": "hume",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/hume/"
   },
   {
    "desde": "burke",
    "hacia": "rousseau",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "beccaria",
    "hacia": "montesquieu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "beccaria",
    "hacia": "rousseau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "paine",
    "hacia": "rousseau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "paine",
    "hacia": "burke",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "condorcet",
    "hacia": "turgot",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "condorcet",
    "hacia": "rousseau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "herder",
    "hacia": "voltaire",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jefferson",
    "hacia": "locke",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "olympe",
    "hacia": "rousseau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bentham",
    "hacia": "beccaria",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bentham",
    "hacia": "hume",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/hume/"
   },
   {
    "desde": "sieyes",
    "hacia": "rousseau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "laplace",
    "hacia": "newton",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "laplace",
    "hacia": "bayes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "miranda",
    "hacia": "montesquieu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "madison",
    "hacia": "montesquieu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "madison",
    "hacia": "hume",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hamilton",
    "hacia": "smith",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hamilton",
    "hacia": "hume",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "godwin",
    "hacia": "paine",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wollstonecraft",
    "hacia": "rousseau",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wollstonecraft",
    "hacia": "burke",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "saintsimon",
    "hacia": "condorcet",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "narino",
    "hacia": "franklin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "torres",
    "hacia": "narino",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "malthus",
    "hacia": "godwin",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "malthus",
    "hacia": "condorcet",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "constant",
    "hacia": "rousseau",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "constant",
    "hacia": "montesquieu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "say",
    "hacia": "smith",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "humboldt",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "humboldt",
    "hacia": "caldas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "srodriguez",
    "hacia": "rousseau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hegel",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hegel",
    "hacia": "heraclito",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hegel",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ricardo",
    "hacia": "smith",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ricardo",
    "hacia": "malthus",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rammohunroy",
    "hacia": "shankara",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gauss",
    "hacia": "laplace",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "clausewitz",
    "hacia": "maquiavelo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bello",
    "hacia": "bentham",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bolivar",
    "hacia": "montesquieu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bolivar",
    "hacia": "srodriguez",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bolivar",
    "hacia": "miranda",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "list",
    "hacia": "smith",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "list",
    "hacia": "hamilton",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "santander",
    "hacia": "bentham",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "santander",
    "hacia": "bolivar",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "babbage",
    "hacia": "smith",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "babbage",
    "hacia": "leibniz",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "quetelet",
    "hacia": "laplace",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "comte",
    "hacia": "saintsimon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "comte",
    "hacia": "condorcet",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bastiat",
    "hacia": "say",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tristan",
    "hacia": "fourier",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tocqueville",
    "hacia": "montesquieu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mill",
    "hacia": "bentham",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mill",
    "hacia": "tocqueville",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mill",
    "hacia": "tmillh",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tmillh",
    "hacia": "wollstonecraft",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "demorgan",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "proudhon",
    "hacia": "rousseau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "proudhon",
    "hacia": "hegel",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "darwin",
    "hacia": "malthus",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "darwin",
    "hacia": "humboldt",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "alberdi",
    "hacia": "tocqueville",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sarmiento",
    "hacia": "alberdi",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bakunin",
    "hacia": "proudhon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bakunin",
    "hacia": "marx",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "boole",
    "hacia": "leibniz",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lovelace",
    "hacia": "babbage",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "marx",
    "hacia": "hegel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/marx/"
   },
   {
    "desde": "marx",
    "hacia": "ricardo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "marx",
    "hacia": "proudhon",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "engels",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/marx/"
   },
   {
    "desde": "engels",
    "hacia": "morgan",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "douglass",
    "hacia": "jefferson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "spencer",
    "hacia": "darwin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "maxwell",
    "hacia": "newton",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fukuzawa",
    "hacia": "mill",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "walras",
    "hacia": "say",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jevons",
    "hacia": "bentham",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jevons",
    "hacia": "boole",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "peirce",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "peirce",
    "hacia": "boole",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "menger",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "george",
    "hacia": "ricardo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kropotkin",
    "hacia": "darwin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kropotkin",
    "hacia": "bakunin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kropotkin",
    "hacia": "spencer",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "marshall",
    "hacia": "ricardo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "marshall",
    "hacia": "jevons",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wjames",
    "hacia": "peirce",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nietzsche",
    "hacia": "heraclito",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nietzsche",
    "hacia": "platon",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nietzsche",
    "hacia": "kant",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "edgeworth",
    "hacia": "bentham",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "frege",
    "hacia": "leibniz",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pareto",
    "hacia": "walras",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nunez",
    "hacia": "spencer",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "marti",
    "hacia": "bolivar",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "poincare",
    "hacia": "laplace",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tonnies",
    "hacia": "hobbes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tonnies",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "taylor_f",
    "hacia": "babbage",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "freud",
    "hacia": "lebon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "veblen",
    "hacia": "spencer",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "veblen",
    "hacia": "marshall",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "durkheim",
    "hacia": "comte",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "durkheim",
    "hacia": "spencer",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "simmel",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mosca",
    "hacia": "maquiavelo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "boas",
    "hacia": "herder",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "boas",
    "hacia": "spencer",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dewey",
    "hacia": "peirce",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dewey",
    "hacia": "wjames",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dewey",
    "hacia": "lippmann",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bergson",
    "hacia": "spencer",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "husserl",
    "hacia": "descartes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "addams",
    "hacia": "dewey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "whitehead",
    "hacia": "leibniz",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "whitehead",
    "hacia": "heraclito",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hilbert",
    "hacia": "euclides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hilbert",
    "hacia": "cantor",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "follett",
    "hacia": "wjames",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "weber",
    "hacia": "jelinek",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "weber",
    "hacia": "nietzsche",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/weber/"
   },
   {
    "desde": "weber",
    "hacia": "marx",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/weber/"
   },
   {
    "desde": "liangqichao",
    "hacia": "huangzongxi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "liangqichao",
    "hacia": "fukuzawa",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sunyatsen",
    "hacia": "montesquieu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sunyatsen",
    "hacia": "george",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dubois",
    "hacia": "douglass",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dubois",
    "hacia": "wjames",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gandhi",
    "hacia": "thoreau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gandhi",
    "hacia": "mahavira",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lenin",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/colonialism/"
   },
   {
    "desde": "lenin",
    "hacia": "engels",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "luxemburgo",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "luxemburgo",
    "hacia": "lenin",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "russell",
    "hacia": "frege",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mauss",
    "hacia": "durkheim",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aurobindo",
    "hacia": "shankara",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "michels",
    "hacia": "mosca",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "michels",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "iqbal",
    "hacia": "rumi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "iqbal",
    "hacia": "bergson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pigou",
    "hacia": "marshall",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "einstein",
    "hacia": "maxwell",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "einstein",
    "hacia": "poincare",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "einstein",
    "hacia": "newton",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "noether",
    "hacia": "hilbert",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "noether",
    "hacia": "einstein",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kelsen",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kelsen",
    "hacia": "jelinek",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jaspers",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jaspers",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ortega",
    "hacia": "husserl",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "keynes",
    "hacia": "malthus",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "keynes",
    "hacia": "ricardo",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "schumpeter",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "schumpeter",
    "hacia": "walras",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bohr",
    "hacia": "planck",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bohr",
    "hacia": "einstein",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/qm-copenhagen/"
   },
   {
    "desde": "knight",
    "hacia": "cantillon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "polanyi_k",
    "hacia": "mauss",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "polanyi_k",
    "hacia": "smith",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "schrodinger",
    "hacia": "einstein",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "schrodinger",
    "hacia": "bohr",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/qm-copenhagen/"
   },
   {
    "desde": "born",
    "hacia": "planck",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "benedict",
    "hacia": "boas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "schmitt",
    "hacia": "hobbes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "schmitt",
    "hacia": "kelsen",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wittgenstein",
    "hacia": "frege",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wittgenstein",
    "hacia": "russell",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "heidegger",
    "hacia": "husserl",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "heidegger",
    "hacia": "heraclito",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "collingwood",
    "hacia": "vico",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ambedkar",
    "hacia": "dewey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ambedkar",
    "hacia": "buda",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ambedkar",
    "hacia": "gandhi",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gramsci",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gramsci",
    "hacia": "maquiavelo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gramsci",
    "hacia": "lenin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hushi",
    "hacia": "dewey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "benjamin",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mao",
    "hacia": "lenin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mao",
    "hacia": "sunzi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mariategui",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/latin-american-philosophy/"
   },
   {
    "desde": "mariategui",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wiener",
    "hacia": "leibniz",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wiener",
    "hacia": "maxwell",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mannheim",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mannheim",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bajtin",
    "hacia": "buber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "elias",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "elias",
    "hacia": "freud",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cassirer",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hayek",
    "hacia": "menger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hayek",
    "hacia": "hume",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hayek",
    "hacia": "ferguson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hayek",
    "hacia": "keynes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "strauss_l",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "strauss_l",
    "hacia": "maimonides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "strauss_l",
    "hacia": "weber",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/weber/"
   },
   {
    "desde": "mises",
    "hacia": "menger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pauli",
    "hacia": "bohr",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/qm-copenhagen/"
   },
   {
    "desde": "pauli",
    "hacia": "kepler",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pauli",
    "hacia": "jung",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jung",
    "hacia": "freud",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gadamer",
    "hacia": "heidegger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/gadamer/"
   },
   {
    "desde": "gadamer",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/gadamer/"
   },
   {
    "desde": "heisenberg",
    "hacia": "bohr",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/qm-copenhagen/"
   },
   {
    "desde": "heisenberg",
    "hacia": "born",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "heisenberg",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lacan",
    "hacia": "freud",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lacan",
    "hacia": "saussure",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lacan",
    "hacia": "hegel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dirac",
    "hacia": "heisenberg",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dirac",
    "hacia": "schrodinger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "popper",
    "hacia": "hume",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "popper",
    "hacia": "platon",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "popper",
    "hacia": "hegel",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "popper",
    "hacia": "marx",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nishida",
    "hacia": "wjames",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nishida",
    "hacia": "dogen",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "morgenthau",
    "hacia": "tucidides",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "morgenthau",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/weber/"
   },
   {
    "desde": "vonneumann",
    "hacia": "hilbert",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "vonneumann",
    "hacia": "edgeworth",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "morgenstern",
    "hacia": "vonneumann",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ramsey",
    "hacia": "keynes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ramsey",
    "hacia": "wittgenstein",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kalecki",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kalecki",
    "hacia": "luxemburgo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kojeve",
    "hacia": "hegel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bateson",
    "hacia": "wiener",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "horkheimer",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "horkheimer",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/weber/"
   },
   {
    "desde": "adorno",
    "hacia": "horkheimer",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "adorno",
    "hacia": "hegel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "adorno",
    "hacia": "benjamin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "marcuse",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "marcuse",
    "hacia": "freud",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sartre",
    "hacia": "husserl",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sartre",
    "hacia": "heidegger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aron",
    "hacia": "tocqueville",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aron",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/weber/"
   },
   {
    "desde": "arendt",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/arendt/"
   },
   {
    "desde": "arendt",
    "hacia": "heidegger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/arendt/"
   },
   {
    "desde": "arendt",
    "hacia": "jaspers",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/arendt/"
   },
   {
    "desde": "godel",
    "hacia": "hilbert",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "levinas",
    "hacia": "husserl",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "levinas",
    "hacia": "heidegger",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "beauvoir",
    "hacia": "hegel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "beauvoir",
    "hacia": "sartre",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "levistrauss",
    "hacia": "saussure",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "levistrauss",
    "hacia": "mauss",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "merleau",
    "hacia": "husserl",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "galbraith",
    "hacia": "keynes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "galbraith",
    "hacia": "veblen",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "weil",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "weil",
    "hacia": "marx",
-   "tipo": "retoma",
-   "cotejado": false
+   "tipo": "discute",
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/marx/"
   },
   {
    "desde": "berlin",
    "hacia": "herder",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "berlin",
    "hacia": "vico",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bobbio",
    "hacia": "kelsen",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bobbio",
    "hacia": "hobbes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "merton",
    "hacia": "durkheim",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "coase",
    "hacia": "pigou",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "turing",
    "hacia": "godel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "turing",
    "hacia": "hilbert",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "camus",
    "hacia": "nietzsche",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "camus",
    "hacia": "sartre",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cesaire",
    "hacia": "senghor",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "prebisch",
    "hacia": "keynes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "prebisch",
    "hacia": "ricardo",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "freyre",
    "hacia": "boas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cjames",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hirschman",
    "hacia": "maquiavelo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hirschman",
    "hacia": "montaigne",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hirschman",
    "hacia": "hayek",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "simon",
    "hacia": "taylor_f",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "shannon",
    "hacia": "boole",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "shannon",
    "hacia": "wiener",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mills",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mills",
    "hacia": "dewey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "goffman",
    "hacia": "durkheim",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "goffman",
    "hacia": "simmel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ashby",
    "hacia": "wiener",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ashby",
    "hacia": "shannon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "beer",
    "hacia": "ashby",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "beer",
    "hacia": "wiener",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "vonfoerster",
    "hacia": "wiener",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "vonfoerster",
    "hacia": "wittgenstein",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fanon",
    "hacia": "cesaire",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fanon",
    "hacia": "hegel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fanon",
    "hacia": "sartre",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bell_j",
    "hacia": "bohm",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bell_j",
    "hacia": "einstein",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bohm",
    "hacia": "einstein",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bohm",
    "hacia": "bohr",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "feynman",
    "hacia": "dirac",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "everett",
    "hacia": "bohr",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wheeler",
    "hacia": "bohr",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wigner",
    "hacia": "vonneumann",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/qm-copenhagen/"
   },
   {
    "desde": "prigogine",
    "hacia": "bergson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "prigogine",
    "hacia": "laplace",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lorenz",
    "hacia": "poincare",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "arrow",
    "hacia": "condorcet",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "arrow",
    "hacia": "vonneumann",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "samuelson",
    "hacia": "keynes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "friedman",
    "hacia": "smith",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "friedman",
    "hacia": "hayek",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "friedman",
    "hacia": "keynes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nash",
    "hacia": "vonneumann",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "schelling_t",
    "hacia": "nash",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "buchanan",
    "hacia": "hobbes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "downs",
    "hacia": "schumpeter",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "olson",
    "hacia": "samuelson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hardin",
    "hacia": "malthus",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ostrom",
    "hacia": "hardin",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ostrom",
    "hacia": "olson",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ostrom",
    "hacia": "vostrom",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "vostrom",
    "hacia": "tocqueville",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "vostrom",
    "hacia": "wilson",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "north",
    "hacia": "coase",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "williamson",
    "hacia": "coase",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "williamson",
    "hacia": "simon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dahl",
    "hacia": "madison",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lindblom",
    "hacia": "simon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "easton",
    "hacia": "bertalanffy",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "deutsch_k",
    "hacia": "wiener",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lasswell",
    "hacia": "dewey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wildavsky",
    "hacia": "lindblom",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "almond",
    "hacia": "tocqueville",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bmoore",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lewis_a",
    "hacia": "ricardo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rawls",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rawls",
    "hacia": "rousseau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rawls",
    "hacia": "bentham",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nozick",
    "hacia": "locke",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nozick",
    "hacia": "rawls",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hart",
    "hacia": "austin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hart",
    "hacia": "kelsen",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fuller",
    "hacia": "hart",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dworkin",
    "hacia": "hart",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dworkin",
    "hacia": "rawls",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kuhn",
    "hacia": "fleck",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kuhn",
    "hacia": "popper",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "feyerabend",
    "hacia": "popper",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "feyerabend",
    "hacia": "kuhn",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lakatos",
    "hacia": "popper",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lakatos",
    "hacia": "kuhn",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "morin",
    "hacia": "vonfoerster",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "morin",
    "hacia": "bateson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "morin",
    "hacia": "descartes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "foucault",
    "hacia": "nietzsche",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/foucault/"
   },
   {
    "desde": "foucault",
    "hacia": "hobbes",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "deleuze",
    "hacia": "spinoza",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "deleuze",
    "hacia": "bergson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "deleuze",
    "hacia": "nietzsche",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "guattari",
    "hacia": "deleuze",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "guattari",
    "hacia": "lacan",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "guattari",
    "hacia": "bateson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lyotard",
    "hacia": "wittgenstein",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "derrida",
    "hacia": "heidegger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "derrida",
    "hacia": "saussure",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "derrida",
    "hacia": "levinas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "castoriadis",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "castoriadis",
    "hacia": "marx",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lefort",
    "hacia": "tocqueville",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lefort",
    "hacia": "merleau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "habermas",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/habermas/"
   },
   {
    "desde": "habermas",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/weber/"
   },
   {
    "desde": "habermas",
    "hacia": "peirce",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "habermas",
    "hacia": "foucault",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "luhmann",
    "hacia": "maturana",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "luhmann",
    "hacia": "vonfoerster",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "luhmann",
    "hacia": "habermas",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/habermas/"
   },
   {
    "desde": "maturana",
    "hacia": "vonfoerster",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "varela",
    "hacia": "maturana",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "varela",
    "hacia": "merleau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "varela",
    "hacia": "nagarjuna",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bourdieu",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bourdieu",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bourdieu",
    "hacia": "durkheim",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "certeau",
    "hacia": "foucault",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lefebvre",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "crozier",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jonas",
    "hacia": "heidegger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jonas",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ellul",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "freire",
    "hacia": "fanon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "freire",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "falsborda",
    "hacia": "freire",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "falsborda",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "camilotorres",
    "hacia": "falsborda",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gomezdavila",
    "hacia": "burke",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gomezdavila",
    "hacia": "nietzsche",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ggutierrez",
    "hacia": "lascasas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/latin-american-metaphilosophy/"
   },
   {
    "desde": "ggutierrez",
    "hacia": "mariategui",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dussel",
    "hacia": "levinas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dussel",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/liberation/"
   },
   {
    "desde": "dussel",
    "hacia": "habermas",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/habermas/"
   },
   {
    "desde": "quijano",
    "hacia": "mariategui",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "celsofurtado",
    "hacia": "prebisch",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "celsofurtado",
    "hacia": "rostow",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cardoso",
    "hacia": "prebisch",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cardoso",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "antgarcia",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gaitan",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zapataolivella",
    "hacia": "cesaire",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nkrumah",
    "hacia": "lenin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cabral",
    "hacia": "fanon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mandela",
    "hacia": "gandhi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mlk",
    "hacia": "gandhi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mlk",
    "hacia": "tomas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mlk",
    "hacia": "thoreau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "georgescu",
    "hacia": "schumpeter",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "schumacher",
    "hacia": "gandhi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "schumacher",
    "hacia": "buda",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "meadows",
    "hacia": "bertalanffy",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "margulis",
    "hacia": "darwin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "margulis",
    "hacia": "lovelock",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "axelrod",
    "hacia": "nash",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "holland",
    "hacia": "darwin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "waltz",
    "hacia": "hobbes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/realism-intl-relations/"
   },
   {
    "desde": "waltz",
    "hacia": "durkheim",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bull",
    "hacia": "grocio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bookchin",
    "hacia": "kropotkin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "minsky",
    "hacia": "keynes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "savage",
    "hacia": "ramsey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "savage",
    "hacia": "vonneumann",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "finetti",
    "hacia": "bayes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "shackle",
    "hacia": "keynes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "shackle",
    "hacia": "knight",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tversky",
    "hacia": "simon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tversky",
    "hacia": "savage",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "geertz",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "douglas",
    "hacia": "durkheim",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "douglas",
    "hacia": "fleck",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "clastres",
    "hacia": "levistrauss",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "barad",
    "hacia": "bohr",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "barad",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wendt",
    "hacia": "bohm",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wendt",
    "hacia": "vonneumann",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wendt",
    "hacia": "waltz",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/realism-intl-relations/"
   },
   {
    "desde": "khrennikov",
    "hacia": "tversky",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "khrennikov",
    "hacia": "vonneumann",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "busemeyer",
    "hacia": "tversky",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "busemeyer",
    "hacia": "vonneumann",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "derderian",
    "hacia": "wendt",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rovelli",
    "hacia": "heisenberg",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rovelli",
    "hacia": "nagarjuna",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rovelli",
    "hacia": "everett",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aspect",
    "hacia": "bell_j",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zeilinger",
    "hacia": "bell_j",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zeilinger",
    "hacia": "wheeler",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "deutsch_d",
    "hacia": "everett",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "deutsch_d",
    "hacia": "popper",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "deutsch_d",
    "hacia": "turing",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zurek",
    "hacia": "wheeler",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "stengers",
    "hacia": "whitehead",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "stengers",
    "hacia": "prigogine",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "latour",
    "hacia": "stengers",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "latour",
    "hacia": "dewey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "haraway",
    "hacia": "whitehead",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "harding",
    "hacia": "kuhn",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jasanoff",
    "hacia": "latour",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ravetz",
    "hacia": "kuhn",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "taylor_c",
    "hacia": "hegel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "taylor_c",
    "hacia": "herder",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "macintyre",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "macintyre",
    "hacia": "tomas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "walzer",
    "hacia": "rawls",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sandel",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sandel",
    "hacia": "rawls",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sen",
    "hacia": "smith",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sen",
    "hacia": "arrow",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sen",
    "hacia": "rawls",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nussbaum",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nussbaum",
    "hacia": "sen",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cohen_g",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/marx/"
   },
   {
    "desde": "cohen_g",
    "hacia": "nozick",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "young",
    "hacia": "rawls",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fraser",
    "hacia": "habermas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/habermas/"
   },
   {
    "desde": "fraser",
    "hacia": "taylor_c",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "honneth",
    "hacia": "hegel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "honneth",
    "hacia": "habermas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/habermas/"
   },
   {
    "desde": "butler",
    "hacia": "austin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "butler",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/foucault/"
   },
   {
    "desde": "butler",
    "hacia": "beauvoir",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pateman",
    "hacia": "locke",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pateman",
    "hacia": "rousseau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "crenshaw",
    "hacia": "truth",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hooks",
    "hacia": "freire",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "adavis",
    "hacia": "marcuse",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "adavis",
    "hacia": "douglass",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tronto",
    "hacia": "gilligan",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "federici",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "federici",
    "hacia": "foucault",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "segato",
    "hacia": "quijano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lugones",
    "hacia": "quijano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/feminist-power/"
   },
   {
    "desde": "said",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": true,
+   "fuente": "https://plato.stanford.edu/entries/colonialism/"
   },
   {
    "desde": "said",
    "hacia": "vico",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "spivak",
    "hacia": "derrida",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "spivak",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "guha",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "chatterjee",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "chatterjee",
    "hacia": "guha",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hall",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mbembe",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mbembe",
    "hacia": "fanon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mudimbe",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "eanderson",
    "hacia": "dewey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pettit",
    "hacia": "ciceron",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pettit",
    "hacia": "harrington",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "skinner_q",
    "hacia": "maquiavelo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "skinner_q",
    "hacia": "austin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "skinner_q",
    "hacia": "collingwood",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "koselleck",
    "hacia": "gadamer",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rosanvallon",
    "hacia": "lefort",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "manin",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "landemore",
    "hacia": "condorcet",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "landemore",
    "hacia": "manin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fung",
    "hacia": "dewey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wright",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mouffe",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mouffe",
    "hacia": "schmitt",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mouffe",
    "hacia": "habermas",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mouffe",
    "hacia": "rawls",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "laclau",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "laclau",
    "hacia": "lacan",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ranciere",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ranciere",
    "hacia": "bourdieu",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "agamben",
    "hacia": "schmitt",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "agamben",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "agamben",
    "hacia": "arendt",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "agamben",
    "hacia": "benjamin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "balibar",
    "hacia": "spinoza",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "balibar",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "badiou",
    "hacia": "cantor",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "badiou",
    "hacia": "platon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nancy",
    "hacia": "heidegger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "esposito",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "esposito",
    "hacia": "hobbes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "byungchul",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "byungchul",
    "hacia": "heidegger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sloterdijk",
    "hacia": "heidegger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zizek",
    "hacia": "lacan",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zizek",
    "hacia": "hegel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "giddens",
    "hacia": "goffman",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "giddens",
    "hacia": "durkheim",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bauman",
    "hacia": "simmel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "granovetter",
    "hacia": "simmel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "putnam_r",
    "hacia": "tocqueville",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "harvey",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "harvey",
    "hacia": "lefebvre",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wallerstein",
    "hacia": "braudel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wallerstein",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tilly",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "skocpol",
    "hacia": "bmoore",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "scott",
    "hacia": "kropotkin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "scott",
    "hacia": "jjacobs",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mann",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fukuyama",
    "hacia": "huntington",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fukuyama",
    "hacia": "kojeve",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "acemoglu",
    "hacia": "north",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "stiglitz",
    "hacia": "keynes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kahneman",
    "hacia": "tversky",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kahneman",
    "hacia": "simon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "thaler",
    "hacia": "kahneman",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "piketty",
    "hacia": "ricardo",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "piketty",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "duflo",
    "hacia": "banerjee",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rodrik",
    "hacia": "polanyi_k",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rodrik",
    "hacia": "hirschman",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mazzucato",
    "hacia": "schumpeter",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mazzucato",
    "hacia": "keynes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "raworth",
    "hacia": "meadows",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "chang",
    "hacia": "list",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "escobar",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "escobar",
    "hacia": "falsborda",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "maxneef",
    "hacia": "schumacher",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sousasantos",
    "hacia": "freire",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "viveiros",
    "hacia": "levistrauss",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "viveiros",
    "hacia": "deleuze",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "descola",
    "hacia": "levistrauss",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "shiva",
    "hacia": "gandhi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "odonnell",
    "hacia": "dahl",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "garciacanclini",
    "hacia": "bourdieu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "garciacanclini",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "martinbarbero",
    "hacia": "benjamin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "martinbarbero",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mockus",
    "hacia": "habermas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mgarciav",
    "hacia": "bobbio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mgarciav",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "uprimny",
    "hacia": "dworkin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fgonzalez",
    "hacia": "tilly",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fgonzalez",
    "hacia": "elias",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dpecaut",
    "hacia": "lefort",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mturibe",
    "hacia": "hobbes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "estzuleta",
    "hacia": "freud",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "estzuleta",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "estzuleta",
    "hacia": "nietzsche",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "srussell",
    "hacia": "turing",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "srussell",
    "hacia": "simon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pearl",
    "hacia": "bayes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "pearl",
    "hacia": "hume",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "floridi",
    "hacia": "shannon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zuboff",
    "hacia": "polanyi_k",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "benkler",
    "hacia": "ostrom",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "benkler",
    "hacia": "coase",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "crawford",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "noble",
    "hacia": "crenshaw",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "medina",
    "hacia": "beer",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tang",
    "hacia": "weyl",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "weyl",
    "hacia": "george",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "taleb",
    "hacia": "mandelbrot",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "taleb",
    "hacia": "gauss",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kauffman",
    "hacia": "darwin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jbennett",
    "hacia": "spinoza",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jbennett",
    "hacia": "latour",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "braidotti",
    "hacia": "deleuze",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "braidotti",
    "hacia": "spinoza",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "yukhui",
    "hacia": "heidegger",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "yukhui",
    "hacia": "simondon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "zhaotingyang",
    "hacia": "confucio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "stoker",
    "hacia": "rhodes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aguilarv",
    "hacia": "weber",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hooghe",
    "hacia": "vostrom",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sabel",
    "hacia": "dewey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mitchell_m",
    "hacia": "holland",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wolfram",
    "hacia": "turing",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dionisiotracio",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "patanjali",
    "hacia": "panini",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bhartrhari",
    "hacia": "patanjali",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "nebrija",
    "hacia": "quintiliano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "arnauld",
    "hacia": "descartes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "whumboldt",
    "hacia": "herder",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "whumboldt",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "grimm",
    "hacia": "herder",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rjcuervo",
    "hacia": "bello",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "macaro",
    "hacia": "bello",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "macaro",
    "hacia": "nunez",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sapir",
    "hacia": "boas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "sapir",
    "hacia": "whumboldt",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "whorf",
    "hacia": "sapir",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "whorf",
    "hacia": "einstein",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jakobson",
    "hacia": "saussure",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "jakobson",
    "hacia": "shannon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hjelmslev",
    "hacia": "saussure",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "benveniste",
    "hacia": "saussure",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "barthes",
    "hacia": "saussure",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "greimas",
    "hacia": "hjelmslev",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "greimas",
    "hacia": "levistrauss",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "eco",
    "hacia": "peirce",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "eco",
    "hacia": "jakobson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kristeva",
    "hacia": "bajtin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kristeva",
    "hacia": "barthes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lotman",
    "hacia": "bajtin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lotman",
    "hacia": "jakobson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "carnap",
    "hacia": "frege",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "carnap",
    "hacia": "russell",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tarski",
    "hacia": "hilbert",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "quine",
    "hacia": "carnap",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "quine",
    "hacia": "tarski",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "grice",
    "hacia": "austin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "davidson",
    "hacia": "quine",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "davidson",
    "hacia": "tarski",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "searle",
    "hacia": "austin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kripke",
    "hacia": "russell",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "putnam_h",
    "hacia": "quine",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "brandom",
    "hacia": "hegel",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "brandom",
    "hacia": "wittgenstein",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ricoeur",
    "hacia": "gadamer",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ricoeur",
    "hacia": "aristoteles",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "chomsky",
    "hacia": "arnauld",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "chomsky",
    "hacia": "whumboldt",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "halliday",
    "hacia": "firth",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hymes",
    "hacia": "jakobson",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hymes",
    "hacia": "chomsky",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bernstein_b",
    "hacia": "durkheim",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lakoff",
    "hacia": "chomsky",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hwhite",
    "hacia": "vico",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fairclough",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fairclough",
    "hacia": "halliday",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fairclough",
    "hacia": "gramsci",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "wodak",
    "hacia": "habermas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mccloskey",
    "hacia": "smith",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ngugi",
    "hacia": "fanon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "glissant",
    "hacia": "cesaire",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "glissant",
    "hacia": "deleuze",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mignolo",
    "hacia": "quijano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mignolo",
    "hacia": "anzaldua",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cwalsh",
    "hacia": "quijano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "cwalsh",
    "hacia": "freire",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "castrogomez",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "castrogomez",
    "hacia": "quijano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bhabha",
    "hacia": "said",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bhabha",
    "hacia": "derrida",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lhtsmith",
    "hacia": "ngugi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "lhtsmith",
    "hacia": "fanon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "salton",
    "hacia": "zharris",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "weizenbaum",
    "hacia": "turing",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bengio",
    "hacia": "hinton",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bengio",
    "hacia": "shannon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mikolov",
    "hacia": "bengio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "mikolov",
    "hacia": "zharris",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "vaswani",
    "hacia": "bengio",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bender",
    "hacia": "vaswani",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bender",
    "hacia": "weizenbaum",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "swanson",
    "hacia": "popper",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rouvroy",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rouvroy",
    "hacia": "deleuze",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "yeung",
    "hacia": "lessig",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "benjamin_r",
    "hacia": "noble",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "couldry",
    "hacia": "quijano",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "couldry",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "srnicek",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "vandijck",
    "hacia": "castells",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ansell",
    "hacia": "dewey",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kemerson",
    "hacia": "ansell",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kemerson",
    "hacia": "ostrom",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "klijn",
    "hacia": "rhodes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "torfing",
    "hacia": "rhodes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "torfing",
    "hacia": "laclau",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "esorensen",
    "hacia": "rhodes",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "bgpeters",
    "hacia": "march",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "march",
    "hacia": "simon",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "hajer",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ffischer",
    "hacia": "habermas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "dryzek",
    "hacia": "habermas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "avritzer",
    "hacia": "habermas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "oszlak",
    "hacia": "odonnell",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "ospinaw",
    "hacia": "gaitan",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fajardo",
    "hacia": "falsborda",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aulloa",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aulloa",
    "hacia": "escobar",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "leff",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "leff",
    "hacia": "morin",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rockstrom",
    "hacia": "holling",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "folke",
    "hacia": "holling",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "walker_b",
    "hacia": "holling",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "chakrabarty",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "chakrabarty",
    "hacia": "guha",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "agrawal",
    "hacia": "foucault",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "agrawal",
    "hacia": "ostrom",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "fberkes",
    "hacia": "ostrom",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "chess",
    "hacia": "ostrom",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "rhardin",
    "hacia": "hume",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "oneillo",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "christensen",
    "hacia": "schumpeter",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "guston",
    "hacia": "jasanoff",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "stilgoe",
    "hacia": "jonas",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "gyekye",
    "hacia": "wiredu",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "tamale",
    "hacia": "oyewumi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "maruyama",
    "hacia": "fukuzawa",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kojinkaratani",
    "hacia": "marx",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kojinkaratani",
    "hacia": "mauss",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "kojinkaratani",
    "hacia": "kant",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "umehta",
    "hacia": "mill",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "umehta",
    "hacia": "locke",
    "tipo": "discute",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   },
   {
    "desde": "aroy",
    "hacia": "gandhi",
    "tipo": "retoma",
-   "cotejado": false
+   "cotejado": false,
+   "fuente": ""
   }
  ],
  "conceptos": [

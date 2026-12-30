@@ -35,7 +35,7 @@ for i,j in itertools.combinations(range(n),2):
 cand.sort(reverse=True)
 use=collections.Counter();top=[]
 for s,i,j in cand:
-  if use[i]>=2 or use[j]>=2: continue
+  if use[i]>=2 or use[j]>=2 or frozenset((i,j)) in {frozenset((I[r['desde']],I[r['hacia']])) for r in csv.DictReader(open('verificadas.csv'))}: continue
   use[i]+=1;use[j]+=1
   if Y[i]>Y[j]:i,j=j,i
   top.append([i,j,[c for c in A[i][9].split(',') if c in S[j]]])
@@ -66,16 +66,17 @@ US=json.load(open('uso.json'));MO=json.load(open('modelo.json'))
 UB=dict(t=US['titulos'],r=US['revistas'],f=US['fecha'],c={k:[v[0],v[1],v[2] if v[3]>=15 else 'pocos',v[3],US['lecturas'][k]] for k,v in US['conceptos'].items()})
 MO['prop']={k:[I[x] for x in v] for k,v in MO['prop'].items()}
 for q in('omis','areas'): MO[q]=[[I[a],I[b],s] for a,b,s in MO[q]]
-D=dict(a=[[r[0],r[1],int(r[2]) if r[2] else None,int(r[3]) if r[3] else None,r[4],r[5],r[6],int(r[7]),r[8],r[9].split(','),r[10],g1[i],g2[i],nn[i],round(float(P2[i][0]),3),round(float(P2[i][1]),3)] for i,r in enumerate(A)],g=[g[1:] for g in GR],firm=firm,ronda=[[I[x['a']],I[x['b']]] for x in json.load(open('ronda1.json'))],uso=UB,mod=MO,dg=dg,e=E,artes=artes,con=con,x=top,v=voces,auc=round(auc,2),nc=len(cand))
+VR=list(csv.DictReader(open('verificadas.csv')));VF={frozenset((I[r['desde']],I[r['hacia']])):r['fuente'] for r in VR};EM=json.load(open('examen.json'))
+D=dict(a=[[r[0],r[1],int(r[2]) if r[2] else None,int(r[3]) if r[3] else None,r[4],r[5],r[6],int(r[7]),r[8],r[9].split(','),r[10],g1[i],g2[i],nn[i],round(float(P2[i][0]),3),round(float(P2[i][1]),3)] for i,r in enumerate(A)],g=[g[1:] for g in GR],firm=firm,ronda=[[I[x['a']],I[x['b']]] for x in json.load(open('ronda1.json'))],uso=UB,mod=MO,ex=EM,ver=[[I[r['desde']],I[r['hacia']],r['tipo'],r['fuente'],r['seccion'],r['nota']] for r in VR],dg=dg,e=E,artes=artes,con=con,x=top,v=voces,auc=round(auc,2),nc=len(cand))
 os.makedirs('../datos',exist_ok=True)
 json.dump(D,open('red.min.json','w'),ensure_ascii=False,separators=(',',':'))
-pub=dict(estado='Fichas redactadas de memoria por un modelo de lenguaje; pendientes de cotejo con las fuentes',autores=[dict(id=r[0],nombre=r[1],nacimiento=r[2],muerte=r[3],region=r[4],disciplina=r[5],obra=r[6],anio=r[7],pregunta=r[8],conceptos=r[9],postura=r[10],grupo=GR[r[11]][1],grupo_vecino=GR[r[12]][1] if r[12]>=0 else '',cotejado=False) for r in D['a']],relaciones=[dict(desde=A[a][0],hacia=A[b][0],tipo='retoma' if t else 'discute',cotejado=False) for a,b,t in E],conceptos=[dict(id=c[0],nombre=c[1],definicion=c[2],arte=artes[c[3]][0]) for c in con],cruces=[dict(a=A[i][0],b=A[j][0],comparten=c,estado='por leer') for i,j,c in top],voces=[dict(zip('id nombre pueblo region disciplina pregunta conceptos postura registro'.split(),v)) for v in voces])
+pub=dict(estado='Fichas redactadas de memoria por un modelo de lenguaje; pendientes de cotejo con las fuentes',autores=[dict(id=r[0],nombre=r[1],nacimiento=r[2],muerte=r[3],region=r[4],disciplina=r[5],obra=r[6],anio=r[7],pregunta=r[8],conceptos=r[9],postura=r[10],grupo=GR[r[11]][1],grupo_vecino=GR[r[12]][1] if r[12]>=0 else '',cotejado=False) for r in D['a']],relaciones=[dict(desde=A[a][0],hacia=A[b][0],tipo='retoma' if t else 'discute',cotejado=frozenset((a,b)) in VF,fuente=VF.get(frozenset((a,b)),'')) for a,b,t in E],conceptos=[dict(id=c[0],nombre=c[1],definicion=c[2],arte=artes[c[3]][0]) for c in con],cruces=[dict(a=A[i][0],b=A[j][0],comparten=c,estado='por leer') for i,j,c in top],voces=[dict(zip('id nombre pueblo region disciplina pregunta conceptos postura registro'.split(),v)) for v in voces])
 json.dump(pub,open('../datos/red.json','w'),ensure_ascii=False,indent=1)
 def w(f,k):
   o=csv.DictWriter(open('../datos/'+f,'w',newline='',encoding='utf-8-sig'),pub[k][0].keys());o.writeheader()
   for d in pub[k]: o.writerow({a:(';'.join(b) if isinstance(b,list) else b) for a,b in d.items()})
 w('autores.csv','autores');w('relaciones.csv','relaciones');w('conceptos.csv','conceptos');w('cruces.csv','cruces')
-pub['uso']=[dict(concepto=k,titulos_por_mil_2014_2017=v[0],titulos_por_mil_2023_2026=v[1],tendencia=v[2],titulos_recientes=v[3]) for k,v in UB['c'].items()];w('uso-academico.csv','uso')
+pub['uso']=[dict(concepto=k,titulos_por_mil_2014_2017=v[0],titulos_por_mil_2023_2026=v[1],tendencia=v[2],titulos_recientes=v[3]) for k,v in UB['c'].items()];w('uso-academico.csv','uso');open('../datos/relaciones-con-fuente.csv','w').write(open('verificadas.csv').read())
 ds=sum(A[a][8]!=A[b][8] for a,b,_ in E)
 print(n,len(E),len(cand),len(top),'auc',auc,'comp',len(max(nx.connected_components(G),key=len)))
 for i,j,c in top[:14]+top[-6:]: print(A[i][1],Y[i],'|',A[j][1],Y[j],c)

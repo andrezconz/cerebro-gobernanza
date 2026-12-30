@@ -31,3 +31,5 @@ Una red de 802 autores, del siglo VI antes de Cristo a hoy, ordenados por áreas
 `modelo.py` entrena y prueba el modelo (necesita `xgboost`) y escribe `modelo.json`. `uso.json` guarda el conteo de títulos y `terminos.txt`, las palabras que se buscaron. `extras.txt` añade conceptos a autores que ya estaban.
 
 `ronda.py` elige las parejas del cuestionario y `ronda1.json` guarda de dónde salió cada una: no lo abras antes de responder. `respuestas.py` lee los archivos de los lectores en `respuestas/` y compara el modelo con el azar.
+
+`verificadas.csv` guarda las relaciones documentadas en la Stanford Encyclopedia of Philosophy, con enlace y sección. `examen.py` se las esconde al modelo y mide si las encuentra; el resultado queda en `examen.json`.
