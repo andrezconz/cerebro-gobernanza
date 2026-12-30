@@ -1,0 +1,322 @@
+[
+ {
+  "n": 1,
+  "a": "husserl",
+  "b": "cheikhanta",
+  "origen": "muy probable",
+  "prob": 0.938,
+  "parecido": 0.568
+ },
+ {
+  "n": 2,
+  "a": "garcilaso",
+  "b": "rcusicanqui",
+  "origen": "duda del modelo",
+  "prob": 0.507,
+  "parecido": 0.501
+ },
+ {
+  "n": 3,
+  "a": "ptolomeo",
+  "b": "lyotard",
+  "origen": "al azar",
+  "prob": 0.006,
+  "parecido": 0.0
+ },
+ {
+  "n": 4,
+  "a": "foucault",
+  "b": "vandijk",
+  "origen": "muy probable",
+  "prob": 0.986,
+  "parecido": 0.582
+ },
+ {
+  "n": 5,
+  "a": "waltz",
+  "b": "fgonzalez",
+  "origen": "duda del modelo",
+  "prob": 0.498,
+  "parecido": 0.644
+ },
+ {
+  "n": 6,
+  "a": "polanyi_k",
+  "b": "heisenberg",
+  "origen": "al azar",
+  "prob": 0.057,
+  "parecido": 0.0
+ },
+ {
+  "n": 7,
+  "a": "cesaire",
+  "b": "lugones",
+  "origen": "muy probable",
+  "prob": 0.971,
+  "parecido": 0.737
+ },
+ {
+  "n": 8,
+  "a": "ostrom",
+  "b": "garay",
+  "origen": "duda del modelo",
+  "prob": 0.495,
+  "parecido": 0.556
+ },
+ {
+  "n": 9,
+  "a": "anselmo",
+  "b": "frege",
+  "origen": "poco probable y parecida",
+  "prob": 0.203,
+  "parecido": 1.0
+ },
+ {
+  "n": 10,
+  "a": "carson",
+  "b": "latour",
+  "origen": "duda del modelo",
+  "prob": 0.497,
+  "parecido": 0.475
+ },
+ {
+  "n": 11,
+  "a": "juarismi",
+  "b": "turing",
+  "origen": "poco probable y parecida",
+  "prob": 0.123,
+  "parecido": 1.0
+ },
+ {
+  "n": 12,
+  "a": "truth",
+  "b": "mbembe",
+  "origen": "al azar",
+  "prob": 0.019,
+  "parecido": 0.28
+ },
+ {
+  "n": 13,
+  "a": "vitruvio",
+  "b": "huygens",
+  "origen": "al azar",
+  "prob": 0.001,
+  "parecido": 0.0
+ },
+ {
+  "n": 14,
+  "a": "benito",
+  "b": "durkheim",
+  "origen": "poco probable y parecida",
+  "prob": 0.044,
+  "parecido": 1.0
+ },
+ {
+  "n": 15,
+  "a": "ibnjaldun",
+  "b": "kalecki",
+  "origen": "poco probable y parecida",
+  "prob": 0.021,
+  "parecido": 0.81
+ },
+ {
+  "n": 16,
+  "a": "gauss",
+  "b": "knight",
+  "origen": "duda del modelo",
+  "prob": 0.503,
+  "parecido": 0.706
+ },
+ {
+  "n": 17,
+  "a": "smith",
+  "b": "miranda",
+  "origen": "al azar",
+  "prob": 0.071,
+  "parecido": 0.0
+ },
+ {
+  "n": 18,
+  "a": "castoriadis",
+  "b": "avritzer",
+  "origen": "duda del modelo",
+  "prob": 0.501,
+  "parecido": 0.663
+ },
+ {
+  "n": 19,
+  "a": "fanon",
+  "b": "zapataolivella",
+  "origen": "muy probable",
+  "prob": 0.954,
+  "parecido": 0.499
+ },
+ {
+  "n": 20,
+  "a": "heidegger",
+  "b": "cabral",
+  "origen": "muy probable",
+  "prob": 0.951,
+  "parecido": 0.516
+ },
+ {
+  "n": 21,
+  "a": "rizal",
+  "b": "dussel",
+  "origen": "poco probable y parecida",
+  "prob": 0.228,
+  "parecido": 1.0
+ },
+ {
+  "n": 22,
+  "a": "tonnies",
+  "b": "schumpeter",
+  "origen": "duda del modelo",
+  "prob": 0.498,
+  "parecido": 0.467
+ },
+ {
+  "n": 23,
+  "a": "falsborda",
+  "b": "mignolo",
+  "origen": "muy probable",
+  "prob": 0.937,
+  "parecido": 0.627
+ },
+ {
+  "n": 24,
+  "a": "cantor",
+  "b": "russell",
+  "origen": "duda del modelo",
+  "prob": 0.498,
+  "parecido": 0.639
+ },
+ {
+  "n": 25,
+  "a": "wangchong",
+  "b": "algazel",
+  "origen": "poco probable y parecida",
+  "prob": 0.212,
+  "parecido": 0.809
+ },
+ {
+  "n": 26,
+  "a": "althusius",
+  "b": "nkrumah",
+  "origen": "poco probable y parecida",
+  "prob": 0.228,
+  "parecido": 0.842
+ },
+ {
+  "n": 27,
+  "a": "xuanzang",
+  "b": "sahagun",
+  "origen": "poco probable y parecida",
+  "prob": 0.158,
+  "parecido": 0.809
+ },
+ {
+  "n": 28,
+  "a": "biruni",
+  "b": "boas",
+  "origen": "poco probable y parecida",
+  "prob": 0.075,
+  "parecido": 1.0
+ },
+ {
+  "n": 29,
+  "a": "ibnarabi",
+  "b": "merton",
+  "origen": "al azar",
+  "prob": 0.001,
+  "parecido": 0.0
+ },
+ {
+  "n": 30,
+  "a": "austin",
+  "b": "march",
+  "origen": "muy probable",
+  "prob": 0.939,
+  "parecido": 0.529
+ },
+ {
+  "n": 31,
+  "a": "martinbarbero",
+  "b": "lechner",
+  "origen": "duda del modelo",
+  "prob": 0.496,
+  "parecido": 0.556
+ },
+ {
+  "n": 32,
+  "a": "ciceron",
+  "b": "graciano",
+  "origen": "poco probable y parecida",
+  "prob": 0.183,
+  "parecido": 0.824
+ },
+ {
+  "n": 33,
+  "a": "mandelbrot",
+  "b": "meadows",
+  "origen": "duda del modelo",
+  "prob": 0.502,
+  "parecido": 0.502
+ },
+ {
+  "n": 34,
+  "a": "bmoore",
+  "b": "fajardo",
+  "origen": "duda del modelo",
+  "prob": 0.504,
+  "parecido": 0.579
+ },
+ {
+  "n": 35,
+  "a": "bacon_r",
+  "b": "sapir",
+  "origen": "al azar",
+  "prob": 0.037,
+  "parecido": 0.271
+ },
+ {
+  "n": 36,
+  "a": "tucidides",
+  "b": "maquiavelo",
+  "origen": "poco probable y parecida",
+  "prob": 0.172,
+  "parecido": 1.0
+ },
+ {
+  "n": 37,
+  "a": "habermas",
+  "b": "laclau",
+  "origen": "muy probable",
+  "prob": 0.965,
+  "parecido": 0.49
+ },
+ {
+  "n": 38,
+  "a": "jbennett",
+  "b": "rovelli",
+  "origen": "duda del modelo",
+  "prob": 0.503,
+  "parecido": 0.612
+ },
+ {
+  "n": 39,
+  "a": "laozi",
+  "b": "lovelock",
+  "origen": "poco probable y parecida",
+  "prob": 0.053,
+  "parecido": 1.0
+ },
+ {
+  "n": 40,
+  "a": "fukuzawa",
+  "b": "taylor_f",
+  "origen": "al azar",
+  "prob": 0.009,
+  "parecido": 0.0
+ }
+]
